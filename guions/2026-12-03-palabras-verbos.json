@@ -1,0 +1,48 @@
+{
+ "title": "3 palabras de… #6: verbos",
+ "theme": "light",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 verbos que usarás cada día (1/3)\n¿Qué significa?",
+   "jp": "行く",
+   "kana": "いく",
+   "romaji": "いく · iku",
+   "meaning": "ir",
+   "countdown": 3,
+   "say": "いく"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Y este?",
+   "jp": "来る",
+   "kana": "くる",
+   "romaji": "くる · kuru",
+   "meaning": "venir",
+   "countdown": 3,
+   "say": "くる"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y el último?",
+   "jp": "帰る",
+   "kana": "かえる",
+   "romaji": "かえる · kaeru",
+   "meaning": "volver (a casa)",
+   "countdown": 3,
+   "say": "かえる"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senri-kappa.vercel.app",
+   "duration": 2.5
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "title": "3 palabras de… #5: los colores",
+ "theme": "light",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 colores en japonés (1/3)\n¿Qué significa?",
+   "jp": "赤い",
+   "kana": "あかい",
+   "romaji": "あかい · akai",
+   "meaning": "rojo",
+   "countdown": 3,
+   "say": "あかい"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Y este?",
+   "jp": "青い",
+   "kana": "あおい",
+   "romaji": "あおい · aoi",
+   "meaning": "azul",
+   "countdown": 3,
+   "say": "あおい"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y el último?",
+   "jp": "黒い",
+   "kana": "くろい",
+   "romaji": "くろい · kuroi",
+   "meaning": "negro",
+   "countdown": 3,
+   "say": "くろい"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senri-kappa.vercel.app",
+   "duration": 2.5
+  }
+ ]
+}

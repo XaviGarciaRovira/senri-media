@@ -72,15 +72,15 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-11-29 | 11:30 | Dilo en japonés #1 | icones: 傘, 時計, 花 · clar · llavor 22 | IG, YT, TT | programat (vidIQ) |
 | 2026-11-29 | 19:30 | Carrusel #19 | Repaso de la semana (右/左, お金, 昨日/明日, 時計, ぬ/め, 水を飲みたいです) | IG | programat (vidIQ) |
 | 2026-11-30 | 13:30 | Kanji del día #8 | 本 (quiz: 休) · fosc · llavor 23 | IG, YT, TT | esborrany |
-| 2026-12-01 | 20:30 | Parelles #4 | あ / お · あさ, あお, おかあさん · clar · llavor 24 | IG, YT, TT | esborrany |
+| 2026-12-01 | 20:30 | 3 palabras de… #5 | los colores: 赤い, 青い, 黒い · clar · llavor 30 | IG, YT, TT | esborrany |
 | 2026-12-02 | 13:30 | Sobrevive en Japón #3 (cartel) | salida 北/南 (estació) · fosc · llavor 25 | IG, YT, TT | esborrany |
 | 2026-12-02 | 20:30 | Carrusel #20 (situació) | En el restaurante: いらっしゃいませ すみません 箸 おいしい いただきます + 注文をお願いします (u14), g6, g9 + quiz ごちそうさまでした | IG | esborrany |
-| 2026-12-03 | 20:30 | Kanji del día #9 | 見 (quiz: 聞) · clar · llavor 26 | IG, YT, TT | esborrany |
+| 2026-12-03 | 20:30 | 3 palabras de… #6 | verbos: 行く, 来る, 帰る · clar · llavor 31 | IG, YT, TT | esborrany |
 | 2026-12-04 | 13:30 | 3 palabras de… #4 | saludos: おはようございます, こんにちは, こんばんは · fosc · llavor 27 | IG, YT, TT | esborrany |
 | 2026-12-04 | 20:30 | Carrusel #21 (gramàtica) | Por favor: 〜てください (g14) + 〜ないでください (g23) | IG | esborrany |
 | 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT, TT | esborrany |
 | 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT, TT | esborrany |
-| 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | esborrany |
+| 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana (inclou 見る i 聞く, que finalment no surten en vídeo) | IG | esborrany |
 
 ## Setmana del 23 nov (preparada el 22 nov)
 - Proves: (1) parelles amb **fons clar** (ぬ/め, dt 24) per comparar el % «se quedaron» de YT amb els 4 foscos (9,8–12,4 %); (2) «3 palabras de…» obre amb la **primera paraula gran + pregunta** (escena `guess`, dv 27), com es va decidir el 16 nov; (3) Kanji del día #6 en format «X vs Y» (右/左), com 人/入.
@@ -91,10 +91,11 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - Pla nou: 3 carrusels (dc situació, dv gramàtica, dg repàs) i cartell 2 cops (dc, ds). Hores invertides respecte a la setmana del 23 (dl/dc/dv 13:30, dt/dj 20:30).
 - Decisions del resum del 16 nov aplicades: «Si sabes katakana…» #2 el dg (paraules que un hispanoparlant endevina: ゼロ, ラジオ, カレンダー; si torna a passar de 500 d'abast, sèrie fixa) i Kanji del día d'un sol kanji (本, 見) per veure si el 手 de TikTok és repetible.
 - Vídeo curt de la setmana: els dos cartells (9,9 s, una sola pregunta).
+- **Canvi del 29 nov (aprovat per Xavi), amb les dades d'IG de la setmana del 23 (vidIQ, 29 nov 19:50):** els dos únics reels que passen de 1.000 visualitzacions són «guess» ×3: 3 palabras #3 el tiempo (1.345, 31 desats, 8 compartits) i katakana #1 (1.362, 12 desats, 7 compartits). La resta, 127–330: cartells 266 i 187 (però el % vist més alt, 52–56 %), ぬ/め 186, 金 149, 右/左 140, 手 156. Per això la parella あ/お (dt) i el kanji 見 (dj) es canvien per «3 palabras de…» en format guess (colors i verbs). Es manté el kanji 本 (dl) per la prova de TikTok i els dos cartells. Setmana: 4 de 7 vídeos guess. Si tornen a guanyar, el guess passa a ser el format principal.
 - YouTube: màxim 3 pujades al dia a vidIQ → programar els shorts repartits en 3 dies.
 
 ## Esborranys a vidIQ (setmana del 30 nov, pendents de l'«endavant») · postId / revision
-Vídeos (IG + YT + TT, hores comprovades): 30 13:30 本 f8727250-2827-497e-97e5-67d897c7a6bf / 13a8d875-29887c7e-62b4bed5 · 1 20:30 あ/お d45601da-c129-4ceb-9c43-a27e64080f8b / 373edbf5-6e645311-a042ebbd · 2 13:30 Sobrevive #3 2102b729-58ee-4f55-8902-983f18e6495b / 6ae3a5c6-934d15fe-f0da87a0 · 3 20:30 見 57cc9e4c-d892-4dd1-8fe4-e4f1465bc409 / 37e3b104-57d5deda-5ef3efad · 4 13:30 saludos 81f8f8f9-c0ed-4672-b24f-96b0f4a0ef76 / 2e465a8c-390a5be0-5fcf08d0 · 5 20:30 Sobrevive #4 f94182b1-913a-4149-8df6-588717ed1426 / 15d5418e-8e68d4e8-f34d703c · 6 11:30 katakana #2 9bae08bf-05db-44e6-9ba4-21c3bff21ce5 / be021c46-e7a18d9f-f58402f0
+Vídeos (IG + YT + TT, hores comprovades): 30 13:30 本 f8727250-2827-497e-97e5-67d897c7a6bf / 13a8d875-29887c7e-62b4bed5 · 1 20:30 colores (abans あ/お) d45601da-c129-4ceb-9c43-a27e64080f8b / 373edbf5-6e645311-a042ebbd · 2 13:30 Sobrevive #3 2102b729-58ee-4f55-8902-983f18e6495b / 6ae3a5c6-934d15fe-f0da87a0 · 3 20:30 verbos (abans 見) 57cc9e4c-d892-4dd1-8fe4-e4f1465bc409 / 37e3b104-57d5deda-5ef3efad · 4 13:30 saludos 81f8f8f9-c0ed-4672-b24f-96b0f4a0ef76 / 2e465a8c-390a5be0-5fcf08d0 · 5 20:30 Sobrevive #4 f94182b1-913a-4149-8df6-588717ed1426 / 15d5418e-8e68d4e8-f34d703c · 6 11:30 katakana #2 9bae08bf-05db-44e6-9ba4-21c3bff21ce5 / be021c46-e7a18d9f-f58402f0
 Carrusels (IG): 2 20:30 restaurante 77e4f821-08df-4574-9d1a-aa95f464c8df / 42196485 · 4 20:30 てください 7a12bf23-52ba-44b5-8b80-33e37cefb92f / 8b32d51a · 6 19:30 repaso fe43b45f-4424-4e15-8839-f466cea019c6 / ff32145d
 
 ## Programats a vidIQ (setmana del 23 nov, «endavant» de Xavi el 22 nov) · postId / revision
@@ -258,4 +259,4 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 16 13:30 雨 A 1281771298705653937 · 16 18:30 雨 B (trial) 7118371957775483786 · 16 20:30 carr. katakana v2 -4779296519501035086 · 17 13:30 carr. parejas -5854539274802936529 · 17 20:30 ソ/ン 6105152511694620473 · 18 13:30 cartel -2235423624247097806 · 18 20:30 carr. familia 1593905415992004114 · 19 13:30 carr. 学 5057611344700195959 · 19 20:30 手 3284237774253410069 · 20 13:30 compras -6669598357699343941 · 20 20:30 carr. を 7501078870691695107 · 21 13:30 carr. quiz kanji -7701801460244657786 · 21 20:30 repaso 472348895330583282 · 22 11:30 katakana 405735511462661185 · 22 19:30 carr. repaso -240370088255534466
 
 ## Llavors de música fetes servir
-1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23–29 (setmana del 30 nov). La pròxima: 30.
+1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov). La pròxima: 32.
