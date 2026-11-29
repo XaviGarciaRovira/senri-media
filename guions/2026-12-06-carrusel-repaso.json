@@ -90,18 +90,6 @@
      "meaning": "libro"
     },
     {
-     "jp": "見る",
-     "kana": "みる",
-     "romaji": "miru",
-     "meaning": "mirar, ver"
-    },
-    {
-     "jp": "聞く",
-     "kana": "きく",
-     "romaji": "kiku",
-     "meaning": "escuchar; preguntar"
-    },
-    {
      "jp": "北",
      "kana": "きた",
      "romaji": "kita",
@@ -112,6 +100,18 @@
      "kana": "みなみ",
      "romaji": "minami",
      "meaning": "sur"
+    },
+    {
+     "jp": "赤い",
+     "kana": "あかい",
+     "romaji": "akai",
+     "meaning": "rojo"
+    },
+    {
+     "jp": "帰る",
+     "kana": "かえる",
+     "romaji": "kaeru",
+     "meaning": "volver (a casa)"
     },
     {
      "jp": "カレンダー",

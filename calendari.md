@@ -80,7 +80,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-04 | 20:30 | Carrusel #21 (gramàtica) | Por favor: 〜てください (g14) + 〜ないでください (g23) | IG | esborrany |
 | 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT, TT | esborrany |
 | 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT, TT | esborrany |
-| 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana (inclou 見る i 聞く, que finalment no surten en vídeo) | IG | esborrany |
+| 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | esborrany |
 
 ## Setmana del 23 nov (preparada el 22 nov)
 - Proves: (1) parelles amb **fons clar** (ぬ/め, dt 24) per comparar el % «se quedaron» de YT amb els 4 foscos (9,8–12,4 %); (2) «3 palabras de…» obre amb la **primera paraula gran + pregunta** (escena `guess`, dv 27), com es va decidir el 16 nov; (3) Kanji del día #6 en format «X vs Y» (右/左), com 人/入.
