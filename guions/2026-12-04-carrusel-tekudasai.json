@@ -1,0 +1,72 @@
+{
+ "theme": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Gramática N5 · desde cero",
+   "title": "Cómo pedir algo **por favor** en japonés",
+   "big": "〜てください",
+   "sub": "La fórmula y 6 frases para usarla"
+  },
+  {
+   "type": "text",
+   "title": "La fórmula",
+   "big": "話して＋ください",
+   "text": "Verbo en forma **て** + **ください**.\n話します (hablo) → 話してください (habla, por favor)."
+  },
+  {
+   "type": "sentences",
+   "title": "Frases que puedes usar",
+   "items": [
+    {
+     "jp": "日本語{にほんご} [で] 話{はな}してください 。",
+     "es": "Habla en japonés, por favor."
+    },
+    {
+     "jp": "ここ [に] 名前{なまえ} [を] 書{か}いてください 。",
+     "es": "Escribe tu nombre aquí, por favor."
+    },
+    {
+     "jp": "窓{まど} [を] 閉{し}めてください 。",
+     "es": "Cierra la ventana, por favor."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Cómo se hace la forma て",
+   "text": "Grupo 2: 食べる → 食べ**て**\nGrupo 1, según el final:\nう・つ・る → **って** · む・ぶ・ぬ → **んで**\nく → **いて** · ぐ → **いで** · す → **して**\n行く → **行って**\nする → して · 来る → 来て"
+  },
+  {
+   "type": "sentences",
+   "title": "Dos más",
+   "items": [
+    {
+     "jp": "先生{せんせい} [に] 聞{き}いてください 。",
+     "es": "Pregúntaselo al profesor, por favor."
+    },
+    {
+     "jp": "明日{あした} 九時{くじ} [に] 来{き}てください 。",
+     "es": "Ven mañana a las nueve, por favor."
+    }
+   ],
+   "note": "聞く → 聞**いて** · 来る → **来て**"
+  },
+  {
+   "type": "sentences",
+   "title": "Y para pedir que **no** lo hagan",
+   "items": [
+    {
+     "jp": "図書館{としょかん} [で] 話{はな}さないでください 。",
+     "es": "No hables en la biblioteca, por favor."
+    }
+   ],
+   "note": "Forma **-ない** + **でください**: 話さない → 話さないでください."
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Ordena frases y conjuga verbos · enlace en el perfil"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Repaso · semana 4",
+   "title": "¿Cuántas aciertas de **esta semana**?",
+   "big": "本 見",
+   "sub": "3 preguntas · la respuesta, en la siguiente"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "prompt": "本",
+   "options": [
+    "libro",
+    "descansar",
+    "escuchar"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "prompt": "本",
+   "options": [
+    "libro",
+    "descansar",
+    "escuchar"
+   ],
+   "answer": 0,
+   "show_answer": true,
+   "foot": "Un árbol (木) con una marca en la raíz."
+  },
+  {
+   "type": "quiz",
+   "question": "Tu hotel está en la salida sur. ¿Cuál es el **sur**?",
+   "options": [
+    "北",
+    "南",
+    "見"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Tu hotel está en la salida sur. ¿Cuál es el **sur**?",
+   "options": [
+    "北",
+    "南",
+    "見"
+   ],
+   "answer": 1,
+   "show_answer": true,
+   "foot": "北 es el norte; 見 significa ver."
+  },
+  {
+   "type": "quiz",
+   "question": "Llegas a casa de un amigo a las 8 de la noche. ¿Qué dices?",
+   "options": [
+    "おはようございます",
+    "こんばんは",
+    "おやすみなさい"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Llegas a casa de un amigo a las 8 de la noche. ¿Qué dices?",
+   "options": [
+    "おはようございます",
+    "こんばんは",
+    "おやすみなさい"
+   ],
+   "answer": 1,
+   "show_answer": true,
+   "foot": "おやすみなさい es al **irse a dormir**."
+  },
+  {
+   "type": "list",
+   "title": "Palabras de la semana",
+   "items": [
+    {
+     "jp": "本",
+     "kana": "ほん",
+     "romaji": "hon",
+     "meaning": "libro"
+    },
+    {
+     "jp": "見る",
+     "kana": "みる",
+     "romaji": "miru",
+     "meaning": "mirar, ver"
+    },
+    {
+     "jp": "聞く",
+     "kana": "きく",
+     "romaji": "kiku",
+     "meaning": "escuchar; preguntar"
+    },
+    {
+     "jp": "北",
+     "kana": "きた",
+     "romaji": "kita",
+     "meaning": "norte"
+    },
+    {
+     "jp": "南",
+     "kana": "みなみ",
+     "romaji": "minami",
+     "meaning": "sur"
+    },
+    {
+     "jp": "カレンダー",
+     "romaji": "karendaa",
+     "meaning": "calendario"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Repaso espaciado cada día · enlace en el perfil"
+  }
+ ]
+}

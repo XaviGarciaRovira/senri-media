@@ -1,0 +1,106 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Viaje a Japón · N5",
+   "title": "Lo que oirás y dirás en un **restaurante**",
+   "big": "いただきます",
+   "sub": "5 palabras y las frases para usarlas"
+  },
+  {
+   "type": "list",
+   "title": "5 palabras para el restaurante",
+   "items": [
+    {
+     "jp": "いらっしゃいませ",
+     "romaji": "irasshaimase",
+     "meaning": "bienvenidos"
+    },
+    {
+     "jp": "すみません",
+     "romaji": "sumimasen",
+     "meaning": "disculpe (para llamar)"
+    },
+    {
+     "jp": "箸",
+     "kana": "はし",
+     "romaji": "hashi",
+     "meaning": "palillos"
+    },
+    {
+     "jp": "美味しい",
+     "kana": "おいしい",
+     "romaji": "oishii",
+     "meaning": "rico, delicioso"
+    },
+    {
+     "jp": "いただきます",
+     "romaji": "itadakimasu",
+     "meaning": "antes de comer"
+    }
+   ],
+   "note": "いらっしゃいませ lo dice el personal al **entrar** tú."
+  },
+  {
+   "type": "sentences",
+   "title": "Para pedir",
+   "items": [
+    {
+     "jp": "注文{ちゅうもん} [を] お願{ねが}い します 。",
+     "es": "Quería pedir, por favor."
+    }
+   ],
+   "note": "Primero llama con **すみません** y después pide."
+  },
+  {
+   "type": "sentences",
+   "title": "Mientras comes",
+   "items": [
+    {
+     "jp": "箸{はし} [で] ご飯{ごはん} [を] 食{た}べます 。",
+     "es": "Como el arroz con palillos."
+    },
+    {
+     "jp": "この 料理{りょうり} [は] とても おいしい です 。",
+     "es": "Este plato está muy rico."
+    }
+   ],
+   "note": "で dice **con qué** haces algo: 箸で, con palillos."
+  },
+  {
+   "type": "text",
+   "title": "Al empezar y al terminar",
+   "big": "ごちそうさま",
+   "text": "Antes de comer: **いただきます**.\nAl terminar: **ごちそうさまでした** (gracias por la comida)."
+  },
+  {
+   "type": "quiz",
+   "question": "Terminas de comer. ¿Qué dices?",
+   "options": [
+    "いただきます",
+    "ごちそうさまでした",
+    "いらっしゃいませ"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Terminas de comer. ¿Qué dices?",
+   "options": [
+    "いただきます",
+    "ごちそうさまでした",
+    "いらっしゃいませ"
+   ],
+   "answer": 1,
+   "show_answer": true,
+   "foot": "いただきます es **antes** de comer."
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Palabras y frases con audio · enlace en el perfil"
+  }
+ ]
+}

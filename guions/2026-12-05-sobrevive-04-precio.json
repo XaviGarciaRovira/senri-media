@@ -1,0 +1,28 @@
+{
+ "title": "Sobrevive en Japón #4: el precio",
+ "lang": "es",
+ "theme": "light",
+ "scenes": [
+  {
+   "type": "sign",
+   "series": "Sobrevive en Japón #4",
+   "question": "Quieres **una manzana**.\n¿Cuánto pagas?",
+   "style": "pizarra",
+   "rows": [
+    {
+     "jp": "りんご",
+     "price": "百五十円",
+     "meaning": "manzana · **150 yenes**",
+     "romaji": "hyaku gojuu en",
+     "say": "りんご"
+    }
+   ],
+   "note": "百 = 100 · 五十 = 50 · 円 = yen"
+  },
+  {
+   "type": "cta",
+   "text": "¿Acertaste? Comenta **〇** o **×**",
+   "sub": "Aprende japonés gratis con Senri · enlace en el perfil"
+  }
+ ]
+}

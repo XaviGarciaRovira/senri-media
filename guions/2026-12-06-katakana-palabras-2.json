@@ -1,0 +1,42 @@
+{
+ "title": "Si sabes katakana… #2",
+ "theme": "dark",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "Si sabes katakana, ya sabes estas palabras (1/3)",
+   "jp": "ゼロ",
+   "romaji": "zero",
+   "meaning": "cero",
+   "countdown": 3
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Qué significa?",
+   "jp": "ラジオ",
+   "romaji": "rajio",
+   "meaning": "radio",
+   "countdown": 3
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y esta?",
+   "jp": "カレンダー",
+   "romaji": "karendaa",
+   "meaning": "calendario",
+   "countdown": 3
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senri-kappa.vercel.app",
+   "duration": 2.5
+  }
+ ]
+}

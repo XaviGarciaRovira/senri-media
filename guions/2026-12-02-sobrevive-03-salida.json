@@ -1,0 +1,35 @@
+{
+ "title": "Sobrevive en Japón #3: la salida",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "sign",
+   "series": "Sobrevive en Japón #3",
+   "question": "Tu hotel está en la salida **sur**.\n¿Hacia dónde vas?",
+   "style": "estacion",
+   "rows": [
+    {
+     "jp": "北",
+     "arrow": "←",
+     "meaning": "norte",
+     "romaji": "kita",
+     "say": "きた"
+    },
+    {
+     "jp": "南",
+     "arrow": "→",
+     "meaning": "sur",
+     "romaji": "minami",
+     "say": "みなみ"
+    }
+   ],
+   "note": "北 = dos personas de espaldas: el **norte**"
+  },
+  {
+   "type": "cta",
+   "text": "¿Acertaste? Comenta **〇** o **×**",
+   "sub": "Aprende japonés gratis con Senri · enlace en el perfil"
+  }
+ ]
+}

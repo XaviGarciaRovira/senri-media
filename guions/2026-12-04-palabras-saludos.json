@@ -1,0 +1,46 @@
+{
+ "title": "3 palabras de… #4: saludos",
+ "theme": "dark",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 saludos que usarás cada día (1/3)\n¿Qué significa?",
+   "jp": "おはようございます",
+   "romaji": "ohayou gozaimasu",
+   "meaning": "buenos días",
+   "countdown": 3,
+   "say": "おはようございます"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Y este?",
+   "jp": "こんにちは",
+   "romaji": "konnichiwa",
+   "meaning": "hola, buenas tardes",
+   "countdown": 3,
+   "say": "こんにちは",
+   "note": "Ojo: el último は se lee **wa**"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y el último?",
+   "jp": "こんばんは",
+   "romaji": "konbanwa",
+   "meaning": "buenas noches (al encontrarse)",
+   "countdown": 3,
+   "say": "こんばんは"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántos sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senri-kappa.vercel.app",
+   "duration": 2.5
+  }
+ ]
+}

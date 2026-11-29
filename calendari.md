@@ -71,11 +71,27 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-11-28 | 20:30 | Sobrevive en Japón #2 (cartel) | pissarra お茶/水 (¥0) · vidIQ 500951ef | IG, YT, TT | programat (vidIQ) |
 | 2026-11-29 | 11:30 | Dilo en japonés #1 | icones: 傘, 時計, 花 · clar · llavor 22 | IG, YT, TT | programat (vidIQ) |
 | 2026-11-29 | 19:30 | Carrusel #19 | Repaso de la semana (右/左, お金, 昨日/明日, 時計, ぬ/め, 水を飲みたいです) | IG | programat (vidIQ) |
+| 2026-11-30 | 13:30 | Kanji del día #8 | 本 (quiz: 休) · fosc · llavor 23 | IG, YT, TT | esborrany |
+| 2026-12-01 | 20:30 | Parelles #4 | あ / お · あさ, あお, おかあさん · clar · llavor 24 | IG, YT, TT | esborrany |
+| 2026-12-02 | 13:30 | Sobrevive en Japón #3 (cartel) | salida 北/南 (estació) · fosc · llavor 25 | IG, YT, TT | esborrany |
+| 2026-12-02 | 20:30 | Carrusel #20 (situació) | En el restaurante: いらっしゃいませ すみません 箸 おいしい いただきます + 注文をお願いします (u14), g6, g9 + quiz ごちそうさまでした | IG | esborrany |
+| 2026-12-03 | 20:30 | Kanji del día #9 | 見 (quiz: 聞) · clar · llavor 26 | IG, YT, TT | esborrany |
+| 2026-12-04 | 13:30 | 3 palabras de… #4 | saludos: おはようございます, こんにちは, こんばんは · fosc · llavor 27 | IG, YT, TT | esborrany |
+| 2026-12-04 | 20:30 | Carrusel #21 (gramàtica) | Por favor: 〜てください (g14) + 〜ないでください (g23) | IG | esborrany |
+| 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT, TT | esborrany |
+| 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT, TT | esborrany |
+| 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | esborrany |
 
 ## Setmana del 23 nov (preparada el 22 nov)
 - Proves: (1) parelles amb **fons clar** (ぬ/め, dt 24) per comparar el % «se quedaron» de YT amb els 4 foscos (9,8–12,4 %); (2) «3 palabras de…» obre amb la **primera paraula gran + pregunta** (escena `guess`, dv 27), com es va decidir el 16 nov; (3) Kanji del día #6 en format «X vs Y» (右/左), com 人/入.
 - Carrusels cap a frases útils (decisió del 19 nov): estació, 〜たい, quiz de partícules; només una taula de referència (yōon) i amb repte al davant.
 - Eina: `render_carousel.py` ara redueix els kana de dues lletres (きゃ…) a les taules perquè no es parteixin.
+
+## Setmana del 30 nov (preparada el 29 nov)
+- Pla nou: 3 carrusels (dc situació, dv gramàtica, dg repàs) i cartell 2 cops (dc, ds). Hores invertides respecte a la setmana del 23 (dl/dc/dv 13:30, dt/dj 20:30).
+- Decisions del resum del 16 nov aplicades: «Si sabes katakana…» #2 el dg (paraules que un hispanoparlant endevina: ゼロ, ラジオ, カレンダー; si torna a passar de 500 d'abast, sèrie fixa) i Kanji del día d'un sol kanji (本, 見) per veure si el 手 de TikTok és repetible.
+- Vídeo curt de la setmana: els dos cartells (9,9 s, una sola pregunta).
+- YouTube: màxim 3 pujades al dia a vidIQ → programar els shorts repartits en 3 dies.
 
 ## Programats a vidIQ (setmana del 23 nov, «endavant» de Xavi el 22 nov) · postId / revision
 - vidIQ gratuït: **màxim 3 pujades a YouTube al dia** (es reinicia a mitjanit del Pacífic, 9:00 a Madrid). Els YT de 27 i 29 nov es van programar el 23 nov a les 9:18. Per a les setmanes següents: repartir la programació dels shorts de YouTube en 2–3 dies o programar-los a mesura.
@@ -238,4 +254,4 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 16 13:30 雨 A 1281771298705653937 · 16 18:30 雨 B (trial) 7118371957775483786 · 16 20:30 carr. katakana v2 -4779296519501035086 · 17 13:30 carr. parejas -5854539274802936529 · 17 20:30 ソ/ン 6105152511694620473 · 18 13:30 cartel -2235423624247097806 · 18 20:30 carr. familia 1593905415992004114 · 19 13:30 carr. 学 5057611344700195959 · 19 20:30 手 3284237774253410069 · 20 13:30 compras -6669598357699343941 · 20 20:30 carr. を 7501078870691695107 · 21 13:30 carr. quiz kanji -7701801460244657786 · 21 20:30 repaso 472348895330583282 · 22 11:30 katakana 405735511462661185 · 22 19:30 carr. repaso -240370088255534466
 
 ## Llavors de música fetes servir
-1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov). La pròxima: 23.
+1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23–29 (setmana del 30 nov). La pròxima: 30.
