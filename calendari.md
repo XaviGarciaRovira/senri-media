@@ -71,16 +71,16 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-11-28 | 20:30 | Sobrevive en Japón #2 (cartel) | pissarra お茶/水 (¥0) · vidIQ 500951ef | IG, YT, TT | programat (vidIQ) |
 | 2026-11-29 | 11:30 | Dilo en japonés #1 | icones: 傘, 時計, 花 · clar · llavor 22 | IG, YT, TT | programat (vidIQ) |
 | 2026-11-29 | 19:30 | Carrusel #19 | Repaso de la semana (右/左, お金, 昨日/明日, 時計, ぬ/め, 水を飲みたいです) | IG | programat (vidIQ) |
-| 2026-11-30 | 13:30 | Kanji del día #8 | 本 (quiz: 休) · fosc · llavor 23 | IG, YT, TT | esborrany |
-| 2026-12-01 | 20:30 | 3 palabras de… #5 | los colores: 赤い, 青い, 黒い · clar · llavor 30 | IG, YT, TT | esborrany |
-| 2026-12-02 | 13:30 | Sobrevive en Japón #3 (cartel) | salida 北/南 (estació) · fosc · llavor 25 | IG, YT, TT | esborrany |
-| 2026-12-02 | 20:30 | Carrusel #20 (situació) | En el restaurante: いらっしゃいませ すみません 箸 おいしい いただきます + 注文をお願いします (u14), g6, g9 + quiz ごちそうさまでした | IG | esborrany |
-| 2026-12-03 | 20:30 | 3 palabras de… #6 | verbos: 行く, 来る, 帰る · clar · llavor 31 | IG, YT, TT | esborrany |
-| 2026-12-04 | 13:30 | 3 palabras de… #4 | saludos: おはようございます, こんにちは, こんばんは · fosc · llavor 27 | IG, YT, TT | esborrany |
-| 2026-12-04 | 20:30 | Carrusel #21 (gramàtica) | Por favor: 〜てください (g14) + 〜ないでください (g23) | IG | esborrany |
-| 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT, TT | esborrany |
-| 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT, TT | esborrany |
-| 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | esborrany |
+| 2026-11-30 | 13:30 | Kanji del día #8 | 本 (quiz: 休) · fosc · llavor 23 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-01 | 20:30 | 3 palabras de… #5 | los colores: 赤い, 青い, 黒い · clar · llavor 30 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-02 | 13:30 | Sobrevive en Japón #3 (cartel) | salida 北/南 (estació) · fosc · llavor 25 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-02 | 20:30 | Carrusel #20 (situació) | En el restaurante: いらっしゃいませ すみません 箸 おいしい いただきます + 注文をお願いします (u14), g6, g9 + quiz ごちそうさまでした | IG | programat (vidIQ) |
+| 2026-12-03 | 20:30 | 3 palabras de… #6 | verbos: 行く, 来る, 帰る · clar · llavor 31 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-04 | 13:30 | 3 palabras de… #4 | saludos: おはようございます, こんにちは, こんばんは · fosc · llavor 27 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-04 | 20:30 | Carrusel #21 (gramàtica) | Por favor: 〜てください (g14) + 〜ないでください (g23) | IG | programat (vidIQ) |
+| 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | programat (vidIQ) |
 
 ## Setmana del 23 nov (preparada el 22 nov)
 - Proves: (1) parelles amb **fons clar** (ぬ/め, dt 24) per comparar el % «se quedaron» de YT amb els 4 foscos (9,8–12,4 %); (2) «3 palabras de…» obre amb la **primera paraula gran + pregunta** (escena `guess`, dv 27), com es va decidir el 16 nov; (3) Kanji del día #6 en format «X vs Y» (右/左), com 人/入.
@@ -94,7 +94,9 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - **Canvi del 29 nov (aprovat per Xavi), amb les dades d'IG de la setmana del 23 (vidIQ, 29 nov 19:50):** els dos únics reels que passen de 1.000 visualitzacions són «guess» ×3: 3 palabras #3 el tiempo (1.345, 31 desats, 8 compartits) i katakana #1 (1.362, 12 desats, 7 compartits). La resta, 127–330: cartells 266 i 187 (però el % vist més alt, 52–56 %), ぬ/め 186, 金 149, 右/左 140, 手 156. Per això la parella あ/お (dt) i el kanji 見 (dj) es canvien per «3 palabras de…» en format guess (colors i verbs). Es manté el kanji 本 (dl) per la prova de TikTok i els dos cartells. Setmana: 4 de 7 vídeos guess. Si tornen a guanyar, el guess passa a ser el format principal.
 - YouTube: màxim 3 pujades al dia a vidIQ → programar els shorts repartits en 3 dies.
 
-## Esborranys a vidIQ (setmana del 30 nov, pendents de l'«endavant») · postId / revision
+## Programats a vidIQ (setmana del 30 nov, «endavant» de Xavi el 30 nov a les 7:38) · postId / revision
+- IG i TT de tot, i els 3 carrusels: programats el 30 nov a les 7:38.
+- YouTube (privats fins a l'hora): 本 LA5-aBGW5fY · colores K3DK_8CnML4 · Sobrevive #3 nkPI29jg4n0 (pujats el 30 nov a les 7:38). Pendents pel límit de 3 al dia: verbos, saludos i Sobrevive #4 (30 nov a les 9:05, recordatori trig_01PFiANnXAkCp45RukFUhbp1) i katakana #2 (1 des a les 9:05, trig_01Kc2w9BTg22A1DMAgXFEhxL).
 Vídeos (IG + YT + TT, hores comprovades): 30 13:30 本 f8727250-2827-497e-97e5-67d897c7a6bf / 13a8d875-29887c7e-62b4bed5 · 1 20:30 colores (abans あ/お) d45601da-c129-4ceb-9c43-a27e64080f8b / 37919438-c37f1315-e2b16313 · 2 13:30 Sobrevive #3 2102b729-58ee-4f55-8902-983f18e6495b / 6ae3a5c6-934d15fe-f0da87a0 · 3 20:30 verbos (abans 見) 57cc9e4c-d892-4dd1-8fe4-e4f1465bc409 / 0e4b9c31-3158df23-52d3e55c · 4 13:30 saludos 81f8f8f9-c0ed-4672-b24f-96b0f4a0ef76 / 2e465a8c-390a5be0-5fcf08d0 · 5 20:30 Sobrevive #4 f94182b1-913a-4149-8df6-588717ed1426 / 15d5418e-8e68d4e8-f34d703c · 6 11:30 katakana #2 9bae08bf-05db-44e6-9ba4-21c3bff21ce5 / be021c46-e7a18d9f-f58402f0
 Nota: en canviar el vídeo d'un esborrany, vidIQ esborra l'hora de YouTube; cal tornar-la a posar.
 Carrusels (IG): 2 20:30 restaurante 77e4f821-08df-4574-9d1a-aa95f464c8df / 42196485 · 4 20:30 てください 7a12bf23-52ba-44b5-8b80-33e37cefb92f / 8b32d51a · 6 19:30 repaso fe43b45f-4424-4e15-8839-f466cea019c6 / a47c69f1
