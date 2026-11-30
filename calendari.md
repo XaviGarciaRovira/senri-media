@@ -107,6 +107,47 @@ Carrusels (IG): 2 20:30 restaurante 77e4f821-08df-4574-9d1a-aa95f464c8df / 42196
 Vídeos (IG + YT + TT, hores comprovades): 23 20:30 右/左 60455d6a-45ac-48fb-99b6-3cea9efd07ce / 3ac24224-5a963d17-9cb7521e · 24 13:30 ぬ/め 658a0ce2-6447-4893-87d8-fe292c21ac0d / db7b6aa0-dc0073a2-e186e682 · 26 13:30 金 2a94618e-4bbc-4e4f-9035-f1ffd97944da / 08b73305-095ffe9b-10083149 · 27 20:30 tiempo 9a09f1fc-42a1-46b2-b1ef-551340eea6ab / 004b2388-a1eb9dec-e20db017 · 29 11:30 dilo 190a054b-9819-4c55-81fe-0646d8d26c6a / 4cdf7224-932a07dd-93ed612a
 Carrusels (IG): 23 13:30 yōon 1e8b0e1b-3ba8-41ba-9770-a26a28f67b8c / 294676a8 · 24 20:30 parejas ab705409-e161-47f9-af16-50bff5b9efea / 0e43b082 · 25 13:30 estación 41361889-9dac-4d77-a8b4-37d52ac1eea7 / 1bf60a8b · 26 20:30 食 ca0845aa-1828-4ed6-aa6f-9c20ef190401 / 228ebbb6 · 27 13:30 たい a3224510-f6b4-4b63-a5e4-1119f5e72d39 / 9298866d · 28 13:30 partículas 590c8019-0693-4a4f-9b89-de0d31c784e1 / 5b822437 · 29 19:30 repaso 57fae446-8fdf-451a-85df-85eefa2adae0 / 48db7563
 
+## Resum setmana del 23 nov 2026 (dades del 30 nov, 7:55)
+Fonts: Instagram amb Windsor.ai (al dia fins al 29 nov); YouTube amb vidIQ (visualitzacions actuals de cada short i Analytics 23–29 nov, que **no té els dies 28 i 29**: falten Sobrevive #2 i Dilo, i el tiempo només hi surt amb 336 de 651); TikTok amb Metricool (va endarrerit: el Dilo del 29 encara no hi és i el tiempo hi surt amb 0). «>3 s» = 1 − taxa d'omissió de Windsor.
+
+**Reels (IG) i Shorts (YT)**
+| Vídeo | Hora | IG abast | IG >3 s | IG temps mitjà | IG desats / comp. | YT visualitz. (30 nov) | YT engaged/views (23–27) | TikTok visualitz. |
+|---|---|---|---|---|---|---|---|---|
+| 右/左 (Kanji #6, fosc) | dl 20:30 | 112 | 35,7 % | 4,4 s | 1 / 0 | 97 | 16 % (15/92) | 239 |
+| ぬ/め (Parelles #3, clar) | dt 13:30 | 155 | 38,1 % | 4,8 s | 3 / 0 | 189 | 25 % (48/189) | 3 |
+| Sobrevive #1 (lavabo) | dc 20:30 | 212 | **45,6 %** | 4,6 s | 4 / 1 | **400** | 29 % (117/398) | **719** |
+| 金 (Kanji #7, fosc) | dj 13:30 | 122 | 38,3 % | 5,0 s | 1 / 1 | 47 | 26 % (11/43) | 6 |
+| **3 palabras #3 el tiempo (guess, clar)** | dv 20:30 | **1.184** | 41,6 % | **6,4 s** | **31 / 8** | **651** | **42 %** (141/336) | 0 (endarrerit) |
+| Sobrevive #2 (agua) | ds 20:30 | 155 | 43,1 % | 5,1 s | 1 / 0 | 295 | sense dades | 9 (endarrerit) |
+| Dilo en japonés #1 (icones, clar) | dg 11:30 | 117 | 40,5 % | 4,5 s | 2 / 0 | 27 (1 dia) | sense dades | sense dades |
+
+A TikTok també es van pujar dos reels antics el 23 nov: 雨 7 i ソ/ン 4.
+
+**Carrusels (IG)**
+| Carrusel | Hora | Abast | Visualitz. | Desats | Comp. |
+|---|---|---|---|---|---|
+| Yōon しゃしん | dl 13:30 | 34 | 70 | 1 | 0 |
+| 5 parejas hiragana | dt 20:30 | 24 | 60 | 2 | 0 |
+| En la estación | dc 13:30 | 16 | 40 | 1 | 0 |
+| Fitxa 食 | dj 20:30 | 19 | 41 | 1 | 0 |
+| Quiero: 〜たい | dv 13:30 | **40** | 65 | 1 | 0 |
+| Quiz partículas | ds 13:30 | 20 | 42 | 2 | 0 |
+| Repaso | dg 19:30 | 11 | 26 | 2 | 0 |
+
+- Seguidors IG (Metricool): 63 (22 nov) → 70 (28 nov), +7, el salt gran el dv 27 (62 → 69), el dia del tiempo. Subscriptors YT: 17 → 18 (27 nov; el 28 encara no hi és; Analytics: +1 del tiempo i +1 de ぬ/め). TikTok: sense dada de seguidors.
+- Millor: **3 palabras #3 el tiempo** (guess): abast 1.184 (×5,6 el segon), 31 desats i 8 compartits, el millor de YouTube en retenció (42 % engaged) i en visualitzacions (651), i 7 seguidors nous a IG aquell dia. Amb el katakana #1 de la setmana passada (1.180), **2 de 2 «guess» amb paraules passen de 1.100 d'abast**; cap altre reel d’aquestes dues setmanes ha passat de 283.
+- Pitjor: 右/左 (35,7 % >3 s, 16 % engaged a YT, el més baix) i 金 (47 visualitzacions a YT). El Dilo (guess amb icones) es queda a 117 d'abast: el que funciona és la paraula escrita que s'endevina, no el dibuix (n=1).
+- Sobrevive en Japón: el millor >3 s d'IG les dues vegades (45,6 % i 43,1 %), el 2n i 3r de YT (400 i 295) i el millor de TikTok de llarg (719). Format sòlid a les tres xarxes, però no porta gent nova a IG (155–212).
+- YouTube: el canal es recupera (tiempo 651, Sobrevive 400/295 contra ~100 la setmana passada). Fons: clars 25–42 % engaged (ぬ/め, tiempo) vs foscos 16–26 % (右/左, 金): continua la tendència, sense ser concloent.
+- TikTok: Sobrevive #1 719 i 右/左 239, la resta 0–9 (els del 27–29 encara poden pujar). Com la setmana passada, 1–3 vídeos s'enduen gairebé tot, sense relació amb IG.
+- Carrusels: 3 setmanes i 19 carrusels, abast 10–192 (aquesta setmana 11–40), 0 compartits en tota la setmana. Des d'avui en són 3 per setmana.
+- Hores: 13:30 (ぬ/め 155, 金 122) vs 20:30 (112–1.184; sense el tiempo, 112–212). Dues setmanes sense diferència clara: el format pesa més que l'hora. No es toquen.
+- Decisions per a la setmana del 7 des:
+  1. **Guess amb paraules com a format principal** (4–5 de 7 vídeos): «3 palabras de…» i «Si sabes katakana…», obrint amb la paraula gran + pregunta. Sense icones (el Dilo no ha funcionat). La setmana del 30 ja en porta 4: si colors, verbs, saludos i katakana #2 també passen de 500, queda fixat.
+  2. **Sobrevive en Japón es manté 2 cops per setmana** (és el que més reté a IG i el que porta TikTok). Kanji del día i parelles, com a molt 1 per setmana cadascun, amb fons clar.
+  3. Carrusels: si cap dels 3 d'aquesta setmana (restaurante, てください, repaso) passa de 100 d'abast, baixar a 1 per setmana (repàs del dg) i posar aquell temps en reels guess.
+- **Proposta per al Pla vigent (pendent de l'«endavant» de Xavi):** «Des del 7 des, el format principal és el guess amb paraules (4–5 reels per setmana), Sobrevive en Japón 2 cops per setmana i la resta de sèries (Kanji del día, parelles, Dilo) com a màxim 1 per setmana.» Motiu: dues setmanes seguides, l'únic reel per sobre de 1.000 d'abast és un guess amb paraules (1.180 i 1.184; la resta 112–283).
+
 ## Resum setmana del 16 nov 2026 (dades del 23 nov, 8:50)
 Fonts: Instagram amb Windsor.ai (més al dia que Metricool, que no tenia el 22 nov); YouTube amb vidIQ (visualitzacions actuals de cada short i, per al % que es queda, Analytics 16–22 nov, que encara no té ni el Repaso del 21 ni el katakana del 22); TikTok amb Metricool (només fins al 21 nov al matí). El Trial Reel 雨 B no surt a cap API.
 
