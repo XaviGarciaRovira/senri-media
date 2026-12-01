@@ -76,11 +76,11 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-01 | 20:30 | 3 palabras de… #5 | los colores: 赤い, 青い, 黒い · clar · llavor 30 | IG, YT, TT | programat (vidIQ) |
 | 2026-12-02 | 13:30 | Sobrevive en Japón #3 (cartel) | salida 北/南 (estació) · fosc · llavor 25 | IG, YT, TT | programat (vidIQ) |
 | 2026-12-02 | 20:30 | Carrusel #20 (situació) | En el restaurante: いらっしゃいませ すみません 箸 おいしい いただきます + 注文をお願いします (u14), g6, g9 + quiz ごちそうさまでした | IG | programat (vidIQ) |
-| 2026-12-03 | 20:30 | 3 palabras de… #6 | verbos: 行く, 来る, 帰る · clar · llavor 31 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-03 | 20:30 | 3 palabras de… #6 | verbos: 行く, 来る, 帰る · clar · llavor 31 | IG, YT (vidIQ) · TT a mà (prova) | programat; TT el penja Xavi des de l'app amb so en tendència |
 | 2026-12-04 | 13:30 | 3 palabras de… #4 | saludos: おはようございます, こんにちは, こんばんは · fosc · llavor 27 | IG, YT, TT | programat (vidIQ) |
 | 2026-12-04 | 20:30 | Carrusel #21 (gramàtica) | Por favor: 〜てください (g14) + 〜ないでください (g23) | IG | programat (vidIQ) |
 | 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT, TT | programat (vidIQ) |
-| 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT (vidIQ) · TT a mà (prova) | programat; TT el penja Xavi des de l'app amb so en tendència |
 | 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | programat (vidIQ) |
 
 ## Setmana del 23 nov (preparada el 22 nov)
@@ -313,3 +313,10 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 - Instagram: 70 seguidors (igual que el 28 nov). 30 dies: 11.557 visualitzacions, 6.922 d'abast, 139 desats, 26 compartits.
 - TikTok: **els vídeos de 24–25 s no arrenquen**: tiempo 0, Dilo 0 i katakana #1 6 visualitzacions (els tres de 24 s). Els de 9–15 s: Sobrevive #1 720, 手 256, 右/左 239, さかな 223. Pendent que Xavi miri a l'app si el tiempo i el Dilo tenen algun avís. Proposta: a TikTok, guess de 2 paraules (~15 s) en lloc de 3.
 - YouTube: tiempo 654, katakana #1 414, Sobrevive #1 400 i #2 295; la resta 21–189.
+
+## Prova TikTok: app vs vidIQ (aprovada per Xavi l'1 des)
+- Motiu: des del 26 nov cap vídeo de TikTok passa de 24 visualitzacions (tiempo 0, Dilo 0) sense avisos; causa probable, el compte sembla automàtic (tot per API, sense activitat, ràfega de 3/dia del 19–23 nov) i sense so de TikTok.
+- Xavi, 10 min al dia: fer servir @senriapp com una persona (mirar vídeos de japonès, seguir 10–15 comptes, likes, respondre comentaris).
+- Setmana del 30 nov: guess per vidIQ = colores (dt 1) i saludos (dv 4) · guess penjats per Xavi des de l'app amb so en tendència a volum baix = verbos (dj 3, 20:30) i katakana #2 (dg 6, 11:30). El TikTok de verbos i katakana #2 a vidIQ s'ha passat a esborrany (no surt). Sobrevive #3 i #4 continuen per vidIQ.
+- Mesura: visualitzacions al cap de 48 h i % de «Para ti» a Fuentes de tráfico. Màxim 1 vídeo al dia a TikTok, sense ràfegues.
+- La tasca de diumenge: si la prova encara no té resultat, deixar 2 guess de la setmana per penjar a mà (enviar-los a Xavi amb el text) i la resta per vidIQ.
