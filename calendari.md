@@ -307,3 +307,9 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 
 ## Llavors de música fetes servir
 1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov). La pròxima: 32.
+
+## Revisió de l'estat (1 des, 10:00, vidIQ)
+- Programació: setmana del 30 nov completa a IG, YT i TT, cap error a vidIQ. La tasca de diumenge 6 des prepara la del 7 des; el resum de dilluns 7 des ara agafa Instagram i TikTok de vidIQ (Windsor era de prova).
+- Instagram: 70 seguidors (igual que el 28 nov). 30 dies: 11.557 visualitzacions, 6.922 d'abast, 139 desats, 26 compartits.
+- TikTok: **els vídeos de 24–25 s no arrenquen**: tiempo 0, Dilo 0 i katakana #1 6 visualitzacions (els tres de 24 s). Els de 9–15 s: Sobrevive #1 720, 手 256, 右/左 239, さかな 223. Pendent que Xavi miri a l'app si el tiempo i el Dilo tenen algun avís. Proposta: a TikTok, guess de 2 paraules (~15 s) en lloc de 3.
+- YouTube: tiempo 654, katakana #1 414, Sobrevive #1 400 i #2 295; la resta 21–189.
