@@ -4,6 +4,7 @@ Registre de tot el que es publica, per no repetir contingut i per seguir les sè
 Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus Europe/Madrid.
 
 ## Pla vigent (des del 11 nov 2026)
+- **Decisió (4 des, aprovada per Xavi): des del 4 des, TOTS els vídeos de TikTok els penja Xavi a mà des de l'app**, amb un so de TikTok per sota del 10 % de volum. A vidIQ, els vídeos només porten destinació INSTAGRAM i YOUTUBE (mai TIKTOK). Per a cada vídeo, una tasca programada d'un sol cop 20 min abans de l'hora li envia el vídeo, 2–3 sons en tendència i el text per enganxar. Motiu: verbos a mà 725 visualitzacions vs colores per vidIQ 7 (mateix format i durada).
 - Instagram: 2 publicacions al dia. Un reel (el vídeo del dia) i un **carrusel** (`render_carousel.py`, vegeu tools/senri-shorts/references/carrusels.md), separats unes 5–7 h: el carrusel va a l'hora que no fa servir el reel (reel 20:30 → carrusel 13:30; reel 13:30 → carrusel 20:30; diumenge reel 11:30 → carrusel 19:30). Motiu: els reels porten gent nova; els carrusels es desen i s'envien, i això fa que Instagram els ensenyi a més gent.
 - Decisió (30 nov, aprovada per Xavi): des del 7 des, **el format principal és el guess amb paraules** (4–5 reels per setmana: «3 palabras de…» i «Si sabes katakana…», obrint amb la paraula gran + pregunta, sense icones). **Sobrevive en Japón 2 cops per setmana.** Kanji del día, parelles i Dilo, com a màxim 1 per setmana cadascun, amb fons clar. Motiu: dues setmanes seguides, l'únic reel per sobre de 1.000 d'abast és un guess amb paraules (1.180 i 1.184; la resta 112–283). Vegeu «Resum setmana del 23 nov».
 - Decisió (23 nov, aprovada per Xavi): des del 30 nov, **3 carrusels per setmana** (dc, dv, dg) en lloc de 7, sempre «situació + frases» o quiz; dl, dt, dj i ds només el reel. Motiu: en 2 setmanes cap carrusel ha passat de 192 d'abast ni de 2 desats (reels: 124–1.180 i fins a 12 desats). Vegeu «Resum setmana del 16 nov».
@@ -77,9 +78,9 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-02 | 13:30 | Sobrevive en Japón #3 (cartel) | salida 北/南 (estació) · fosc · llavor 25 | IG, YT, TT | programat (vidIQ) |
 | 2026-12-02 | 20:30 | Carrusel #20 (situació) | En el restaurante: いらっしゃいませ すみません 箸 おいしい いただきます + 注文をお願いします (u14), g6, g9 + quiz ごちそうさまでした | IG | programat (vidIQ) |
 | 2026-12-03 | 20:30 | 3 palabras de… #6 | verbos: 行く, 来る, 帰る · clar · llavor 31 | IG, YT (vidIQ) · TT a mà (prova) | programat; TT el penja Xavi des de l'app amb so en tendència |
-| 2026-12-04 | 13:30 | 3 palabras de… #4 | saludos: おはようございます, こんにちは, こんばんは · fosc · llavor 27 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-04 | 13:30 | 3 palabras de… #4 | saludos: おはようございます, こんにちは, こんばんは · fosc · llavor 27 | IG, YT (vidIQ) · TT a mà | programat; TT el penja Xavi |
 | 2026-12-04 | 20:30 | Carrusel #21 (gramàtica) | Por favor: 〜てください (g14) + 〜ないでください (g23) | IG | programat (vidIQ) |
-| 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT, TT | programat (vidIQ) |
+| 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT (vidIQ) · TT a mà | programat; TT el penja Xavi |
 | 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT (vidIQ) · TT a mà (prova) | programat; TT el penja Xavi des de l'app amb so en tendència |
 | 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | programat (vidIQ) |
 
