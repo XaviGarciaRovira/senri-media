@@ -1,0 +1,42 @@
+{
+ "title": "Si sabes katakana… #4",
+ "theme": "light",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "Si sabes katakana, ya sabes estas palabras (1/3)",
+   "jp": "キロ",
+   "romaji": "kiro",
+   "meaning": "kilo",
+   "countdown": 3
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Qué significa?",
+   "jp": "トイレ",
+   "romaji": "toire",
+   "meaning": "baño, váter",
+   "countdown": 3
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y esta?",
+   "jp": "セーター",
+   "romaji": "seetaa",
+   "meaning": "jersey (suéter)",
+   "countdown": 3
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senri-kappa.vercel.app",
+   "duration": 2.5
+  }
+ ]
+}

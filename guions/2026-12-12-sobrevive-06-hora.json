@@ -1,0 +1,33 @@
+{
+ "title": "Sobrevive en Japón #6: la hora",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "sign",
+   "series": "Sobrevive en Japón #6",
+   "question": "Tu tren sale a las **9:00**.\n¿Cuál es?",
+   "style": "estacion",
+   "rows": [
+    {
+     "jp": "九時",
+     "meaning": "las **9**",
+     "romaji": "kuji",
+     "say": "くじ"
+    },
+    {
+     "jp": "七時",
+     "meaning": "las 7",
+     "romaji": "shichiji",
+     "say": "しちじ"
+    }
+   ],
+   "note": "七 = un 7 boca abajo · 時 = hora"
+  },
+  {
+   "type": "cta",
+   "text": "¿Acertaste? Comenta **〇** o **×**",
+   "sub": "Aprende japonés gratis con Senri · enlace en el perfil"
+  }
+ ]
+}

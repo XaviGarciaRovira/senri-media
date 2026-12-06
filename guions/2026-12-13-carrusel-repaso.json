@@ -1,0 +1,111 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Repaso · semana 6",
+   "title": "¿Cuántas aciertas de **esta semana**?",
+   "big": "雪 耳",
+   "sub": "4 preguntas · la respuesta, en la siguiente"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "prompt": "雪",
+   "options": [
+    "lluvia",
+    "nieve",
+    "invierno"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "prompt": "雪",
+   "options": [
+    "lluvia",
+    "nieve",
+    "invierno"
+   ],
+   "answer": 1,
+   "foot": "雨 es lluvia; 冬, invierno.",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "Vuelves a casa. ¿Qué dices al entrar?",
+   "options": [
+    "いってきます",
+    "ただいま",
+    "おかえりなさい"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Vuelves a casa. ¿Qué dices al entrar?",
+   "options": [
+    "いってきます",
+    "ただいま",
+    "おかえりなさい"
+   ],
+   "answer": 1,
+   "foot": "Al **salir** se dice いってきます.",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "Quieres **bajar**. ¿Qué botón pulsas?",
+   "options": [
+    "上",
+    "下"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Quieres **bajar**. ¿Qué botón pulsas?",
+   "options": [
+    "上",
+    "下"
+   ],
+   "answer": 1,
+   "foot": "上 es arriba; 下, **abajo**.",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "prompt": "エレベーター",
+   "options": [
+    "escalera",
+    "ascensor",
+    "ventana"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "prompt": "エレベーター",
+   "options": [
+    "escalera",
+    "ascensor",
+    "ventana"
+   ],
+   "answer": 1,
+   "foot": "エレベーター: erebeetaa, el **elevador**.",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Repasa con audio y a tu ritmo · enlace en el perfil"
+  }
+ ]
+}

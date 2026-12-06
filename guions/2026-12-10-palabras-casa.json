@@ -1,0 +1,45 @@
+{
+ "title": "3 palabras de… #8: en casa",
+ "theme": "dark",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 frases que se dicen en casa en Japón (1/3)\n¿Qué significa?",
+   "jp": "いってきます",
+   "romaji": "ittekimasu",
+   "meaning": "me voy (y volveré)",
+   "countdown": 3,
+   "note": "Al salir de casa"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Y esta?",
+   "jp": "ただいま",
+   "romaji": "tadaima",
+   "meaning": "ya estoy en casa",
+   "countdown": 3,
+   "note": "Al volver"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y la respuesta?",
+   "jp": "おかえりなさい",
+   "romaji": "okaerinasai",
+   "meaning": "bienvenido a casa",
+   "countdown": 3,
+   "note": "Lo que te contestan a ただいま"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senri-kappa.vercel.app",
+   "duration": 2.5
+  }
+ ]
+}

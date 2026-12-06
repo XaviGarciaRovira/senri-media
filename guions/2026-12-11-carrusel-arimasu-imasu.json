@@ -1,0 +1,90 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Gramática N5 · desde cero",
+   "title": "«**Hay**» en japonés: ¿あります o います?",
+   "big": "あります\nいます",
+   "sub": "La regla y 6 frases para usarla"
+  },
+  {
+   "type": "text",
+   "title": "La regla",
+   "big": "🌳 あります · 🐈 います",
+   "text": "**あります**: cosas y plantas.\n**います**: personas y animales.\nLo que hay va con **が**; el lugar, con **に**."
+  },
+  {
+   "type": "sentences",
+   "title": "Cosas → あります",
+   "items": [
+    {
+     "jp": "机{つくえ} [の] 上{うえ} [に] 本{ほん} [が] あります 。",
+     "es": "Encima de la mesa hay un libro."
+    },
+    {
+     "jp": "冷蔵庫{れいぞうこ} [に] 卵{たまご} [が] あります 。",
+     "es": "En la nevera hay huevos."
+    },
+    {
+     "jp": "学校{がっこう} [の] 前{まえ} [に] 公園{こうえん} [が] あります 。",
+     "es": "Delante de la escuela hay un parque."
+    }
+   ]
+  },
+  {
+   "type": "sentences",
+   "title": "Personas y animales → います",
+   "items": [
+    {
+     "jp": "庭{にわ} [に] 猫{ねこ} [が] います 。",
+     "es": "En el jardín hay un gato."
+    },
+    {
+     "jp": "私{わたし} [は] 兄弟{きょうだい} [が] 二人{ふたり} います 。",
+     "es": "Tengo dos hermanos."
+    }
+   ],
+   "note": "También sirve para decir lo que **tienes**."
+  },
+  {
+   "type": "sentences",
+   "title": "Y en negativo",
+   "items": [
+    {
+     "jp": "時間{じかん} [が|は] ありません 。",
+     "es": "No tengo tiempo."
+    }
+   ],
+   "note": "あります → **ありません** · います → **いません**"
+  },
+  {
+   "type": "quiz",
+   "question": "En el jardín hay un **gato**. ¿Qué verbo va?",
+   "prompt": "庭に猫が（　）",
+   "options": [
+    "あります",
+    "います"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "En el jardín hay un **gato**. ¿Qué verbo va?",
+   "prompt": "庭に猫が（　）",
+   "options": [
+    "あります",
+    "います"
+   ],
+   "answer": 1,
+   "foot": "猫 es un animal → **います**.",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Ordena frases y practica la gramática · enlace en el perfil"
+  }
+ ]
+}

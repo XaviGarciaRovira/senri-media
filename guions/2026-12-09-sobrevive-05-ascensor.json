@@ -1,0 +1,33 @@
+{
+ "title": "Sobrevive en Japón #5: el ascensor",
+ "lang": "es",
+ "theme": "light",
+ "scenes": [
+  {
+   "type": "sign",
+   "series": "Sobrevive en Japón #5",
+   "question": "Estás en el ascensor y quieres **bajar**.\n¿Qué botón pulsas?",
+   "style": "placa",
+   "rows": [
+    {
+     "jp": "上",
+     "meaning": "arriba · subir",
+     "romaji": "ue",
+     "say": "うえ"
+    },
+    {
+     "jp": "下",
+     "meaning": "abajo · **bajar**",
+     "romaji": "shita",
+     "say": "した"
+    }
+   ],
+   "note": "上 = **encima** · 下 = **debajo**"
+  },
+  {
+   "type": "cta",
+   "text": "¿Acertaste? Comenta **〇** o **×**",
+   "sub": "Aprende japonés gratis con Senri · enlace en el perfil"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Viaje a Japón · N5",
+   "title": "Lo que necesitas para **comprar** en Japón",
+   "big": "ください",
+   "sub": "5 palabras y las frases para usarlas"
+  },
+  {
+   "type": "list",
+   "title": "5 palabras para la tienda",
+   "items": [
+    {
+     "jp": "店",
+     "kana": "みせ",
+     "romaji": "mise",
+     "meaning": "tienda"
+    },
+    {
+     "jp": "これ",
+     "romaji": "kore",
+     "meaning": "esto, este"
+    },
+    {
+     "jp": "それ",
+     "romaji": "sore",
+     "meaning": "eso (cerca de ti)"
+    },
+    {
+     "jp": "一つ",
+     "kana": "ひとつ",
+     "romaji": "hitotsu",
+     "meaning": "uno (objeto)"
+    },
+    {
+     "jp": "下さい",
+     "kana": "ください",
+     "romaji": "kudasai",
+     "meaning": "por favor (deme)"
+    }
+   ],
+   "note": "**これ**: lo que tienes tú cerca · **それ**: lo que tiene el otro."
+  },
+  {
+   "type": "sentences",
+   "title": "Para preguntar el precio",
+   "items": [
+    {
+     "jp": "この 本{ほん} [は] いくら です [か] 。",
+     "es": "¿Cuánto cuesta este libro?"
+    }
+   ],
+   "note": "**この** + la cosa + は いくらですか."
+  },
+  {
+   "type": "sentences",
+   "title": "Para pedir y contar",
+   "items": [
+    {
+     "jp": "切手{きって} [を] 二枚{にまい} ください 。",
+     "es": "Dos sellos, por favor."
+    },
+    {
+     "jp": "りんご [を] 三{みっ}つ 買{か}いました 。",
+     "es": "Compré tres manzanas."
+    }
+   ],
+   "note": "La cosa + **を** + cuántos + **ください**."
+  },
+  {
+   "type": "text",
+   "title": "Para contar casi todo",
+   "big": "一つ 二つ 三つ",
+   "text": "**ひとつ · ふたつ · みっつ**\nSirven para manzanas, bollos, cafés…\nPara cosas planas (sellos, billetes): 〜**枚**."
+  },
+  {
+   "type": "quiz",
+   "question": "Quieres **dos** manzanas. ¿Qué dices?",
+   "options": [
+    "りんごを一つください",
+    "りんごを二つください",
+    "りんごを三つください"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Quieres **dos** manzanas. ¿Qué dices?",
+   "options": [
+    "りんごを一つください",
+    "りんごを二つください",
+    "りんごを三つください"
+   ],
+   "answer": 1,
+   "foot": "一つ = uno · 二つ = **dos** · 三つ = tres",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Palabras y frases con audio · enlace en el perfil"
+  }
+ ]
+}
