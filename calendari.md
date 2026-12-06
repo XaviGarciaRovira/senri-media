@@ -112,6 +112,11 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - **Canvi del 29 nov (aprovat per Xavi), amb les dades d'IG de la setmana del 23 (vidIQ, 29 nov 19:50):** els dos únics reels que passen de 1.000 visualitzacions són «guess» ×3: 3 palabras #3 el tiempo (1.345, 31 desats, 8 compartits) i katakana #1 (1.362, 12 desats, 7 compartits). La resta, 127–330: cartells 266 i 187 (però el % vist més alt, 52–56 %), ぬ/め 186, 金 149, 右/左 140, 手 156. Per això la parella あ/お (dt) i el kanji 見 (dj) es canvien per «3 palabras de…» en format guess (colors i verbs). Es manté el kanji 本 (dl) per la prova de TikTok i els dos cartells. Setmana: 4 de 7 vídeos guess. Si tornen a guanyar, el guess passa a ser el format principal.
 - YouTube: màxim 3 pujades al dia a vidIQ → programar els shorts repartits en 3 dies.
 
+## Esborranys a vidIQ (setmana del 7 des, preparats el 6 des) · postId / revision
+- Pendents de l'«endavant» de Xavi. Cap destinació TikTok (TT a mà). YouTube: màxim 3 pujades al dia → en publicar, programar 3 + 3 + 1 en dies diferents.
+Vídeos (IG + YT, hores comprovades): 7 20:30 invierno 26c76326-dd0e-4d8a-bc14-5e09e508afc2 / 260c8296-cbaeb7d6 · 8 13:30 katakana #3 1d8f8c7b-a166-4b31-9603-add686cb71c9 / 384c4ddb-7f3504b6 · 9 20:30 Sobrevive #5 dc63961e-e4b6-42c8-aca4-0ceb36af3d28 / 29dea9c8-cdc27408 · 10 13:30 en casa cc7f5852-fab8-474d-95af-7609c0c4d25b / 3e55745c-caf8324a · 11 20:30 耳 fd9a248b-8993-4da4-b716-b462c14a9b17 / 61d2b044-91f28e18 · 12 20:30 Sobrevive #6 3213a502-fe48-4b26-be91-c2b1b0179c68 / 4d6abd82-d98c4e06 · 13 11:30 katakana #4 8031d204-5913-48fc-b6ed-89115557157b / 8494fe85-e7be7ed8
+Carrusels (IG): 9 13:30 tienda c11d00a0-f21a-45ff-9df7-1f49b8e3d758 / adb34113 · 11 13:30 あります/います 304a4135-ee37-4fc7-9bae-bd08c30cc9a9 / 0335e8fc · 13 19:30 repaso 90c172d8-ed66-467b-9f2f-faee79ed621c / b17d58e0
+
 ## Programats a vidIQ (setmana del 30 nov, «endavant» de Xavi el 30 nov a les 7:38) · postId / revision
 - IG i TT de tot, i els 3 carrusels: programats el 30 nov a les 7:38.
 - YouTube (privats fins a l'hora): 本 LA5-aBGW5fY · colores K3DK_8CnML4 · Sobrevive #3 nkPI29jg4n0 (pujats el 30 nov a les 7:38) · verbos I8YqoL7R_2w · saludos NqyZHWygazE · Sobrevive #4 uQtateVVJwc (pujats el 30 nov a les 9:06). · katakana #2 efQjFTr2sPA (pujat el 1 des a les 9:06). Setmana completa a les 3 xarxes.
