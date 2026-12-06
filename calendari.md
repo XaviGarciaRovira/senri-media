@@ -83,16 +83,16 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-05 | 20:30 | Sobrevive en Japón #4 (cartel) | preu: りんご 百五十円 (g22) · clar · llavor 28 | IG, YT (vidIQ) · TT a mà | programat; TT el penja Xavi |
 | 2026-12-06 | 11:30 | Si sabes katakana… #2 | ゼロ, ラジオ, カレンダー · fosc · llavor 29 | IG, YT (vidIQ) · TT a mà (prova) | programat; TT el penja Xavi des de l'app amb so en tendència |
 | 2026-12-06 | 19:30 | Carrusel #22 (repàs) | Quiz: 本 · 北/南 · こんばんは + palabras de la semana | IG | programat (vidIQ) |
-| 2026-12-07 | 20:30 | 3 palabras de… #7 | el invierno: 寒い, 雪, 冬 · clar · llavor 32 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-08 | 13:30 | Si sabes katakana… #3 | バス, メートル, エレベーター · fosc · llavor 33 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-09 | 13:30 | Carrusel #23 (situació) | De compras: 店 これ それ 一つ ください + この本はいくらですか (g3), 切手を二枚ください, りんごを三つ買いました (g19) + quiz 二つ | IG | esborrany |
-| 2026-12-09 | 20:30 | Sobrevive en Japón #5 (cartel) | ascensor: 上/下 · clar · llavor 34 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-10 | 13:30 | 3 palabras de… #8 | en casa: いってきます, ただいま, おかえりなさい · fosc · llavor 35 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-11 | 13:30 | Carrusel #24 (gramàtica) | Hay: あります / います (g7, 6 frases) + quiz 庭に猫が（　） | IG | esborrany |
-| 2026-12-11 | 20:30 | Kanji del día #9 | 耳 (quiz: 聞, oreja en la puerta) · clar · llavor 36 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-12 | 20:30 | Sobrevive en Japón #6 (cartel) | hora del tren: 九時/七時 (g22) · fosc · llavor 37 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-13 | 11:30 | Si sabes katakana… #4 | キロ, トイレ, セーター · clar · llavor 38 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-13 | 19:30 | Carrusel #25 (repàs) | Quiz: 雪 · ただいま · 下 · エレベーター | IG | esborrany |
+| 2026-12-07 | 20:30 | 3 palabras de… #7 | el invierno: 寒い, 雪, 冬 · clar · llavor 32 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-08 | 13:30 | Si sabes katakana… #3 | バス, メートル, エレベーター · fosc · llavor 33 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-09 | 13:30 | Carrusel #23 (situació) | De compras: 店 これ それ 一つ ください + この本はいくらですか (g3), 切手を二枚ください, りんごを三つ買いました (g19) + quiz 二つ | IG | programat (vidIQ) |
+| 2026-12-09 | 20:30 | Sobrevive en Japón #5 (cartel) | ascensor: 上/下 · clar · llavor 34 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-10 | 13:30 | 3 palabras de… #8 | en casa: いってきます, ただいま, おかえりなさい · fosc · llavor 35 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-11 | 13:30 | Carrusel #24 (gramàtica) | Hay: あります / います (g7, 6 frases) + quiz 庭に猫が（　） | IG | programat (vidIQ) |
+| 2026-12-11 | 20:30 | Kanji del día #9 | 耳 (quiz: 聞, oreja en la puerta) · clar · llavor 36 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-12 | 20:30 | Sobrevive en Japón #6 (cartel) | hora del tren: 九時/七時 (g22) · fosc · llavor 37 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-13 | 11:30 | Si sabes katakana… #4 | キロ, トイレ, セーター · clar · llavor 38 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-13 | 19:30 | Carrusel #25 (repàs) | Quiz: 雪 · ただいま · 下 · エレベーター | IG | programat (vidIQ) |
 
 ## Setmana del 7 des (preparada el 6 des)
 - Pla del 30 nov aplicat: 4 guess amb paraules (3 palabras #7 invierno i #8 en casa, katakana #3 i #4), Sobrevive 2 cops (dc ascensor, ds hora) i 1 Kanji del día amb fons clar (耳, per veure si el 手 de TikTok es repeteix). Sense Dilo ni parelles.
@@ -112,8 +112,9 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - **Canvi del 29 nov (aprovat per Xavi), amb les dades d'IG de la setmana del 23 (vidIQ, 29 nov 19:50):** els dos únics reels que passen de 1.000 visualitzacions són «guess» ×3: 3 palabras #3 el tiempo (1.345, 31 desats, 8 compartits) i katakana #1 (1.362, 12 desats, 7 compartits). La resta, 127–330: cartells 266 i 187 (però el % vist més alt, 52–56 %), ぬ/め 186, 金 149, 右/左 140, 手 156. Per això la parella あ/お (dt) i el kanji 見 (dj) es canvien per «3 palabras de…» en format guess (colors i verbs). Es manté el kanji 本 (dl) per la prova de TikTok i els dos cartells. Setmana: 4 de 7 vídeos guess. Si tornen a guanyar, el guess passa a ser el format principal.
 - YouTube: màxim 3 pujades al dia a vidIQ → programar els shorts repartits en 3 dies.
 
-## Esborranys a vidIQ (setmana del 7 des, preparats el 6 des) · postId / revision
-- Pendents de l'«endavant» de Xavi. Cap destinació TikTok (TT a mà). YouTube: màxim 3 pujades al dia → en publicar, programar 3 + 3 + 1 en dies diferents.
+## Programats a vidIQ (setmana del 7 des, «endavant» de Xavi el 6 des a les 19:25) · postId / revision
+- IG de tot i els 3 carrusels: programats el 6 des a les 19:25. Cap destinació TikTok (TT a mà, avisos 20 min abans).
+- YouTube (privats fins a l'hora): invierno J9lv5z0BMss · katakana #3 OgY4iGSNW9E · Sobrevive #5 jpAHFkQsDbo (pujats el 6 des a les 19:25). Pendents per límit de 3/dia: en casa, 耳 i Sobrevive #6 (tasca el 7 des a les 9:10) i katakana #4 (tasca el 8 des a les 9:10).
 Vídeos (IG + YT, hores comprovades): 7 20:30 invierno 26c76326-dd0e-4d8a-bc14-5e09e508afc2 / 260c8296-cbaeb7d6 · 8 13:30 katakana #3 1d8f8c7b-a166-4b31-9603-add686cb71c9 / 384c4ddb-7f3504b6 · 9 20:30 Sobrevive #5 dc63961e-e4b6-42c8-aca4-0ceb36af3d28 / 29dea9c8-cdc27408 · 10 13:30 en casa cc7f5852-fab8-474d-95af-7609c0c4d25b / 3e55745c-caf8324a · 11 20:30 耳 fd9a248b-8993-4da4-b716-b462c14a9b17 / 61d2b044-91f28e18 · 12 20:30 Sobrevive #6 3213a502-fe48-4b26-be91-c2b1b0179c68 / 4d6abd82-d98c4e06 · 13 11:30 katakana #4 8031d204-5913-48fc-b6ed-89115557157b / 8494fe85-e7be7ed8
 Carrusels (IG): 9 13:30 tienda c11d00a0-f21a-45ff-9df7-1f49b8e3d758 / adb34113 · 11 13:30 あります/います 304a4135-ee37-4fc7-9bae-bd08c30cc9a9 / 0335e8fc · 13 19:30 repaso 90c172d8-ed66-467b-9f2f-faee79ed621c / b17d58e0
 
@@ -348,3 +349,5 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 - 4 des, saludos (TT a mà, 13:30): so proposat QKThr (Aphex Twin), https://www.tiktok.com/music/x-6771810675950880769 (ambient instrumental); alternativa: Coming Up Roses (Harry Styles), https://www.tiktok.com/music/x-7613798254214187009; si no, un instrumental de «Recomendados». La cerca per nínxol de vidIQ no en va trobar cap; els pianos del 3 des no es repeteixen. Volum: so afegit <10 %, original 100 %.
 - 5 des, Sobrevive #4 precio (TT a mà, 20:30): so proposat Everything On Fire (Maia Toakley), https://www.tiktok.com/music/x-7666873891742959632 (balada suau de muntatges); alternativa: Love Me (JMSN), https://www.tiktok.com/music/x-7247921798926059521 (R&B lent); si no, un instrumental de «Recomendados». La cerca per nínxol de vidIQ no en va trobar cap i al rànquing general no queda cap piano/lo-fi nou (Chopin, Paper Moon, QKThr i Coming Up Roses ja s'han fet servir). Volum: so afegit <10 %, original 100 %.
 - 6 des, katakana #2 (TT a mà, 11:30): so proposat Piano famous song Chopin Deep deep clear beauty (RYOpianoforte), https://www.tiktok.com/music/x-6817195494956075009 (piano sol); alternativa: Paper Moon Static (Marnie Cusk), https://www.tiktok.com/music/x-7684150368565250075; si no, un instrumental de «Recomendados». La cerca per nínxol de vidIQ no en va trobar cap i el rànquing general no té cap piano/lo-fi nou; el Chopin Nocturne del 3 des no es repeteix. Volum: so afegit 10–15 %, original 100 %.
+- **Setmana del 7 des (cerca del 6 des, 2 consultes vidIQ):** la cerca per nínxol («learn languages Japan study») no troba cap so; al rànquing general (25 de 411) l'únic so tranquil i nou és **All I Want for Christmas Is You (Mariah Carey)**, https://www.tiktok.com/music/x-222454852260487168 (nadalenc, per al desembre). La resta són de ball o d'humor. Com que no n'hi ha més de tranquils, es tornen a fer servir els tres pianos/lo-fi que continuen en tendència: Chopin Nocturne No. 2 (moshimo sound design) x-6817665487665629186 (el de verbos, 725), Piano famous song Chopin (RYOpianoforte) x-6817195494956075009 i Paper Moon Static (Marnie Cusk) x-7684150368565250075. Per dia: dl 7 Mariah / Paper Moon · dt 8 Chopin moshimo / RYO · dc 9 Paper Moon / Chopin moshimo · dj 10 RYO / Mariah · dv 11 Chopin moshimo / Paper Moon · ds 12 RYO / Paper Moon · dg 13 Mariah / Chopin moshimo. Si cap no agrada, un instrumental de «Recomendados».
+- Tasques d'avís (20 min abans, push): 7 des trig_017LNv7Hnb2CnbnTjJ1prn5z · 8 trig_016TMjStYzUTU3A5V8U7tRjC · 9 trig_01Hibfcpk3CMHHgbrDf3XoZn · 10 trig_01WRS3ywQf5pswgLZYpeMikg · 11 trig_01QRWyAQa5YRbupg3cqssdyZ · 12 trig_01GqL7CEZ9Wmrujb3VfALqej · 13 trig_01LcLG7fw2B6JZhLqzCiNBSG.
