@@ -392,20 +392,21 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 - **Prova de so viral vs tranquil (aprovada per Xavi el 7 des):** amb el so per sota del 10 % no se sent, així que pot ser qualsevol. Setmana del 7 des: **so viral dl 7, dc 9 i dv 11** (dl: JINGLE BELL ROCK BRAZIL, DJ Paul Bigata, x-7704612694343289601 / Mariah · dc: Flower In A Hurricane, Justice/Tame Impala/SZA, x-7693697225445246977 / Housewife, Tate McRae · dv: Music All Over Her Body, Finn Askew, x-7682898643435554832 / Dame Hombro, x-7694368978487134214); **so tranquil dt 8, dj 10 i ds 12** (pianos de sempre); dg 13 (Mariah/Chopin) fora de la comparació. El resum de dilluns 14 compara les visualitzacions; si guanyen els virals, només virals. Si Xavi fa servir un altre so (compte d'empresa: només música comercial), anotar-lo aquí.
 - **Sons sense crèdits (7 des):** des d'ara els sons surten de la pàgina pública https://vidiq.com/trending-tiktok-sounds/ (rànquing diari gratuït; té la mateixa llista que la consulta de 5 crèdits) i d'articles de tendències (que.es…), no de vidiq_tiktok_trending_sound_search. El resum de dilluns mira primer el saldo de vidIQ (vidiq_balance, gratis) i, si no n'hi ha prou, fa servir Windsor/Metricool per a YouTube. Tasques actualitzades: preparació de diumenge, resum de dilluns i avisos de dl 7, dc 9 i dv 11.
 
-## Campanya «Tu opinión» (setmana del 14 des, aprovada per Xavi el 10 des)
+## Campanya «Tu opinión» (10–15 des, aprovada per Xavi el 10 des; avançada perquè «com més aviat millor»)
 Objectiu: validar amb usuaris reals les hipòtesis de claude/senri-persona-fit.md (projecte): per a què estudien, què els faria tornar cada dia (avís, simulacre, sincronització, botigues) i què trobarien a faltar.
 - **Històries d'Instagram** (fons a historias/2026-12-opinion/01-06.png; Xavi hi posa l'adhesiu a la zona buida sota la fletxa), una al dia cap a les 20:00:
-  - dl 14 · 01 «¿Ya has probado Senri?» → Encuesta: «Sí, la uso» / «Todavía no»
-  - dt 15 · 02 «¿Para qué estudias japonés?» → Encuesta (4): «Aprobar el JLPT» / «Viajar a Japón» / «Anime y manga» / «Trabajo o estudios»
-  - dc 16 · 03 «¿Qué te haría usar Senri cada día?» → Encuesta (4): «Un aviso diario» / «Simulacro del JLPT» / «Móvil y ordenador» / «Más palabras al día»
-  - dj 17 · 04 «Si Senri desapareciera mañana, ¿qué echarías de menos?» → Preguntas
-  - dv 18 · 05 «¿Cómo sabes si vas bien con el japonés?» → Preguntas
-  - ds 19 · 06 «¡Gracias por responder!» → Enlace: formulari amb ?src=ig_story
+  - dj 10 · 01 «¿Ya has probado Senri?» → Encuesta: «Sí, la uso» / «Todavía no»
+  - dv 11 · 02 «¿Para qué estudias japonés?» → Encuesta (4): «Aprobar el JLPT» / «Viajar a Japón» / «Anime y manga» / «Trabajo o estudios»
+  - ds 12 · 03 «¿Qué te haría usar Senri cada día?» → Encuesta (4): «Un aviso diario» / «Simulacro del JLPT» / «Móvil y ordenador» / «Más palabras al día»
+  - dg 13 · 04 «Si Senri desapareciera mañana, ¿qué echarías de menos?» → Preguntas
+  - dl 14 · 05 «¿Cómo sabes si vas bien con el japonés?» → Preguntas
+  - dt 15 · 06 «¡Gracias por responder!» → Enlace: formulari amb ?src=ig_story
   - L'endemà de cada enquesta, compartir-ne el resultat en una història («Habéis votado…»). Les respostes de les caixes de preguntes, compartir-ne 1–2 contestades.
   - Guardar-les totes en una història destacada «Tu opinión».
-- **Formulari de Tally** «Senri · Tu opinión» (J16a74, castellà, 2 pàgines, només 2 preguntes obligatòries; camp ocult `src`). Enllaços: bio d'Instagram ?src=ig_bio, històries ?src=ig_story, TikTok ?src=tt, YouTube ?src=yt. Ha de publicar-se abans del 14 des (pendent de l'«endavant» de Xavi).
+- **Formulari de Tally** «Senri · Tu opinión» (J16a74, castellà, 2 pàgines, només 2 preguntes obligatòries; camp ocult `src`). Enllaços: bio d'Instagram ?src=ig_bio, històries ?src=ig_story, TikTok ?src=tt, YouTube ?src=yt. Ha de publicar-se abans del 15 des (pendent de l'«endavant» de Xavi).
 - **Textos dels vídeos de la setmana del 14 des** (la tasca de diumenge): 2 dels 7 vídeos acaben amb una pregunta sobre l'app en lloc de la crida habitual a comentar, p. ex. «¿Ya usas Senri? Cuéntanos qué le falta 👇» i «Si pudieras pedirle una cosa a Senri, ¿qué sería? 👇». No més de 2, perquè no sembli publicitat.
 - **Missatges directes** de Xavi a qui comenta, desa o respon les històries (3–5 persones):
   «¡Hola! Soy Xavi, el que hace Senri 🙂 Vi que [comentaste / respondiste la historia]. ¿Has probado la app? Estoy buscando 3 o 4 personas para charlar 10 minutos (por mensaje o llamada) sobre qué te sirve y qué no. Me ayudaría muchísimo. ¡Gracias!»
   Preguntes de la conversa: les 3 de la secció 5.4 de senri-persona-fit.md.
+- Avisos: una tasca programada d'un sol cop cada dia a les 19:50 (10–15 des) li envia la imatge, els textos de l'adhesiu, la música i què compartir del dia anterior.
 - Resum: el dilluns 21 des, recompte de les enquestes (captures de Xavi), respostes del formulari (fetch_submissions de Tally) i converses → què canviar a l'app.
