@@ -403,7 +403,7 @@ Objectiu: validar amb usuaris reals les hipòtesis de claude/senri-persona-fit.m
   - dt 15 · 06 «¡Gracias por responder!» → Enlace: formulari amb ?src=ig_story
   - L'endemà de cada enquesta, compartir-ne el resultat en una història («Habéis votado…»). Les respostes de les caixes de preguntes, compartir-ne 1–2 contestades.
   - Guardar-les totes en una història destacada «Tu opinión».
-- **Formulari de Tally** «Senri · Tu opinión» (J16a74, castellà, 2 pàgines, només 2 preguntes obligatòries; camp ocult `src`). Enllaços: bio d'Instagram ?src=ig_bio, històries ?src=ig_story, TikTok ?src=tt, YouTube ?src=yt. Ha de publicar-se abans del 15 des (pendent de l'«endavant» de Xavi).
+- **Formulari de Tally** «Senri · Tu opinión» (J16a74, castellà, 2 pàgines, només 2 preguntes obligatòries; camp ocult `src`). Enllaços: bio d'Instagram ?src=ig_bio, històries ?src=ig_story, TikTok ?src=tt, YouTube ?src=yt. Publicat el 10 des (https://tally.so/r/J16a74). Pregunta afegida: «¿Hasta qué nivel te gustaría llegar?» (N5–N1); la intro no diu fins a quin nivell arriba l'app (ha de créixer fins a N1).
 - **Textos dels vídeos de la setmana del 14 des** (la tasca de diumenge): 2 dels 7 vídeos acaben amb una pregunta sobre l'app en lloc de la crida habitual a comentar, p. ex. «¿Ya usas Senri? Cuéntanos qué le falta 👇» i «Si pudieras pedirle una cosa a Senri, ¿qué sería? 👇». No més de 2, perquè no sembli publicitat.
 - **Missatges directes** de Xavi a qui comenta, desa o respon les històries (3–5 persones):
   «¡Hola! Soy Xavi, el que hace Senri 🙂 Vi que [comentaste / respondiste la historia]. ¿Has probado la app? Estoy buscando 3 o 4 personas para charlar 10 minutos (por mensaje o llamada) sobre qué te sirve y qué no. Me ayudaría muchísimo. ¡Gracias!»
