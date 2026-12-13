@@ -94,6 +94,28 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-12 | 20:30 | Sobrevive en Japón #6 (cartel) | hora del tren: 九時/七時 (g22) · fosc · llavor 37 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-13 | 11:30 | Si sabes katakana… #4 | キロ, トイレ, セーター · clar · llavor 38 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-13 | 19:30 | Carrusel #25 (repàs) | Quiz: 雪 · ただいま · 下 · エレベーター | IG | programat (vidIQ) |
+| 2026-12-14 | 13:30 | 3 palabras de… #9 | gracias y perdón: ありがとうございます, どういたしまして, ごめんなさい · fosc · llavor 39 · text amb pregunta «Tu opinión» | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-15 | 20:30 | Si sabes katakana… #5 | ナイフ, フォーク, スプーン · clar · llavor 40 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-16 | 13:30 | Sobrevive en Japón #7 (cartel) | màquina: あたたかい / つめたい · fosc · llavor 41 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-16 | 20:30 | Carrusel #26 (situació) | En el hotel: 部屋 鍵 ベッド シャワー 窓 朝ご飯 + この部屋は広いです / 広くないです (g9, g11), シャワーを浴びて、寝ます (g16) + quiz 鍵 | IG | esborrany |
+| 2026-12-17 | 20:30 | 3 palabras de… #10 | te salvan en Japón: おねがいします, だいじょうぶ, ちょっと · clar · llavor 42 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-18 | 13:30 | 3 palabras de… #11 | adiós: さようなら, いってらっしゃい, おやすみなさい · fosc · llavor 43 · text amb pregunta «Tu opinión» | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-18 | 20:30 | Carrusel #27 (gramàtica) | Me gusta: 〜が好き (g18, 6 frases: 好き 嫌い 上手 下手 わかる できる) + quiz 音楽（　）好きです | IG | esborrany |
+| 2026-12-19 | 20:30 | Sobrevive en Japón #8 (cartel) | salida 東/西 (estació) · clar · llavor 44 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-20 | 11:30 | Si sabes katakana… #6 | ドア, コップ, パーティー · fosc · llavor 45 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-20 | 19:30 | Carrusel #28 (repàs) | Quiz: どういたしまして · フォーク · あたたかい · 東 | IG | esborrany |
+
+## Setmana del 14 des (preparada el 13 des)
+- Decisions del resum del 7 des aplicades: 5 guess amb paraules (3 palabras #9 gracias, #10 te salvan, #11 adiós; katakana #5 mesa i #6 ドア/コップ/パーティー) i Sobrevive 2 cops (dc màquina expendedora あたたかい/つめたい, ds salida 東/西). Sense Kanji del día, parelles ni Dilo.
+- Hores invertides respecte a la setmana del 7: dl/dc/dv 13:30, dt/dj 20:30, ds 20:30, dg 11:30. Carrusels a l'hora lliure: dc 20:30, dv 20:30, dg 19:30. Tema alternat: dl fosc, dt clar… dg fosc.
+- Carrusels: 3 (dc hotel, dv 〜が好き, dg repàs), perquè la proposta d'1 per setmana encara no té l'«endavant» de Xavi. Si l'aprova, només es publica el del dg i els de dc i dv no es publiquen.
+- Campanya «Tu opinión»: els textos de dl 14 i dv 18 acaben amb la pregunta sobre l'app en lloc de la crida a comentar.
+- Sobrevive #8: 東口/西口 no té àudio a Senri; el cartell fa servir 東/西 sols (com el #3 amb 北/南). 東 només havia sortit en una nota del carrusel de kanji que s'assemblen (21 nov).
+- TikTok: tots a mà (tasques d'avís 20 min abans, després de l'«endavant»). YouTube: màxim 3 pujades al dia a vidIQ → els shorts es programen repartits en 3 dies.
+
+## Esborranys a vidIQ (setmana del 14 des, creats el 13 des) · postId / revision
+Vídeos (IG + YT, hores comprovades): 14 13:30 gracias 4425066c-48fe-432d-8c67-b3f04c4dfeee / 055b8736-e1a63589 · 15 20:30 katakana #5 72385b4a-9a82-4788-962f-6626a3ea134c / 122bdb8f-fc82abbc · 16 13:30 Sobrevive #7 a7a9e023-85b6-42bd-9460-13c8e843764c / 5592deda-e4cf19c6 · 17 20:30 te salvan 1030a6e4-89e9-4d8c-8762-41ff5761b2d5 / 7c30aded-83510c3b · 18 13:30 adiós 85b83007-da73-4116-9420-5777ebf7ea47 / 406535fc-40cec187 · 19 20:30 Sobrevive #8 8b0a9597-6854-4251-8314-1b4ff02a4f11 / 843256f8-cf4dff14 · 20 11:30 katakana #6 7b41bd15-f3b4-4026-af5c-c0d5b2e8b832 / 48c62634-d41bc394
+Carrusels (IG): 16 20:30 hotel 5c1fb370-e219-4cfb-8e7a-179e7e3ac1a6 / f950a971 · 18 20:30 好き e1459b58-7883-4f15-a940-1cf3e05e4b23 / 4271d4bf · 20 19:30 repaso 3cdf36b2-5ac6-45ce-a806-c46408f82bc5 / f715e74f
 
 ## Setmana del 7 des (preparada el 6 des)
 - Pla del 30 nov aplicat: 4 guess amb paraules (3 palabras #7 invierno i #8 en casa, katakana #3 i #4), Sobrevive 2 cops (dc ascensor, ds hora) i 1 Kanji del día amb fons clar (耳, per veure si el 手 de TikTok es repeteix). Sense Dilo ni parelles.
@@ -367,7 +389,7 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 16 13:30 雨 A 1281771298705653937 · 16 18:30 雨 B (trial) 7118371957775483786 · 16 20:30 carr. katakana v2 -4779296519501035086 · 17 13:30 carr. parejas -5854539274802936529 · 17 20:30 ソ/ン 6105152511694620473 · 18 13:30 cartel -2235423624247097806 · 18 20:30 carr. familia 1593905415992004114 · 19 13:30 carr. 学 5057611344700195959 · 19 20:30 手 3284237774253410069 · 20 13:30 compras -6669598357699343941 · 20 20:30 carr. を 7501078870691695107 · 21 13:30 carr. quiz kanji -7701801460244657786 · 21 20:30 repaso 472348895330583282 · 22 11:30 katakana 405735511462661185 · 22 19:30 carr. repaso -240370088255534466
 
 ## Llavors de música fetes servir
-1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov), 32–38 (setmana del 7 des). La pròxima: 39.
+1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov), 32–38 (setmana del 7 des), 39–45 (setmana del 14 des). La pròxima: 46.
 
 ## Revisió de l'estat (1 des, 10:00, vidIQ)
 - Programació: setmana del 30 nov completa a IG, YT i TT, cap error a vidIQ. La tasca de diumenge 6 des prepara la del 7 des; el resum de dilluns 7 des ara agafa Instagram i TikTok de vidIQ (Windsor era de prova).
