@@ -94,16 +94,16 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-12 | 20:30 | Sobrevive en Japón #6 (cartel) | hora del tren: 九時/七時 (g22) · fosc · llavor 37 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-13 | 11:30 | Si sabes katakana… #4 | キロ, トイレ, セーター · clar · llavor 38 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-13 | 19:30 | Carrusel #25 (repàs) | Quiz: 雪 · ただいま · 下 · エレベーター | IG | programat (vidIQ) |
-| 2026-12-14 | 13:30 | 3 palabras de… #9 | gracias y perdón: ありがとうございます, どういたしまして, ごめんなさい · fosc · llavor 39 · text amb pregunta «Tu opinión» | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-15 | 20:30 | Si sabes katakana… #5 | ナイフ, フォーク, スプーン · clar · llavor 40 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-16 | 13:30 | Sobrevive en Japón #7 (cartel) | màquina: あたたかい / つめたい · fosc · llavor 41 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-16 | 20:30 | Carrusel #26 (situació) | En el hotel: 部屋 鍵 ベッド シャワー 窓 朝ご飯 + この部屋は広いです / 広くないです (g9, g11), シャワーを浴びて、寝ます (g16) + quiz 鍵 | IG | esborrany |
-| 2026-12-17 | 20:30 | 3 palabras de… #10 | te salvan en Japón: おねがいします, だいじょうぶ, ちょっと · clar · llavor 42 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-18 | 13:30 | 3 palabras de… #11 | adiós: さようなら, いってらっしゃい, おやすみなさい · fosc · llavor 43 · text amb pregunta «Tu opinión» | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-18 | 20:30 | Carrusel #27 (gramàtica) | Me gusta: 〜が好き (g18, 6 frases: 好き 嫌い 上手 下手 わかる できる) + quiz 音楽（　）好きです | IG | esborrany |
-| 2026-12-19 | 20:30 | Sobrevive en Japón #8 (cartel) | salida 東/西 (estació) · clar · llavor 44 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-20 | 11:30 | Si sabes katakana… #6 | ドア, コップ, パーティー · fosc · llavor 45 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2026-12-20 | 19:30 | Carrusel #28 (repàs) | Quiz: どういたしまして · フォーク · あたたかい · 東 | IG | esborrany |
+| 2026-12-14 | 13:30 | 3 palabras de… #9 | gracias y perdón: ありがとうございます, どういたしまして, ごめんなさい · fosc · llavor 39 · text amb pregunta «Tu opinión» | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-15 | 20:30 | Si sabes katakana… #5 | ナイフ, フォーク, スプーン · clar · llavor 40 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-16 | 13:30 | Sobrevive en Japón #7 (cartel) | màquina: あたたかい / つめたい · fosc · llavor 41 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-16 | 20:30 | Carrusel #26 (situació) | En el hotel: 部屋 鍵 ベッド シャワー 窓 朝ご飯 + この部屋は広いです / 広くないです (g9, g11), シャワーを浴びて、寝ます (g16) + quiz 鍵 | IG | programat (vidIQ) |
+| 2026-12-17 | 20:30 | 3 palabras de… #10 | te salvan en Japón: おねがいします, だいじょうぶ, ちょっと · clar · llavor 42 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-18 | 13:30 | 3 palabras de… #11 | adiós: さようなら, いってらっしゃい, おやすみなさい · fosc · llavor 43 · text amb pregunta «Tu opinión» | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-18 | 20:30 | Carrusel #27 (gramàtica) | Me gusta: 〜が好き (g18, 6 frases: 好き 嫌い 上手 下手 わかる できる) + quiz 音楽（　）好きです | IG | programat (vidIQ) |
+| 2026-12-19 | 20:30 | Sobrevive en Japón #8 (cartel) | salida 東/西 (estació) · clar · llavor 44 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-20 | 11:30 | Si sabes katakana… #6 | ドア, コップ, パーティー · fosc · llavor 45 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
+| 2026-12-20 | 19:30 | Carrusel #28 (repàs) | Quiz: どういたしまして · フォーク · あたたかい · 東 | IG | programat (vidIQ) |
 
 ## Setmana del 14 des (preparada el 13 des)
 - Decisions del resum del 7 des aplicades: 5 guess amb paraules (3 palabras #9 gracias, #10 te salvan, #11 adiós; katakana #5 mesa i #6 ドア/コップ/パーティー) i Sobrevive 2 cops (dc màquina expendedora あたたかい/つめたい, ds salida 東/西). Sense Kanji del día, parelles ni Dilo.
@@ -114,6 +114,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - TikTok: tots a mà (tasques d'avís 20 min abans, després de l'«endavant»). YouTube: màxim 3 pujades al dia a vidIQ → els shorts es programen repartits en 3 dies.
 
 ## Esborranys a vidIQ (setmana del 14 des, creats el 13 des) · postId / revision
+- **«Endavant» de Xavi el 13 des (~20:00):** IG dels 7 vídeos i els 3 carrusels programats. YouTube (privats fins a l'hora): gracias O-AaYI2FbmQ · katakana #5 aWoGezsNgQE · Sobrevive #7 Y2uJVExNTvE (pujats el 13 des). Els de 17, 18 i 19 els puja la tasca trig_0196bxrG8p6dLmikm41jQGvP (14 des 9:10) i el de 20 la trig_01KqbwBaXZETUBaErd4nMLML (15 des 9:10), pel límit de 3 pujades al dia.
 Vídeos (IG + YT, hores comprovades): 14 13:30 gracias 4425066c-48fe-432d-8c67-b3f04c4dfeee / 055b8736-e1a63589 · 15 20:30 katakana #5 72385b4a-9a82-4788-962f-6626a3ea134c / 122bdb8f-fc82abbc · 16 13:30 Sobrevive #7 a7a9e023-85b6-42bd-9460-13c8e843764c / 5592deda-e4cf19c6 · 17 20:30 te salvan 1030a6e4-89e9-4d8c-8762-41ff5761b2d5 / 7c30aded-83510c3b · 18 13:30 adiós 85b83007-da73-4116-9420-5777ebf7ea47 / 406535fc-40cec187 · 19 20:30 Sobrevive #8 8b0a9597-6854-4251-8314-1b4ff02a4f11 / 843256f8-cf4dff14 · 20 11:30 katakana #6 7b41bd15-f3b4-4026-af5c-c0d5b2e8b832 / 48c62634-d41bc394
 Carrusels (IG): 16 20:30 hotel 5c1fb370-e219-4cfb-8e7a-179e7e3ac1a6 / f950a971 · 18 20:30 好き e1459b58-7883-4f15-a940-1cf3e05e4b23 / 4271d4bf · 20 19:30 repaso 3cdf36b2-5ac6-45ce-a806-c46408f82bc5 / f715e74f
 
@@ -413,6 +414,8 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 - Tasques d'avís (20 min abans, push): 7 des trig_017LNv7Hnb2CnbnTjJ1prn5z · 8 trig_016TMjStYzUTU3A5V8U7tRjC · 9 trig_01Hibfcpk3CMHHgbrDf3XoZn · 10 trig_01WRS3ywQf5pswgLZYpeMikg · 11 trig_01QRWyAQa5YRbupg3cqssdyZ · 12 trig_01GqL7CEZ9Wmrujb3VfALqej · 13 trig_01LcLG7fw2B6JZhLqzCiNBSG.
 - **Prova de so viral vs tranquil (aprovada per Xavi el 7 des):** amb el so per sota del 10 % no se sent, així que pot ser qualsevol. Setmana del 7 des: **so viral dl 7, dc 9 i dv 11** (dl: JINGLE BELL ROCK BRAZIL, DJ Paul Bigata, x-7704612694343289601 / Mariah · dc: Flower In A Hurricane, Justice/Tame Impala/SZA, x-7693697225445246977 / Housewife, Tate McRae · dv: Music All Over Her Body, Finn Askew, x-7682898643435554832 / Dame Hombro, x-7694368978487134214); **so tranquil dt 8, dj 10 i ds 12** (pianos de sempre); dg 13 (Mariah/Chopin) fora de la comparació. El resum de dilluns 14 compara les visualitzacions; si guanyen els virals, només virals. Si Xavi fa servir un altre so (compte d'empresa: només música comercial), anotar-lo aquí.
 - **Sons sense crèdits (7 des):** des d'ara els sons surten de la pàgina pública https://vidiq.com/trending-tiktok-sounds/ (rànquing diari gratuït; té la mateixa llista que la consulta de 5 crèdits) i d'articles de tendències (que.es…), no de vidiq_tiktok_trending_sound_search. El resum de dilluns mira primer el saldo de vidIQ (vidiq_balance, gratis) i, si no n'hi ha prou, fa servir Windsor/Metricool per a YouTube. Tasques actualitzades: preparació de diumenge, resum de dilluns i avisos de dl 7, dc 9 i dv 11.
+- **Setmana del 14 des (sons del 13 des, pàgina pública de vidIQ + que.es, 0 crèdits):** la prova continua fins que el resum de dilluns 14 decideixi. **So viral dl 14, dc 16, dv 18 i dg 20; so tranquil dt 15, dj 17 i ds 19.** dl: Rockin' Around The Christmas Tree (Brenda Lee) x-6814378834477975553 / Babydoll (Jamie Miller) x-7665907954083810078 · dt: Chopin Nocturne No. 2 (moshimo sound design) x-6817665487665629186 / Paper Moon Static (Marnie Cusk) x-7684150368565250075 · dc: Coming Up Roses (Harry Styles) x-7613798254214187009 / forget everything (PROTZ MARC KEANU) x-7601137889958709249 · dj: Piano famous song Chopin (RYOpianoforte) x-6817195494956075009 / Chopin moshimo · dv: Music All Over Her Body (Finn Askew) x-7682898643435554832 / JINGLE BELL ROCK BRAZIL (DJ Paul Bigata) x-7704612694343289601 · ds: Paper Moon / RYO · dg: All I Want for Christmas Is You (Mariah Carey) x-222454852260487168 / Flower In A Hurricane (Justice, Tame Impala, SZA) x-7693697225445246977. A les llistes no hi ha cap lo-fi nou: els dies tranquils tornen als tres pianos/ambient. Si Xavi en fa servir un altre, anotar-lo aquí.
+- Tasques d'avís (20 min abans, push): 14 des trig_01WPUCWUkcvs4q9xuFpKyEvE · 15 trig_01THwX4vxRRmyeyGv7XPrDgs · 16 trig_01R4Q2uJRygLrcLds6w1Ykwt · 17 trig_017nvGuBttiZeJYsBB4qwvL9 · 18 trig_01StvLk5mExbmMWkNaohgLaw · 19 trig_018TH1QnV3REZMSDW42HNfDE · 20 trig_01HetaLrCyGUwkMCMjvhPN1G.
 
 ## Campanya «Tu opinión» (10–15 des, aprovada per Xavi el 10 des; avançada perquè «com més aviat millor»)
 Objectiu: validar amb usuaris reals les hipòtesis de claude/senri-persona-fit.md (projecte): per a què estudien, què els faria tornar cada dia (avís, simulacre, sincronització, botigues) i què trobarien a faltar.
