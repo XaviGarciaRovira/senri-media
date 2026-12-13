@@ -1,0 +1,31 @@
+{
+ "title": "Sobrevive en Japón #7: la máquina",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "sign",
+   "series": "Sobrevive en Japón #7",
+   "question": "Hace frío y quieres una bebida **caliente**.\n¿Qué botón pulsas?",
+   "style": "placa",
+   "rows": [
+    {
+     "jp": "つめたい",
+     "meaning": "frío",
+     "romaji": "tsumetai"
+    },
+    {
+     "jp": "あたたかい",
+     "meaning": "**caliente**",
+     "romaji": "atatakai"
+    }
+   ],
+   "note": "En las máquinas: **rojo** = caliente · azul = frío"
+  },
+  {
+   "type": "cta",
+   "text": "¿Acertaste? Comenta **〇** o **×**",
+   "sub": "Aprende japonés gratis con Senri · enlace en el perfil"
+  }
+ ]
+}

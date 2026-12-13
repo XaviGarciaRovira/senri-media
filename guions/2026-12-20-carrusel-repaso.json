@@ -1,0 +1,111 @@
+{
+ "theme": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Repaso · semana 7",
+   "title": "¿Cuántas aciertas de **esta semana**?",
+   "big": "東 西",
+   "sub": "4 preguntas · la respuesta, en la siguiente"
+  },
+  {
+   "type": "quiz",
+   "question": "Te dicen «**gracias**».\n¿Qué respondes?",
+   "options": [
+    "どういたしまして",
+    "ごめんなさい",
+    "おやすみなさい"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Te dicen «**gracias**».\n¿Qué respondes?",
+   "options": [
+    "どういたしまして",
+    "ごめんなさい",
+    "おやすみなさい"
+   ],
+   "answer": 0,
+   "foot": "ごめんなさい = lo siento\nおやすみなさい = buenas noches",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "cuchara",
+    "tenedor",
+    "cuchillo"
+   ],
+   "answer": 1,
+   "prompt": "フォーク",
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "cuchara",
+    "tenedor",
+    "cuchillo"
+   ],
+   "answer": 1,
+   "prompt": "フォーク",
+   "foot": "スプーン es cuchara; ナイフ, cuchillo.",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "Quieres una bebida **caliente**. ¿Cuál pulsas?",
+   "options": [
+    "つめたい",
+    "あたたかい"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Quieres una bebida **caliente**. ¿Cuál pulsas?",
+   "options": [
+    "つめたい",
+    "あたたかい"
+   ],
+   "answer": 1,
+   "foot": "つめたい es **frío**.",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "oeste",
+    "este",
+    "norte"
+   ],
+   "answer": 1,
+   "prompt": "東",
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "oeste",
+    "este",
+    "norte"
+   ],
+   "answer": 1,
+   "prompt": "東",
+   "foot": "西 es oeste; 北, norte.",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Repasa con audio y a tu ritmo · enlace en el perfil"
+  }
+ ]
+}

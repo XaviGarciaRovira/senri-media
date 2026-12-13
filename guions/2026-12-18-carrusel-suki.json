@@ -1,0 +1,93 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Gramática N5 · desde cero",
+   "title": "«**Me gusta**» en japonés: 〜が好きです",
+   "big": "好き",
+   "sub": "La regla y 6 frases para usarla"
+  },
+  {
+   "type": "text",
+   "title": "La regla",
+   "big": "〜が 好きです",
+   "text": "Lo que te gusta va con **が**, no con を.\nIgual con **嫌い** (no me gusta), **上手** (lo hago bien),\n**下手** (lo hago mal) y **わかる** (entender)."
+  },
+  {
+   "type": "sentences",
+   "title": "Me gusta · no me gusta",
+   "items": [
+    {
+     "jp": "私{わたし} [は] 音楽{おんがく} [が] 好{す}き です 。",
+     "es": "Me gusta la música."
+    },
+    {
+     "jp": "魚{さかな} [が] 嫌{きら}い です 。",
+     "es": "No me gusta el pescado."
+    }
+   ],
+   "note": "好き = me gusta · 嫌い = **no** me gusta"
+  },
+  {
+   "type": "sentences",
+   "title": "Lo hago bien · lo hago mal",
+   "items": [
+    {
+     "jp": "兄{あに} [は] 料理{りょうり} [が] 上手{じょうず} です 。",
+     "es": "Mi hermano mayor cocina bien."
+    },
+    {
+     "jp": "私{わたし} [は] 歌{うた} [が] 下手{へた} です 。",
+     "es": "Canto mal."
+    }
+   ],
+   "note": "上手 = lo hago **bien** · 下手 = lo hago **mal**"
+  },
+  {
+   "type": "sentences",
+   "title": "Entiendo · sé hacerlo",
+   "items": [
+    {
+     "jp": "日本語{にほんご} [が] 少{すこ}し わかります 。",
+     "es": "Entiendo un poco de japonés."
+    },
+    {
+     "jp": "英語{えいご} [が] できます [か] 。",
+     "es": "¿Sabes hablar inglés?"
+    }
+   ],
+   "note": "También con **が**: 日本語**が**わかります."
+  },
+  {
+   "type": "quiz",
+   "question": "Me gusta la música. ¿Qué partícula va?",
+   "options": [
+    "が",
+    "を",
+    "で"
+   ],
+   "answer": 0,
+   "prompt": "音楽（　）好きです",
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Me gusta la música. ¿Qué partícula va?",
+   "options": [
+    "が",
+    "を",
+    "で"
+   ],
+   "answer": 0,
+   "prompt": "音楽（　）好きです",
+   "foot": "好き va siempre con **が**.",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Ordena frases y practica la gramática · enlace en el perfil"
+  }
+ ]
+}

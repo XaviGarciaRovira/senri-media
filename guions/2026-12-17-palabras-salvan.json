@@ -1,0 +1,45 @@
+{
+ "title": "3 palabras de… #10: te salvan en Japón",
+ "theme": "light",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 palabras que te salvan en Japón (1/3)\n¿Qué significa?",
+   "jp": "おねがいします",
+   "romaji": "onegai shimasu",
+   "meaning": "por favor (al pedir)",
+   "countdown": 3,
+   "note": "Para pedir algo"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Y esta?",
+   "jp": "だいじょうぶ",
+   "romaji": "daijoubu",
+   "meaning": "no pasa nada · ¿estás bien?",
+   "countdown": 3,
+   "note": "大丈夫, se dice muchísimo"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y esta?",
+   "jp": "ちょっと",
+   "romaji": "chotto",
+   "meaning": "un poco · un momento",
+   "countdown": 3,
+   "note": "«ちょっと…» también es un «no» educado"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senri-kappa.vercel.app",
+   "duration": 2.5
+  }
+ ]
+}

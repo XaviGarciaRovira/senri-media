@@ -1,0 +1,108 @@
+{
+ "theme": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Viaje a Japón · N5",
+   "title": "Lo que necesitas en el **hotel** en Japón",
+   "big": "部屋",
+   "sub": "6 palabras y las frases para usarlas"
+  },
+  {
+   "type": "list",
+   "title": "6 palabras para el hotel",
+   "items": [
+    {
+     "jp": "部屋",
+     "kana": "へや",
+     "romaji": "heya",
+     "meaning": "habitación"
+    },
+    {
+     "jp": "鍵",
+     "kana": "かぎ",
+     "romaji": "kagi",
+     "meaning": "llave"
+    },
+    {
+     "jp": "ベッド",
+     "romaji": "beddo",
+     "meaning": "cama"
+    },
+    {
+     "jp": "シャワー",
+     "romaji": "shawaa",
+     "meaning": "ducha"
+    },
+    {
+     "jp": "窓",
+     "kana": "まど",
+     "romaji": "mado",
+     "meaning": "ventana"
+    },
+    {
+     "jp": "朝ご飯",
+     "kana": "あさごはん",
+     "romaji": "asagohan",
+     "meaning": "desayuno"
+    }
+   ]
+  },
+  {
+   "type": "sentences",
+   "title": "Para hablar de la habitación",
+   "items": [
+    {
+     "jp": "この 部屋{へや} [は] 広{ひろ}い です 。",
+     "es": "Esta habitación es espaciosa."
+    },
+    {
+     "jp": "この 部屋{へや} [は] 広{ひろ}くない です 。",
+     "es": "Esta habitación no es grande."
+    }
+   ],
+   "note": "広い = **amplio** · 広くない = no es amplio"
+  },
+  {
+   "type": "sentences",
+   "title": "Y antes de dormir",
+   "items": [
+    {
+     "jp": "シャワー [を] 浴{あ}びて 、 寝{ね}ます 。",
+     "es": "Me ducho y me voy a dormir."
+    }
+   ],
+   "note": "Verbo en **て** + otro verbo: primero uno y luego el otro."
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "habitación",
+    "llave",
+    "ventana"
+   ],
+   "answer": 1,
+   "prompt": "鍵",
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "habitación",
+    "llave",
+    "ventana"
+   ],
+   "answer": 1,
+   "prompt": "鍵",
+   "foot": "部屋 es habitación; 窓, ventana.",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Aprende el vocabulario con audio · enlace en el perfil"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "title": "Sobrevive en Japón #8: salida este",
+ "lang": "es",
+ "theme": "light",
+ "scenes": [
+  {
+   "type": "sign",
+   "series": "Sobrevive en Japón #8",
+   "question": "Tu hotel está en la salida **este**.\n¿Hacia dónde vas?",
+   "style": "estacion",
+   "rows": [
+    {
+     "jp": "西",
+     "arrow": "←",
+     "meaning": "oeste",
+     "romaji": "nishi",
+     "say": "にし"
+    },
+    {
+     "jp": "東",
+     "arrow": "→",
+     "meaning": "**este**",
+     "romaji": "higashi",
+     "say": "ひがし"
+    }
+   ],
+   "note": "東 = el sol (日) detrás de un árbol (木): el **este**"
+  },
+  {
+   "type": "cta",
+   "text": "¿Acertaste? Comenta **〇** o **×**",
+   "sub": "Aprende japonés gratis con Senri · enlace en el perfil"
+  }
+ ]
+}
