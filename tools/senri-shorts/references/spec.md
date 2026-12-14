@@ -55,7 +55,7 @@ Fes-la servir sempre com a primera escena. Durada típica 2–3 s.
 `text`, `big` (opcional), `sub`.
 
 ### `cta` — tancament
-`text` (per defecte «Aprende japonés gratis con **Senri**»), `sub` (per defecte «Sin cuenta ni anuncios · enlace en el perfil»), `url` (opcional). Màxim 3 s.
+`text` (per defecte «Aprende japonés gratis con **Senri**»), `sub` (per defecte «Sin anuncios · enlace en el perfil»), `url` (opcional). Màxim 3 s.
 
 ### `guess` — «dilo antes que yo»
 Amb `icon` (il·lustració de `assets/emoji/`: arbol, arroz, avion, bento, bicicleta, cafe, casa, coche, flor, gafas, gato, huevo, leche, libro, llave, lluvia, luna, montana, nieve, pajaro, pan, paraguas, perro, pez, reloj, te, telefono, tren, zapatos, agua): imatge → l'espectador diu la paraula japonesa; després del compte surten `jp` (amb furigana si porta `kana`), `romaji` i `meaning`. Pregunta per defecte: «¿Cómo se dice en japonés?». És recordar activament (produir la paraula), el principi de Senri.

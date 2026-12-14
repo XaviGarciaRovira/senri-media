@@ -220,7 +220,7 @@ def scene_cta(s):
     return f'''<div class="stack center">
         <img class="t logo" src="logo.png" {anim("pop", .05, .55)}>
         <div class="t hook" {anim("up", .35)}>{fmt(s.get("text", "Aprende japonés gratis con **Senri**"))}</div>
-        <div class="t sub" {anim("up", .65)}>{fmt(s.get("sub", "Sin cuenta ni anuncios · enlace en el perfil"))}</div>
+        <div class="t sub" {anim("up", .65)}>{fmt(s.get("sub", "Sin anuncios · enlace en el perfil"))}</div>
         {url}</div>''', 3.0
 
 

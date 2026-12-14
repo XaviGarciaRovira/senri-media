@@ -117,7 +117,7 @@ def s_text(s):
 def s_cta(s):
     return f'''<div class="stack center"><img class="t logo" src="logo.png">
       <div class="t hook">{fmt(s.get("text", "Guárdalo y practica gratis con **Senri**"))}</div>
-      <div class="t sub">{fmt(s.get("sub", "Sin cuenta ni anuncios · enlace en el perfil"))}</div></div>'''
+      <div class="t sub">{fmt(s.get("sub", "Sin anuncios · enlace en el perfil"))}</div></div>'''
 
 
 SLIDES = dict(cover=s_cover, table=s_table, pairs=s_pairs, list=s_list, kanji=s_kanji,
