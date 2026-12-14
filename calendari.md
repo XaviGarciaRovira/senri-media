@@ -4,7 +4,8 @@ Registre de tot el que es publica, per no repetir contingut i per seguir les sè
 Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus Europe/Madrid.
 
 ## Pla vigent (des del 11 nov 2026)
-- **Proposta pendent de l'«endavant» de Xavi (resum del 7 des):** des del 14 des, **1 carrusel per setmana** (repàs del dg, 19:30) en lloc de 3; el temps va a un guess més. Motiu: 4 setmanes de carrusels amb abast 11–49 i 0 compartits en dues setmanes, contra 592–1.053 dels guess amb paraules.
+- **Proposta pendent de l'«endavant» de Xavi (resum del 14 des):** si la setmana del 14 torna a donar el mateix a TikTok amb so viral i tranquil (la del 7: 748 vs 714 de mitjana), s'acaba la prova i es fa servir **qualsevol so** per sota del 10 %; la prova següent, 2 guess de ~15 s a TikTok.
+- **Proposta pendent de l'«endavant» de Xavi (resum del 7 des, reiterada el 14 des: 5 setmanes, 0 compartits en 3):** des del 21 des, **1 carrusel per setmana** (repàs del dg, 19:30) en lloc de 3; el temps va a un guess més. Motiu: 4 setmanes de carrusels amb abast 11–49 i 0 compartits en dues setmanes, contra 592–1.053 dels guess amb paraules.
 - **Decisió (4 des, aprovada per Xavi): des del 4 des, TOTS els vídeos de TikTok els penja Xavi a mà des de l'app**, amb un so de TikTok per sota del 10 % de volum. A vidIQ, els vídeos només porten destinació INSTAGRAM i YOUTUBE (mai TIKTOK). Per a cada vídeo, una tasca programada d'un sol cop 20 min abans de l'hora li envia el vídeo, 2–3 sons en tendència i el text per enganxar. Motiu: verbos a mà 725 visualitzacions vs colores per vidIQ 7 (mateix format i durada).
 - Instagram: 2 publicacions al dia. Un reel (el vídeo del dia) i un **carrusel** (`render_carousel.py`, vegeu tools/senri-shorts/references/carrusels.md), separats unes 5–7 h: el carrusel va a l'hora que no fa servir el reel (reel 20:30 → carrusel 13:30; reel 13:30 → carrusel 20:30; diumenge reel 11:30 → carrusel 19:30). Motiu: els reels porten gent nova; els carrusels es desen i s'envien, i això fa que Instagram els ensenyi a més gent.
 - Decisió (30 nov, aprovada per Xavi): des del 7 des, **el format principal és el guess amb paraules** (4–5 reels per setmana: «3 palabras de…» i «Si sabes katakana…», obrint amb la paraula gran + pregunta, sense icones). **Sobrevive en Japón 2 cops per setmana.** Kanji del día, parelles i Dilo, com a màxim 1 per setmana cadascun, amb fons clar. Motiu: dues setmanes seguides, l'únic reel per sobre de 1.000 d'abast és un guess amb paraules (1.180 i 1.184; la resta 112–283). Vegeu «Resum setmana del 23 nov».
@@ -154,6 +155,41 @@ Carrusels (IG): 2 20:30 restaurante 77e4f821-08df-4574-9d1a-aa95f464c8df / 42196
 - YouTube (privats fins a l'hora): 右/左 KblJxxBJsvg · ぬ/め 0WkrW2dfOm0 · 金 NoRbSbogyfw · tiempo fosPxIaWwAE · dilo CzPjQw0_eGE
 Vídeos (IG + YT + TT, hores comprovades): 23 20:30 右/左 60455d6a-45ac-48fb-99b6-3cea9efd07ce / 3ac24224-5a963d17-9cb7521e · 24 13:30 ぬ/め 658a0ce2-6447-4893-87d8-fe292c21ac0d / db7b6aa0-dc0073a2-e186e682 · 26 13:30 金 2a94618e-4bbc-4e4f-9035-f1ffd97944da / 08b73305-095ffe9b-10083149 · 27 20:30 tiempo 9a09f1fc-42a1-46b2-b1ef-551340eea6ab / 004b2388-a1eb9dec-e20db017 · 29 11:30 dilo 190a054b-9819-4c55-81fe-0646d8d26c6a / 4cdf7224-932a07dd-93ed612a
 Carrusels (IG): 23 13:30 yōon 1e8b0e1b-3ba8-41ba-9770-a26a28f67b8c / 294676a8 · 24 20:30 parejas ab705409-e161-47f9-af16-50bff5b9efea / 0e43b082 · 25 13:30 estación 41361889-9dac-4d77-a8b4-37d52ac1eea7 / 1bf60a8b · 26 20:30 食 ca0845aa-1828-4ed6-aa6f-9c20ef190401 / 228ebbb6 · 27 13:30 たい a3224510-f6b4-4b63-a5e4-1119f5e72d39 / 9298866d · 28 13:30 partículas 590c8019-0693-4a4f-9b89-de0d31c784e1 / 5b822437 · 29 19:30 repaso 57fae446-8fdf-451a-85df-85eefa2adae0 / 48db7563
+
+## Resum setmana del 7 des 2026 (dades del 14 des, 8:50)
+Fonts: vidIQ, 6 consultes (30 crèdits; en queden 120 fins al 13 gen): IG tot (limit 20) i reels (retenció), IG compte, TikTok (limit 15), YouTube Analytics per vídeo (7–13 des, **no té el 12 ni el 13**: falten Sobrevive #6 i katakana #4) i visualitzacions actuals dels shorts. Subscriptors YT: Metricool (gratis). «>3 s» = 100 − skipRate. TT so: V = viral, T = tranquil (prova del 7 des).
+
+**Reels (IG), TikTok i Shorts (YT)**
+| Vídeo | Hora | Durada | IG abast | IG >3 s | IG temps (% vist) | IG desats / comp. | TikTok (so) | YT visualitz. (14 des) | YT engaged/views (7–11) |
+|---|---|---|---|---|---|---|---|---|---|
+| 3 palabras #7 invierno (guess, clar) | dl 20:30 | 24 s | 715 | 40,7 % | 6,5 s (27 %) | 13 / 2 | 741 (V) | 143 | 22 % (30/138) |
+| Si sabes katakana #3 (guess, fosc) | dt 13:30 | 24 s | 123 | 32,8 % | 5,6 s (23 %) | 1 / 0 | 702 (T) | 717 | 35 % (244/705) |
+| Sobrevive #5 ascensor (clar) | dc 20:30 | 9 s | 242 | 40,3 % | 4,7 s (52 %) | 6 / 1 | 785 (V) | 74 | 13 % (9/69) |
+| 3 palabras #8 en casa (guess, fosc) | dj 13:30 | 24 s | 141 | 38,2 % | 7,1 s (30 %) | 5 / 2 | 730 (T) | **833** | **38 %** (287/753) |
+| Kanji #9 耳 (clar) | dv 20:30 | 13 s | 238 | 39,8 % | 4,9 s (38 %) | 7 / 2 | 719 (V) | 58 | 6 % (3/50) |
+| Sobrevive #6 hora del tren (fosc) | ds 20:30 | 9 s | 129 | 36,6 % | 4,9 s (**54 %**) | 1 / 0 | 709 (T) | 129 | sense dades |
+| **Si sabes katakana #4 (guess, clar)** | dg 11:30 | 24 s | **870** | **44,8 %** | 7,0 s (29 %) | **16 / 4** | 672 (Mariah, fora) | **953** | sense dades |
+
+**Carrusels (IG)**
+| Carrusel | Hora | Abast | Visualitz. | Desats | Comp. |
+|---|---|---|---|---|---|
+| De compras (situació) | dc 13:30 | **43** | 98 | 3 | 0 |
+| あります / います (gramàtica) | dv 13:30 | 37 | 76 | 3 | 0 |
+| Repaso (1 dia) | dg 19:30 | 18 | 34 | 2 | 0 |
+
+- Seguidors IG: **120** (90 el 7 des, +30, el millor salt fins ara). Subscriptors YT (Metricool): **31** (26 el 6 des; Analytics: +3 d'en casa i +2 de katakana #3). TikTok: sense dada de seguidors (no s'ha gastat la consulta).
+- Millor: **Si sabes katakana #4**: el millor a IG en abast (870), >3 s (44,8 %), desats (16) i compartits (4), i el millor a YT (953). Els 4 «Si sabes katakana…» fets: IG 1.180 · 1.053 · 123 · 870.
+- Pitjor: **katakana #3** a IG (123 d'abast, 32,8 % >3 s, el més baix) — però a YT és el 3r (717, 35 % engaged). I 耳 a YT (6 % engaged).
+- Per format (IG): guess 4 reels, 123–870 (mitjana 462; 2 de 4 per sobre de 700). Sobrevive 2 reels, 129–242, i com sempre el % vist més alt (52–54 %). Kanji 1 (238, el millor kanji des de 雨; n=1, amb fons clar). En 4 setmanes, **tots els reels que passen de 500 a IG continuen sent guess amb paraules** (7 de 7).
+- Per durada: 9–13 s (3 reels) 129–242 · 24 s (4 reels) 123–870. Va lligada al format; no se separa.
+- Hores (IG): els dos guess de 13:30 (katakana #3 123, en casa 141) són els pitjors; els de 20:30 i 11:30, 715 i 870. La setmana passada, el guess de 13:30 (saludos) va fer 726: no és concloent. La setmana del 14 té guess a 13:30 (dl, dv) i a 20:30 (dt, dj): es torna a mirar.
+- YouTube: **va al revés que IG**: els dos guess més fluixos a IG són els millors a YT (en casa 833 i 38 % engaged, katakana #3 717 i 35 %). Sobrevive i kanji, fluixos a YT aquesta setmana (13 % i 6 % engaged). Visualitzacions del canal per dia (Metricool): 6 des 1.039 · 7 181 · 8 575 · 9 254 · 10 485.
+- **TikTok, so viral vs tranquil:** viral 741 · 785 · 719 (mitjana 748) contra tranquil 702 · 730 · 709 (714). Diferència del 5 %, dins del soroll: **el tipus de so no canvia res** (n=3 per grup, 1 setmana). Tots els vídeos penjats a mà fan 670–790 i cap no passa a una segona onada: sembla el sostre del primer grup de proves de TikTok. Cap vídeo de més de 2 dies amb 0 visualitzacions (els antics de vidIQ, colores 8 i Dilo 2, ja eren coneguts).
+- Carrusels: 5 setmanes, cap per sobre de 50 d'abast des del 23 nov i **0 compartits en tres setmanes**. La proposta d'1 per setmana (Pla vigent) continua pendent; els de dc 16 i dv 18 ja són programats.
+- Decisions per a la setmana del 21 des:
+  1. **Mantenir guess amb paraules com a format principal** (5 de 7) i Sobrevive 2 cops. Repetir «Si sabes katakana…» 2 cops per setmana: 3 de 4 per sobre de 870 a IG i el millor de YT.
+  2. **TikTok: la prova de so continua aquesta setmana (ja preparada) i, si torna a sortir igual, s'acaba** (proposta per al Pla vigent, pendent de l'«endavant» de Xavi: qualsevol so, el que sigui més ràpid de posar). La prova següent per trencar el sostre de ~700: **2 guess curts de 2 paraules (~15 s) a TikTok** contra els de 24 s (la idea del 1 des).
+  3. **Carrusels: 1 per setmana (repàs del dg)** des del 21 des, si Xavi hi dona l'«endavant» (vegeu el Pla vigent).
 
 ## Resum setmana del 30 nov 2026 (dades del 7 des, 8:50)
 Fonts: Instagram i TikTok amb vidIQ (4 consultes; en la 5a **vidIQ es queda sense crèdits** fins que es renovin). YouTube: vidIQ sense crèdits i **Windsor amb la quota diària de YouTube esgotada**; de Metricool només hi ha subscriptors i visualitzacions del canal per dia (fins al 3 des). **Aquesta setmana no hi ha dades de YouTube per vídeo.** «>3 s» = 100 − skipRate.
