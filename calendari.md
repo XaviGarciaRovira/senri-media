@@ -475,3 +475,9 @@ Objectiu: validar amb usuaris reals les hipòtesis de claude/senri-persona-fit.m
   Preguntes de la conversa: les 3 de la secció 5.4 de senri-persona-fit.md.
 - Avisos: una tasca programada d'un sol cop cada dia a les 19:50 (10–15 des) li envia la imatge, els textos de l'adhesiu, la música i què compartir del dia anterior.
 - Resum: el dilluns 21 des, recompte de les enquestes (captures de Xavi), respostes del formulari (fetch_submissions de Tally) i converses → què canviar a l'app.
+
+## Bios amb l'adreça nova (14 des)
+- Instagram: «Aprende japonés gratis, unos minutos al día 🇯🇵 / Del hiragana al JLPT, con simulacros de examen / Sin anuncios · móvil y ordenador · en català 👇» · enllaços: https://senrijapanese.com/es/ («Senri: aprende japonés gratis») i https://tally.so/r/J16a74?src=ig_bio («Tu opinión (2 min)»).
+- TikTok: «Japonés gratis, unos minutos al día 🇯🇵 Del hiragana al JLPT · Sin anuncios 👇» + senrijapanese.com/es/
+- YouTube: descripció i enllaços amb senrijapanese.com (sense «sin cuenta»: compte opcional per desar el progrés).
+- Històries «Tu opinión» 01–06 i pàgina final del formulari de Tally ja porten senrijapanese.com.
