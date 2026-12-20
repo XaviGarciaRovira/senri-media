@@ -91,7 +91,7 @@ def grammar_jp(src):
 
 
 def s_sentences(s):
-    rows = "".join(f'<div class="t sent"><div class="sj kana">{grammar_jp(it["jp"])}</div>'
+    rows = "".join(f'<div class="t sent"><div class="sj kana"{f' style="font-size:{int(it["size"])}px"' if it.get("size") else ""}>{grammar_jp(it["jp"])}</div>'
                    f'<div class="se">{fmt(it.get("es", ""))}</div></div>' for it in s["items"])
     note = f'<div class="t tip">{fmt(s["note"])}</div>' if s.get("note") else ""
     return f'<div class="stack"><div class="t title">{fmt(s["title"])}</div>{rows}{note}</div>'

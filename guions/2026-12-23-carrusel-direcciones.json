@@ -1,0 +1,131 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Viaje a Japón · N5",
+   "title": "¿Perdido en Japón? **9 palabras** para entender las direcciones",
+   "big": "道",
+   "sub": "Y la frase para preguntar"
+  },
+  {
+   "type": "list",
+   "title": "Lo que vas a oír",
+   "items": [
+    {
+     "jp": "道",
+     "kana": "みち",
+     "romaji": "michi",
+     "meaning": "calle, camino"
+    },
+    {
+     "jp": "角",
+     "kana": "かど",
+     "romaji": "kado",
+     "meaning": "esquina"
+    },
+    {
+     "jp": "交差点",
+     "kana": "こうさてん",
+     "romaji": "kousaten",
+     "meaning": "cruce"
+    },
+    {
+     "jp": "橋",
+     "kana": "はし",
+     "romaji": "hashi",
+     "meaning": "puente"
+    },
+    {
+     "jp": "近く",
+     "kana": "ちかく",
+     "romaji": "chikaku",
+     "meaning": "cerca"
+    },
+    {
+     "jp": "地図",
+     "kana": "ちず",
+     "romaji": "chizu",
+     "meaning": "mapa"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Y lo que tienes que hacer",
+   "items": [
+    {
+     "jp": "まっすぐ",
+     "romaji": "massugu",
+     "meaning": "todo recto"
+    },
+    {
+     "jp": "曲がる",
+     "kana": "まがる",
+     "romaji": "magaru",
+     "meaning": "girar"
+    },
+    {
+     "jp": "渡る",
+     "kana": "わたる",
+     "romaji": "wataru",
+     "meaning": "cruzar"
+    }
+   ],
+   "note": "角を曲がる = girar en la esquina · 橋を渡る = cruzar el puente"
+  },
+  {
+   "type": "sentences",
+   "title": "Para preguntar",
+   "items": [
+    {
+     "jp": "トイレ [は] どこ です [か] 。",
+     "es": "¿Dónde está el baño?"
+    }
+   ],
+   "note": "Cambia トイレ por lo que buscas: 駅, 銀行, 交番…\nどこ = **dónde**"
+  },
+  {
+   "type": "sentences",
+   "title": "Y si buscas el banco",
+   "items": [
+    {
+     "jp": "銀行{ぎんこう} [は] 九時{くじ}から 三時{さんじ}まで です 。",
+     "es": "El banco abre de nueve a tres.",
+     "size": 56
+    }
+   ],
+   "note": "から = **desde** · まで = **hasta**"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "esquina",
+    "puente",
+    "cruce"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →",
+   "prompt": "角"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "esquina",
+    "puente",
+    "cruce"
+   ],
+   "answer": 0,
+   "foot": "橋 = puente · 交差点 = cruce",
+   "prompt": "角",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Gratis y sin anuncios · enlace en el perfil"
+  }
+ ]
+}

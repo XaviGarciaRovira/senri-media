@@ -1,0 +1,35 @@
+{
+ "title": "Sobrevive en Japón #10: has perdido la cartera",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "sign",
+   "series": "Sobrevive en Japón #10",
+   "question": "Has perdido la cartera.\n¿Hacia dónde vas?",
+   "style": "estacion",
+   "rows": [
+    {
+     "jp": "銀行",
+     "arrow": "←",
+     "meaning": "banco",
+     "romaji": "ginkou",
+     "say": "ぎんこう"
+    },
+    {
+     "jp": "交番",
+     "arrow": "→",
+     "meaning": "**caseta de policía**",
+     "romaji": "kouban",
+     "say": "こうばん"
+    }
+   ],
+   "note": "交番: la policía del barrio, también para pedir direcciones"
+  },
+  {
+   "type": "cta",
+   "text": "¿Acertaste? Comenta **〇** o **×**",
+   "sub": "Aprende japonés gratis con Senri · enlace en el perfil"
+  }
+ ]
+}

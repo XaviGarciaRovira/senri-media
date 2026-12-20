@@ -35,6 +35,7 @@ Un vídeo, una idea. Escull el format segons l'objectiu:
 | **Si sabes katakana…** | `guess` sense icona (カメラ, テレビ, パン…) ×3 → `cta` | Fa sentir capaç al principiant; es comparteix |
 | **Dilo en japonés** | `guess` amb `icon` ×3 → `cta` | Imatge → paraula: recordar activament, no reconèixer |
 | **Kanji = dibujo + dibujo** | `combo` (休 = 亻+ 木) → `quiz` d'un altre → `cta` | Mnemotècnia visual, el format de kanji que més es comparteix |
+| **¿Sabías que Senri hace esto?** | `app` amb captures de `scripts/app_capture.py` → `cta` | El problema primer i l'app com a solució, amb captures reals |
 | **Sèrie** («Kanji del día #3») | igual que el format base, amb el número al `label` | Fa tornar la gent i ordena el perfil |
 
 Les dades dels kanji de cada unitat (`k-1` … ) donen sèries fetes: una unitat = una setmana de vídeos.

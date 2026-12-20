@@ -1,0 +1,113 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Repaso · semana 8",
+   "title": "¿Cuántas aciertas de **esta semana**?",
+   "big": "来年",
+   "sub": "4 preguntas · la respuesta, en la siguiente"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "¿cuándo?",
+    "¿dónde?",
+    "¿quién?"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →",
+   "prompt": "いつ"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "¿cuándo?",
+    "¿dónde?",
+    "¿quién?"
+   ],
+   "answer": 0,
+   "foot": "どこ = ¿dónde? · だれ = ¿quién?",
+   "prompt": "いつ",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "La puerta dice **押す**.\n¿Qué haces?",
+   "options": [
+    "Empujar",
+    "Tirar",
+    "Esperar"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "La puerta dice **押す**.\n¿Qué haces?",
+   "options": [
+    "Empujar",
+    "Tirar",
+    "Esperar"
+   ],
+   "answer": 0,
+   "foot": "押す = empujar · 引く = tirar",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "el año que viene",
+    "el año pasado",
+    "este año"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →",
+   "prompt": "来年"
+  },
+  {
+   "type": "quiz",
+   "question": "¿Qué significa?",
+   "options": [
+    "el año que viene",
+    "el año pasado",
+    "este año"
+   ],
+   "answer": 0,
+   "foot": "去年 = el año pasado · 今年 = este año",
+   "prompt": "来年",
+   "show_answer": true
+  },
+  {
+   "type": "quiz",
+   "question": "Has perdido la cartera.\n¿A dónde vas?",
+   "options": [
+    "交番",
+    "銀行",
+    "病院"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "Has perdido la cartera.\n¿A dónde vas?",
+   "options": [
+    "交番",
+    "銀行",
+    "病院"
+   ],
+   "answer": 0,
+   "foot": "交番 = caseta de policía\n銀行 = banco · 病院 = hospital",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Gratis y sin anuncios · enlace en el perfil"
+  }
+ ]
+}

@@ -106,6 +106,26 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-19 | 20:30 | Sobrevive en Japón #8 (cartel) | salida 東/西 (estació) · clar · llavor 44 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-20 | 11:30 | Si sabes katakana… #6 | ドア, コップ, パーティー · fosc · llavor 45 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-20 | 19:30 | Carrusel #28 (repàs) | Quiz: どういたしまして · フォーク · あたたかい · 東 | IG | programat (vidIQ) |
+| 2026-12-21 | 20:30 | ¿Sabías que Senri hace esto? #1 (app) | «Per què?» de les errades: «kite» → きって (っ pequeña), captures reals · clar · llavor 46 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-22 | 13:30 | 3 palabras de… #12 | para preguntar: どこ, いつ, だれ · fosc · llavor 47 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-23 | 13:30 | Carrusel #29 (situació) | Direcciones: 道 角 交差点 橋 近く 地図 + まっすぐ 曲がる 渡る + トイレはどこですか (g3), 銀行は九時から三時までです + quiz 角 | IG | esborrany |
+| 2026-12-23 | 20:30 | Sobrevive en Japón #9 (cartel) | puerta: 押す / 引く (placa) · clar · llavor 48 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-24 | 13:30 | Si sabes katakana… #7 | クラス, グラム, アパート · fosc · llavor 49 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-25 | 13:30 | Carrusel #30 (gramàtica) | Invitar: 〜ませんか / 〜ましょう / 〜ましょうか (g13, 6 frases) + quiz お茶を（　） | IG | esborrany |
+| 2026-12-25 | 20:30 | 3 palabras de… #13 | el año: 今年, 来年, 去年 · clar · llavor 50 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-26 | 20:30 | Sobrevive en Japón #10 (cartel) | has perdido la cartera: 交番 → / 銀行 ← · fosc · llavor 51 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-27 | 11:30 | Si sabes katakana… #8 | テスト, ページ, ニュース · clar · llavor 52 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-27 | 19:30 | Carrusel #31 (repàs) | Quiz: いつ · 押す · 来年 · 交番 | IG | esborrany |
+
+## Setmana del 21 des (preparada el 20 des)
+- Primer vídeo de la sèrie **«¿Sabías que Senri hace esto?»** (decisió del 14 des): dl 21, «Per què?» de les errades. Obre amb el problema («¿Escribes «kite» y era kitte?»), captures reals de l'app amb l'escena nova `app` de render_short.py i les captures de `scripts/app_capture.py` (progrés de prova, s'escriu la resposta lletra a lletra i surt el full de correcció). No és シ/ツ (ja es va fer com a parella el 10 nov): l'errada de la っ pequeña és nova. 11 s.
+- La resta, segons el pla: 4 guess (3 palabras #12 preguntas i #13 el año; katakana #7 i #8) i Sobrevive 2 cops (dc puerta 押す/引く, ds 交番/銀行). Sense Kanji del día, parelles ni Dilo.
+- Nadal: a Senri (N5) no hi ha クリスマス, プレゼント ni ケーキ (són N4 i lookup.mjs no les troba), per això no hi ha cap vídeo de Nadal; el dv 25 va «el año» (今年/来年/去年, com el tiempo 今日/明日/昨日, 1.184 d'abast) i el carrusel de gramàtica és «invitar» (〜ませんか/〜ましょう).
+- Hores invertides respecte a la setmana del 14: dl/dc/dv 20:30, dt/dj 13:30, ds 20:30, dg 11:30. Carrusels a l'hora lliure: dc 13:30, dv 13:30, dg 19:30. Tema alternat: dl clar, dt fosc… dg clar.
+- Carrusels: 3 (dc direcciones, dv 〜ませんか/〜ましょう, dg repàs), perquè la proposta d'1 per setmana encara no té l'«endavant» de Xavi. Si l'aprova, només es publica el del dg.
+- Les dues propostes pendents (1 carrusel per setmana i acabar la prova de so de TikTok) es decideixen al resum de dilluns 21 des: els avisos de TikTok segueixen la prova (viral/tranquil) fins llavors.
+- Eines: escena `app` (render_short.py), `scripts/app_capture.py`, i `size` per frase als carrusels (render_carousel.py) perquè les frases llargues no es parteixin. La `cta` dels vídeos ja porta senrijapanese.com.
+- YouTube: màxim 3 pujades al dia a vidIQ → els shorts es programen repartits en 3 dies.
 
 ## Setmana del 14 des (preparada el 13 des)
 - Decisions del resum del 7 des aplicades: 5 guess amb paraules (3 palabras #9 gracias, #10 te salvan, #11 adiós; katakana #5 mesa i #6 ドア/コップ/パーティー) i Sobrevive 2 cops (dc màquina expendedora あたたかい/つめたい, ds salida 東/西). Sense Kanji del día, parelles ni Dilo.
@@ -431,7 +451,7 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 16 13:30 雨 A 1281771298705653937 · 16 18:30 雨 B (trial) 7118371957775483786 · 16 20:30 carr. katakana v2 -4779296519501035086 · 17 13:30 carr. parejas -5854539274802936529 · 17 20:30 ソ/ン 6105152511694620473 · 18 13:30 cartel -2235423624247097806 · 18 20:30 carr. familia 1593905415992004114 · 19 13:30 carr. 学 5057611344700195959 · 19 20:30 手 3284237774253410069 · 20 13:30 compras -6669598357699343941 · 20 20:30 carr. を 7501078870691695107 · 21 13:30 carr. quiz kanji -7701801460244657786 · 21 20:30 repaso 472348895330583282 · 22 11:30 katakana 405735511462661185 · 22 19:30 carr. repaso -240370088255534466
 
 ## Llavors de música fetes servir
-1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov), 32–38 (setmana del 7 des), 39–45 (setmana del 14 des). La pròxima: 46.
+1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov), 32–38 (setmana del 7 des), 39–45 (setmana del 14 des), 46–52 (setmana del 21 des). La pròxima: 53.
 
 ## Revisió de l'estat (1 des, 10:00, vidIQ)
 - Programació: setmana del 30 nov completa a IG, YT i TT, cap error a vidIQ. La tasca de diumenge 6 des prepara la del 7 des; el resum de dilluns 7 des ara agafa Instagram i TikTok de vidIQ (Windsor era de prova).

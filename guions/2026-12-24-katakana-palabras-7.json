@@ -1,0 +1,44 @@
+{
+ "title": "Si sabes katakana… #7",
+ "theme": "dark",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "Si sabes katakana, ya sabes estas palabras (1/3)",
+   "jp": "クラス",
+   "romaji": "kurasu",
+   "meaning": "clase",
+   "countdown": 3
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Qué significa?",
+   "jp": "グラム",
+   "romaji": "guramu",
+   "meaning": "gramo",
+   "countdown": 3
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y esta?",
+   "jp": "アパート",
+   "romaji": "apaato",
+   "meaning": "piso, apartamento",
+   "countdown": 3,
+   "note": "Del inglés «apartment»"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "sub": "Gratis y sin anuncios · enlace en el perfil",
+   "duration": 2.5
+  }
+ ]
+}

@@ -68,6 +68,17 @@ Un rètol dibuixat de la vida real: `style` `estacion` (groc, com els de sortida
 ### `combo` — kanji = dibuix + dibuix
 `parts` (2–3: `k`, `meaning`), `result` (`k`, `meaning`, `reading`, `romaji`), `hint`, `question` («¿Qué kanji sale?»), `countdown`. Fes servir la pista (`hint`) de Senri (`lookup.mjs`) i només kanji que hi siguin.
 
+### `app` — captures reals de l'app («¿Sabías que Senri hace esto?»)
+Per ensenyar una funció de l'app amb captures de veritat, fetes amb `scripts/app_capture.py` (serveix el repositori de Senri, hi posa un progrés de prova i fa una captura per cada lletra escrita i una del full de correcció; totes amb el mateix retall).
+| camp | |
+|---|---|
+| `series` | xip de dalt («¿Sabías que Senri hace esto? #1») |
+| `title` | el problema, visible al fotograma 0 («¿Escribes «kite» y era **kitte**?»). Obre amb el problema, no amb l'app |
+| `shots` | captures en ordre: `src` (relatiu al guió), `at` (segon en què apareix; la primera, 0), `anim` (`show` per defecte o `slide`), `title` (canvia el títol en aquell moment), `say` (kana que pronuncia la veu de Senri) i `say_at` (segons després de `at`) |
+| `width` | amplada del marc (860 per defecte) |
+| `hold` | segons que es queda l'última captura (5 per defecte) |
+Durada: 10–15 s amb la `cta` («Gratis y sin anuncios: enlace en el perfil»).
+
 ## Sortida
 - `sortida.mp4`: H.264 1080×1920, 30 fps, amb una pista d'àudio silenciosa (perquè les plataformes deixin afegir-hi música). Amb `--audio fitxer.mp3` en fa servir un de propi, retallat i amb fos de sortida.
 - `sortida-portada.jpg`: el primer fotograma, per a portada.

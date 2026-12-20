@@ -1,0 +1,49 @@
+{
+ "title": "3 palabras de… #13: el año",
+ "theme": "light",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 palabras para hablar del año (1/3)\n¿Qué significa?",
+   "jp": "今年",
+   "romaji": "kotoshi",
+   "meaning": "este año",
+   "countdown": 3,
+   "note": "今 (ahora) + 年 (año) · ことし",
+   "say": "ことし"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Y esta?",
+   "jp": "来年",
+   "romaji": "rainen",
+   "meaning": "el año que viene",
+   "countdown": 3,
+   "note": "来 (venir) + 年 · らいねん",
+   "say": "らいねん"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y esta?",
+   "jp": "去年",
+   "romaji": "kyonen",
+   "meaning": "el año pasado",
+   "countdown": 3,
+   "note": "去 (irse) + 年 · きょねん",
+   "say": "きょねん"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "sub": "Gratis y sin anuncios · enlace en el perfil",
+   "duration": 2.5
+  }
+ ]
+}

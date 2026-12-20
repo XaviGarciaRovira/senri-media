@@ -317,9 +317,56 @@ def scene_combo(s):
         <div class="row combo">{"".join(parts)}</div><div class="reveal">{cd}<div class="ans">{res}</div></div></div>''', t_rev + 3.0
 
 
+# Carpeta del guió: les captures de l'escena `app` hi són relatives.
+SPEC_DIR = Path(".")
+
+
+def png_size(path):
+    import struct
+    with open(path, "rb") as fh:
+        head = fh.read(24)
+    return struct.unpack(">II", head[16:24])
+
+
+def scene_app(s):
+    """Captures reals de l'app (scripts/app_capture.py) dins d'un marc, que canvien als segons marcats.
+
+    Sèrie «¿Sabías que Senri hace esto?»: el títol (el problema) i la primera captura són visibles al
+    fotograma 0; cada captura següent apareix al seu `at`. Una captura amb `title` canvia el títol."""
+    shots = s["shots"]
+    paths = [(SPEC_DIR / x["src"]).resolve() for x in shots]
+    for f in paths:
+        if not f.exists():
+            sys.exit(f"Escena app: no trobo la captura {f}")
+    w0, h0 = png_size(paths[0])
+    fw = int(s.get("width", 860))
+    fh = round(h0 * fw / w0)
+    imgs, titles = [], []
+    title_at = [(0.0, s.get("title", ""))] + [(float(x["at"]), x["title"]) for x in shots if x.get("title")]
+    for i, (x, f) in enumerate(zip(shots, paths)):
+        at = float(x.get("at", 0))
+        st = "" if i == 0 else f'style="animation:{x.get("anim", "show")} .2s ease-out {at}s both"'
+        imgs.append(f'<img src="{f.as_uri()}" {st}>')
+        if x.get("say"):
+            ev("voice", at + float(x.get("say_at", 0.6)), text=x["say"])
+        if x.get("chime"):
+            ev("reveal", at)
+    for i, (at, text) in enumerate(title_at):
+        anims = [] if i == 0 else [f"up .45s cubic-bezier(.2,.8,.2,1) {at + .15}s both"]
+        if i + 1 < len(title_at):
+            anims.append(f"hide .12s ease-in {title_at[i + 1][0]}s forwards")
+        st = f'style="animation:{", ".join(anims)}"' if anims else ""
+        titles.append(f'<div class="t title" {st}>{fmt(text)}</div>')
+    chip = f'<div class="t chip">{fmt(s["series"])}</div>' if s.get("series") else ""
+    last = max(float(x.get("at", 0)) for x in shots)
+    frame = f'<div class="t appframe" style="width:{fw}px;height:{fh}px">{"".join(imgs)}</div>'
+    return (f'<div class="stack center">{chip}<div class="apptitles">{"".join(titles)}</div>{frame}</div>',
+            last + float(s.get("hold", 5.0)))
+
+
 SCENES = dict(hook=scene_hook, kanji=scene_kanji, word=scene_word, compare=scene_compare,
               quiz=scene_quiz, list=scene_list, text=scene_text, cta=scene_cta,
-              guess=scene_guess, sign=scene_sign, combo=scene_combo)
+              guess=scene_guess, sign=scene_sign, combo=scene_combo, app=scene_app)
 
 
 def css(theme):
@@ -394,6 +441,13 @@ em{{font-style:normal;color:{c['shu']}}}
 .card.small{{width:300px;padding:30px 20px 24px}}
 .card.small .cmp{{font-size:200px}}
 .plus{{font-size:110px;font-weight:700;color:{c['muted']}}}
+.apptitles{{display:grid;width:100%}}
+.apptitles .title{{grid-area:1/1;align-self:center}}
+.appframe{{position:relative;border-radius:44px;overflow:hidden;border:6px solid {c['ink']};box-shadow:0 22px 0 rgba(0,0,0,.10);background:{c['surface']}}}
+.appframe img{{position:absolute;left:0;top:0;width:100%;height:100%;display:block}}
+@keyframes show{{from{{opacity:0}}to{{opacity:1}}}}
+@keyframes slide{{from{{opacity:0;transform:translateY(60px)}}to{{opacity:1;transform:none}}}}
+@keyframes hide{{to{{opacity:0}}}}
 @keyframes up{{from{{opacity:0;transform:translateY(46px)}}to{{opacity:1;transform:none}}}}
 @keyframes pop{{0%{{opacity:0;transform:scale(.6)}}70%{{opacity:1;transform:scale(1.06)}}100%{{transform:scale(1)}}}}
 @keyframes zoom{{from{{transform:scale(1)}}to{{transform:scale(1.07)}}}}
@@ -466,6 +520,8 @@ def main():
     ap.add_argument("--no-sfx", action="store_true", help="sense tic-tac ni efectes")
     a = ap.parse_args()
 
+    global SPEC_DIR
+    SPEC_DIR = Path(a.spec).resolve().parent
     spec = json.loads(Path(a.spec).read_text())
     theme = spec.get("theme", "light")
     brand = spec.get("brand", True)

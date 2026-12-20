@@ -1,0 +1,45 @@
+{
+ "title": "Si sabes katakana… #8",
+ "theme": "light",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "Si sabes katakana, ya sabes estas palabras (1/3)",
+   "jp": "テスト",
+   "romaji": "tesuto",
+   "meaning": "examen",
+   "countdown": 3,
+   "note": "Del inglés «test»"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Qué significa?",
+   "jp": "ページ",
+   "romaji": "peeji",
+   "meaning": "página",
+   "countdown": 3
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y esta?",
+   "jp": "ニュース",
+   "romaji": "nyuusu",
+   "meaning": "noticias",
+   "countdown": 3,
+   "note": "Del inglés «news»"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "sub": "Gratis y sin anuncios · enlace en el perfil",
+   "duration": 2.5
+  }
+ ]
+}

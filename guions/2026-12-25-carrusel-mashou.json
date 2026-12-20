@@ -1,0 +1,94 @@
+{
+ "theme": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Gramática N5 · desde cero",
+   "title": "Cómo invitar en japonés: **〜ませんか** y **〜ましょう**",
+   "big": "〜ましょう",
+   "sub": "La regla y 6 frases para estas fiestas"
+  },
+  {
+   "type": "text",
+   "title": "La regla",
+   "big": "〜ます → 〜ましょう",
+   "text": "**-ましょう**: hagámoslo juntos.\n**-ませんか**: ¿quieres…? (más amable).\n**-ましょうか**: ¿quieres que…? (ofreces ayuda)."
+  },
+  {
+   "type": "sentences",
+   "title": "Hagámoslo juntos",
+   "items": [
+    {
+     "jp": "一緒{いっしょ}に 映画{えいが} [を] 見{み}ましょう 。",
+     "es": "Veamos una película juntos."
+    },
+    {
+     "jp": "駅{えき} [で] 会{あ}いましょう 。",
+     "es": "Quedemos en la estación."
+    }
+   ],
+   "note": "見ます → 見**ましょう** · 会います → 会い**ましょう**"
+  },
+  {
+   "type": "sentences",
+   "title": "¿Quieres…?",
+   "items": [
+    {
+     "jp": "日曜日{にちようび} [に|は] テニス [を] しませんか 。",
+     "es": "¿Quieres jugar al tenis el domingo?",
+     "size": 56
+    },
+    {
+     "jp": "お茶{おちゃ} [を] 飲{の}みませんか 。",
+     "es": "¿Quieres tomar un té?"
+    }
+   ],
+   "note": "Con **-ませんか** la otra persona puede decir que no sin problema."
+  },
+  {
+   "type": "sentences",
+   "title": "¿Quieres que…? · ¿…un poco?",
+   "items": [
+    {
+     "jp": "窓{まど} [を] 開{あ}けましょう [か] 。",
+     "es": "¿Quieres que abra la ventana?"
+    },
+    {
+     "jp": "少{すこ}し 休{やす}みましょう [か] 。",
+     "es": "¿Descansamos un poco?"
+    }
+   ],
+   "note": "**-ましょうか**: ofreces ayuda o propones algo."
+  },
+  {
+   "type": "quiz",
+   "question": "«¿Quieres tomar un té?» ¿Qué va?",
+   "options": [
+    "飲みませんか",
+    "飲みません",
+    "飲みました"
+   ],
+   "answer": 0,
+   "foot": "Respuesta en la siguiente →",
+   "prompt": "お茶を（　）"
+  },
+  {
+   "type": "quiz",
+   "question": "«¿Quieres tomar un té?» ¿Qué va?",
+   "options": [
+    "飲みませんか",
+    "飲みません",
+    "飲みました"
+   ],
+   "answer": 0,
+   "foot": "飲みません = no bebo · 飲みました = bebí",
+   "prompt": "お茶を（　）",
+   "show_answer": true
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Ordena frases y practica la gramática · enlace en el perfil"
+  }
+ ]
+}

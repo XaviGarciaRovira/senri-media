@@ -21,6 +21,7 @@ Els reels porten gent nova. Els carrusels són el contingut que la gent desa i e
 | `pairs` | `title`, `items` (`a`, `ar`, `b`, `br`, `tip`). Màxim 5 |
 | `list` | `title`, `items` (`jp`, `kana`, `romaji`, `meaning`), `note`. Màxim 6 |
 | `kanji` | `k`, `label`, `meaning`, `reading`, `romaji`, `examples` (com `list`, màxim 3) |
+| `sentences` | `title`, `items` (`jp` en el format de `tools/grammar-es.txt`, `es`, `size` opcional en px si la frase no hi cap en una línia: 56), `note` |
 | `quiz` | `question`, `prompt`, `options`, `answer`, `show_answer` (true a la diapositiva de la resposta), `foot` |
 | `text` | `title`, `big`, `text` |
 | `cta` | `text`, `sub` |

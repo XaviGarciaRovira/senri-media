@@ -1,0 +1,46 @@
+{
+ "title": "3 palabras de… #12: para preguntar",
+ "theme": "dark",
+ "lang": "es",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 palabras para preguntar en japonés (1/3)\n¿Qué significa?",
+   "jp": "どこ",
+   "romaji": "doko",
+   "meaning": "¿dónde?",
+   "countdown": 3,
+   "note": "Para preguntar por un **sitio**"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Y esta?",
+   "jp": "いつ",
+   "romaji": "itsu",
+   "meaning": "¿cuándo?",
+   "countdown": 3,
+   "note": "Para preguntar por el **momento**"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) ¿Y esta?",
+   "jp": "だれ",
+   "romaji": "dare",
+   "meaning": "¿quién?",
+   "countdown": 3,
+   "note": "En kanji se escribe 誰"
+  },
+  {
+   "type": "text",
+   "text": "¿Cuántas sabías?",
+   "sub": "Escríbelo en los comentarios 👇",
+   "duration": 2.0
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "sub": "Gratis y sin anuncios · enlace en el perfil",
+   "duration": 2.5
+  }
+ ]
+}
