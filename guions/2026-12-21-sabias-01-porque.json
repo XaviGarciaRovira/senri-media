@@ -7,16 +7,62 @@
    "type": "app",
    "series": "¿Sabías que Senri hace esto? #1",
    "title": "¿Escribes «kite» y era **kitte**?",
-   "hold": 6.2,
+   "hold": 6.0,
    "shots": [
-    {"src": "2026-12-21-app-porque/01.png", "at": 0},
-    {"src": "2026-12-21-app-porque/02.png", "at": 0.45},
-    {"src": "2026-12-21-app-porque/03.png", "at": 0.7},
-    {"src": "2026-12-21-app-porque/04.png", "at": 0.95},
-    {"src": "2026-12-21-app-porque/05.png", "at": 1.2},
-    {"src": "2026-12-21-app-porque/06.png", "at": 2.2, "anim": "slide", "title": "Senri te explica **por qué** has fallado", "say": "きって", "say_at": 1.6}
+    {
+     "src": "2026-12-21-app-porque/01.png",
+     "at": 0
+    },
+    {
+     "src": "2026-12-21-app-porque/02.png",
+     "at": 0.45
+    },
+    {
+     "src": "2026-12-21-app-porque/03.png",
+     "at": 0.7
+    },
+    {
+     "src": "2026-12-21-app-porque/04.png",
+     "at": 0.95
+    },
+    {
+     "src": "2026-12-21-app-porque/05.png",
+     "at": 1.2
+    },
+    {
+     "src": "2026-12-21-app-porque/06.png",
+     "at": 2.1,
+     "anim": "slide",
+     "title": "Senri te explica **por qué** has fallado",
+     "say": "きって",
+     "say_at": 1.6,
+     "title_y": 1360
+    }
+   ],
+   "fullscreen": true,
+   "title_y": 1130,
+   "marks": [
+    {
+     "type": "tap",
+     "x": 540,
+     "y": 730,
+     "at": 1.6
+    },
+    {
+     "type": "box",
+     "x": 50,
+     "y": 918,
+     "w": 980,
+     "h": 350,
+     "at": 3.0
+    }
    ]
   },
-  {"type": "cta", "text": "Aprende japonés con **Senri**", "sub": "Gratis y sin anuncios: enlace en el perfil", "duration": 2.6}
+  {
+   "type": "cta",
+   "text": "Aprende japonés con **Senri**",
+   "sub": "Gratis y sin anuncios: enlace en el perfil",
+   "duration": 2.6
+  }
  ]
 }

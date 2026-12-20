@@ -77,6 +77,8 @@ Per ensenyar una funció de l'app amb captures de veritat, fetes amb `scripts/ap
 | `shots` | captures en ordre: `src` (relatiu al guió), `at` (segon en què apareix; la primera, 0), `anim` (`show` per defecte o `slide`), `title` (canvia el títol en aquell moment), `say` (kana que pronuncia la veu de Senri) i `say_at` (segons després de `at`) |
 | `width` | amplada del marc (860 per defecte) |
 | `hold` | segons que es queda l'última captura (5 per defecte) |
+| `fullscreen` | **recomanat**: l'app ocupa tot el vídeo (captures amb `app_capture.py --full`, 1080×1920), sense marc, ones ni logo; els títols surten com a subtítols en una franja fosca a `title_y` (px; també per captura) i el xip `series` va a sobre del primer |
+| `marks` | amb `fullscreen`: `{"type": "tap", "x", "y", "at"}` (un toc on es prem un botó) i `{"type": "box", "x", "y", "w", "h", "at"}` (requadre vermell que ressalta una part) |
 Durada: 10–15 s amb la `cta` («Gratis y sin anuncios: enlace en el perfil»).
 
 ## Sortida

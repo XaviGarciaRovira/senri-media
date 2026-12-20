@@ -10,7 +10,8 @@ resposta i després del full de correcció («¿Por qué?»).
       --word w:197 --facet prod --type kite --theme light
 
 Escriu carpeta/01.png (exercici buit), 02.png… (cada lletra escrita) i l'última amb la correcció.
-Les captures tenen totes la mateixa mida (retall `--clip y,alçada` en píxels CSS d'un mòbil de 430×760).
+Les captures tenen totes la mateixa mida (retall `--clip y,alçada` en píxels CSS d'un mòbil de 430×760),
+o, amb `--full`, la pantalla sencera a 1080×1920 (el vídeo sencer és l'app, sense marc).
 """
 import argparse
 import asyncio
@@ -40,18 +41,22 @@ async def capture(a):
     from playwright.async_api import async_playwright
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    y, h = (int(x) for x in a.clip.split(","))
-    clip = {"x": 0, "y": y, "width": 430, "height": h}
+    if a.full:
+        # Pantalla sencera: 432×768 CSS a 2,5× = 1080×1920, la mida exacta del vídeo.
+        vw, vh, dsf, clip = 432, 768, 2.5, None
+    else:
+        y, h = (int(x) for x in a.clip.split(","))
+        vw, vh, dsf, clip = 430, 760, 2, {"x": 0, "y": y, "width": 430, "height": h}
     n = 0
 
     async def shot(pg):
         nonlocal n
         n += 1
-        await pg.screenshot(path=str(out / f"{n:02d}.png"), clip=clip)
+        await pg.screenshot(path=str(out / f"{n:02d}.png"), **({"clip": clip} if clip else {}))
 
     async with async_playwright() as p:
         b = await p.chromium.launch()
-        ctx = await b.new_context(viewport={"width": 430, "height": 760}, device_scale_factor=2,
+        ctx = await b.new_context(viewport={"width": vw, "height": vh}, device_scale_factor=dsf,
                                   locale="es-ES", has_touch=True)
         await ctx.route("**/_vercel/**", lambda r: r.fulfill(body="", content_type="text/javascript"))
         pg = await ctx.new_page()
@@ -85,6 +90,7 @@ def main():
     ap.add_argument("--theme", default="light", choices=["light", "dark"])
     ap.add_argument("--lang", default="es")
     ap.add_argument("--clip", default="100,400", help="retall vertical: y,alçada (px CSS)")
+    ap.add_argument("--full", action="store_true", help="pantalla sencera a 1080×1920 (per a l'escena app amb fullscreen)")
     ap.add_argument("--port", type=int, default=8766)
     a = ap.parse_args()
     class Quiet(http.server.SimpleHTTPRequestHandler):

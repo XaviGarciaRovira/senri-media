@@ -106,7 +106,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-19 | 20:30 | Sobrevive en Japón #8 (cartel) | salida 東/西 (estació) · clar · llavor 44 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-20 | 11:30 | Si sabes katakana… #6 | ドア, コップ, パーティー · fosc · llavor 45 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-20 | 19:30 | Carrusel #28 (repàs) | Quiz: どういたしまして · フォーク · あたたかい · 東 | IG | programat (vidIQ) |
-| 2026-12-21 | 20:30 | ¿Sabías que Senri hace esto? #1 (app) | «Per què?» de les errades: «kite» → きって (っ pequeña), captures reals · clar · llavor 46 | IG, YT (vidIQ) · TT a mà | esborrany |
+| 2026-12-21 | 20:30 | ¿Sabías que Senri hace esto? #1 (app) | «Per què?» de les errades: «kite» → きって (っ pequeña), l'app a pantalla sencera amb subtítols (refet el 20 des a petició de Xavi: dins la finestra es veia forçat) · clar · llavor 46 | IG, YT (vidIQ) · TT a mà | esborrany |
 | 2026-12-22 | 13:30 | 3 palabras de… #12 | para preguntar: どこ, いつ, だれ · fosc · llavor 47 | IG, YT (vidIQ) · TT a mà | esborrany |
 | 2026-12-23 | 13:30 | Carrusel #29 (situació) | Direcciones: 道 角 交差点 橋 近く 地図 + まっすぐ 曲がる 渡る + トイレはどこですか (g3), 銀行は九時から三時までです + quiz 角 | IG | esborrany |
 | 2026-12-23 | 20:30 | Sobrevive en Japón #9 (cartel) | puerta: 押す / 引く (placa) · clar · llavor 48 | IG, YT (vidIQ) · TT a mà | esborrany |

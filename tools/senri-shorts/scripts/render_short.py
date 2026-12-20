@@ -359,9 +359,35 @@ def scene_app(s):
         titles.append(f'<div class="t title" {st}>{fmt(text)}</div>')
     chip = f'<div class="t chip">{fmt(s["series"])}</div>' if s.get("series") else ""
     last = max(float(x.get("at", 0)) for x in shots)
+    dur = last + float(s.get("hold", 5.0))
+    if s.get("fullscreen"):
+        return scene_app_full(s, imgs, title_at), dur
     frame = f'<div class="t appframe" style="width:{fw}px;height:{fh}px">{"".join(imgs)}</div>'
-    return (f'<div class="stack center">{chip}<div class="apptitles">{"".join(titles)}</div>{frame}</div>',
-            last + float(s.get("hold", 5.0)))
+    return (f'<div class="stack center">{chip}<div class="apptitles">{"".join(titles)}</div>{frame}</div>', dur)
+
+
+def scene_app_full(s, imgs, title_at):
+    """L'app a pantalla sencera (captures de 1080×1920 amb app_capture.py --full), sense marc:
+    subtítols en una franja fosca (com els de TikTok), un toc on es prem i un requadre que ressalta."""
+    caps = []
+    ys = [float(s.get("title_y", 1180))] + [float(x.get("title_y", s.get("title_y", 1180)))
+                                             for x in s["shots"] if x.get("title")]
+    for i, ((at, text), y) in enumerate(zip(title_at, ys)):
+        anims = [] if i == 0 else [f"up .4s cubic-bezier(.2,.8,.2,1) {at + .15}s both"]
+        if i + 1 < len(title_at):
+            anims.append(f"hide .12s ease-in {title_at[i + 1][0]}s forwards")
+        st = f"top:{y}px;" + (f'animation:{", ".join(anims)}' if anims else "")
+        chip = (f'<span class="capchip">{fmt(s["series"])}</span>' if i == 0 and s.get("series") else "")
+        caps.append(f'<div class="t cap" style="{st}">{chip}<span class="captext">{fmt(text)}</span></div>')
+    marks = []
+    for m in s.get("marks", []):
+        at = float(m["at"])
+        if m["type"] == "tap":
+            marks.append(f'<div class="tap" style="left:{m["x"] - 70}px;top:{m["y"] - 70}px;animation:tap .7s ease-out {at}s both"></div>')
+        elif m["type"] == "box":
+            marks.append(f'<div class="hl" style="left:{m["x"]}px;top:{m["y"]}px;width:{m["w"]}px;height:{m["h"]}px;'
+                         f'animation:pop .45s cubic-bezier(.2,.8,.2,1) {at}s both"></div>')
+    return f'<div class="appfull">{"".join(imgs)}{"".join(marks)}</div>{"".join(caps)}'
 
 
 SCENES = dict(hook=scene_hook, kanji=scene_kanji, word=scene_word, compare=scene_compare,
@@ -445,6 +471,15 @@ em{{font-style:normal;color:{c['shu']}}}
 .apptitles .title{{grid-area:1/1;align-self:center}}
 .appframe{{position:relative;border-radius:44px;overflow:hidden;border:6px solid {c['ink']};box-shadow:0 22px 0 rgba(0,0,0,.10);background:{c['surface']}}}
 .appframe img{{position:absolute;left:0;top:0;width:100%;height:100%;display:block}}
+.appfull{{position:absolute;inset:0}}
+.appfull img{{position:absolute;left:0;top:0;width:{W}px;height:{H}px;display:block}}
+.cap{{position:absolute;left:{x0}px;width:{x1 - x0}px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}}
+.captext{{background:rgba(22,32,26,.93);color:#fff;font-weight:700;font-size:62px;line-height:1.18;padding:22px 34px;border-radius:26px;box-shadow:0 12px 30px rgba(0,0,0,.18);text-wrap:balance}}
+.captext em{{color:#FFC94A}}
+.capchip{{background:{c['accent']};color:#fff;border-radius:999px;padding:10px 28px;font-size:36px;font-weight:700}}
+.tap{{position:absolute;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.55);border:6px solid rgba(22,32,26,.5)}}
+.hl{{position:absolute;border:8px solid {c['shu']};border-radius:28px;box-shadow:0 0 0 9999px rgba(0,0,0,.0)}}
+@keyframes tap{{0%{{opacity:0;transform:scale(.4)}}25%{{opacity:1;transform:scale(1)}}100%{{opacity:0;transform:scale(1.5)}}}}
 @keyframes show{{from{{opacity:0}}to{{opacity:1}}}}
 @keyframes slide{{from{{opacity:0;transform:translateY(60px)}}to{{opacity:1;transform:none}}}}
 @keyframes hide{{to{{opacity:0}}}}
@@ -471,6 +506,11 @@ def waves_svg(theme):
 
 def page(scene, theme, brand=True):
     body, auto = SCENES[scene["type"]](scene)
+    if scene.get("fullscreen"):
+        # Pantalla sencera (escena app): sense ones, logo ni zona centrada; l'app ocupa tot el vídeo.
+        doc = f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>{css(theme)}</style></head>
+<body>{body}</body></html>'''
+        return doc, auto
     head = '<div class="brand"><img src="logo.png">Senri</div>' if brand and scene["type"] != "cta" else ""
     doc = f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>{css(theme)}</style></head>
 <body>{waves_svg(theme)}{head}<div class="safe">{body}</div></body></html>'''
