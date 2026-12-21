@@ -168,7 +168,10 @@ def scene_quiz(s):
     items = []
     for i, o in enumerate(opts):
         d = 0.4 + i * 0.15
-        if i == ans:
+        if s.get("locked"):
+            fx = f'animation:up .4s ease {d}s both'
+            mark = ""
+        elif i == ans:
             fx = f'animation:up .4s ease {d}s both, right .35s ease {t_rev}s both'
             mark = f'<span class="mark" {anim("stamp", t_rev, .4)}>〇</span>'
         else:
@@ -180,14 +183,15 @@ def scene_quiz(s):
     for k in range(count):
         ev("tick", 0.9 + k, last=k == count - 1)
     ev("reveal", t_rev)
-    ev("voice", t_rev + 0.3, text=s.get("say") or s.get("prompt"))
-    prompt = (f'<div class="t big kana q" style="font-size:{big_size(s["prompt"], 300)}px">'
+    if not s.get("locked"):
+        ev("voice", t_rev + 0.3, text=s.get("say") or s.get("prompt"))
+    prompt = (f'<div class="t big kana q" style="font-size:{big_size(s["prompt"], 220 if s.get("locked") else 300)}px">'
               f'{html.escape(s["prompt"])}</div>') if s.get("prompt") else ""
     return f'''<div class="stack center">
         <div class="t title">{fmt(s.get("question", "¿Qué significa?"))}</div>
         {prompt}
         <div class="opts">{"".join(items)}</div>
-        <div class="count">{nums}</div></div>''', t_rev + 2.0
+        <div style="position:relative;align-self:stretch;display:flex;justify-content:center"><div class="count">{nums}</div>{('<div style="position:absolute;left:0;right:0;top:0;display:flex;justify-content:center">' + locked(s, t_rev, True) + '</div>') if s.get("locked") else ""}</div></div>''', t_rev + 2.0
 
 
 def scene_list(s):
@@ -219,14 +223,23 @@ def scene_cta(s):
     url = f'<div class="t url" {anim("up", .9)}>{html.escape(s["url"])}</div>' if s.get("url") else ""
     return f'''<div class="stack center">
         <img class="t logo" src="logo.png" {anim("pop", .05, .55)}>
-        <div class="t hook" {anim("up", .35)}>{fmt(s.get("text", "Aprende japonés gratis con **Senri**"))}</div>
-        <div class="t sub" {anim("up", .65)}>{fmt(s.get("sub", "Sin anuncios · enlace en el perfil"))}</div>
+        <div class="t hook" {anim("up", .35)}>{fmt(s.get("text", "Haz el **test de 2 minutos**"))}</div>
+        <div class="t sub" {anim("up", .65)}>{fmt(s.get("sub", "Gratis · enlace en el perfil"))}</div>
         {url}</div>''', 3.0
 
 
 # ---------- escenes de «respon abans que surti» ----------
 # Totes tres segueixen el mateix ritme que el quiz: la pregunta i la imatge ja hi són al
 # fotograma 0, compte enrere des de 0,9 s i la resposta just quan s'acaba.
+
+def locked(s, t_rev, compact=False):
+    """`locked`: la resposta no surt al vídeo (un vídeo de cada dos): porta a Senri."""
+    l = s["locked"] if isinstance(s.get("locked"), dict) else {}
+    if compact:  # quiz: les opcions ja ocupen la pantalla; una sola línia on hi havia el compte
+        return f'<div class="t tip" {anim("pop", t_rev, .5)}>{fmt(l.get("text", "La respuesta, en **Senri**"))}</div>'
+    return (f'<div class="t meaning" {anim("pop", t_rev, .5)}>{fmt(l.get("text", "La respuesta, en **Senri**"))}</div>'
+            f'<div class="t hint" {anim("up", t_rev + .35)}>{fmt(l.get("sub", "y 5 más como esta · enlace en el perfil"))}</div>')
+
 
 def countdown(count):
     nums = "".join(f'<div class="num" style="animation:tick 1s linear {0.9 + k}s both">{count - k}</div>'
@@ -251,7 +264,8 @@ def icon_svg(name):
 def scene_guess(s):
     """Imatge o paraula → l'espectador diu què és abans que surti la resposta."""
     cd, t_rev = countdown(int(s.get("countdown", 3)))
-    ev("voice", t_rev + 0.3, text=s.get("say") or s.get("kana") or s.get("jp"))
+    if not s.get("locked"):
+        ev("voice", t_rev + 0.3, text=s.get("say") or s.get("kana") or s.get("jp"))
     if s.get("icon"):
         shown = f'<div class="pic">{icon_svg(s["icon"])}</div>'
         answer = f'<div class="t word kana" {anim("pop", t_rev, .5)}>{jp(s["jp"], s.get("kana"))}</div>'
@@ -264,6 +278,8 @@ def scene_guess(s):
             answer += f'<div class="t reading" {anim("up", t_rev + .35)}>{html.escape(s["romaji"])}</div>'
     if s.get("note"):
         answer += f'<div class="t hint" {anim("up", t_rev + .8)}>{fmt(s["note"])}</div>'
+    if s.get("locked"):
+        answer = locked(s, t_rev)
     return f'''<div class="stack center"><div class="t title">{fmt(s.get("question", "¿Cómo se dice en japonés?"))}</div>
         {shown}<div class="reveal">{cd}<div class="ans">{answer}</div></div></div>''', t_rev + 2.6
 

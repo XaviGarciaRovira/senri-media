@@ -93,3 +93,12 @@ Durada: 10–15 s amb la `cta` («Gratis y sin anuncios: enlace en el perfil»).
 - **Veu japonesa** de Senri (VOICEVOX:春日部つむぎ, els MP3 de `audio/` del repositori de Senri, `--senri`): pronuncia la resposta (quiz, guess, combo, kanji), cada fila del cartell, cada paraula de `list` i `word` i els dos caràcters de `compare`. La música baixa mentre parla. Busca el text a `audio/index.json` pel `kana`; si la paraula porta kanji, posa `say` amb la lectura en kana (p. ex. `"say": "でぐち"`). Els textos que no troba surten als `avisos`.
 - **Crèdit obligatori** quan hi ha veu: «Voz: VOICEVOX:春日部つむぎ» a la descripció.
 - `--no-voice` o `--no-sfx` per treure'ls.
+
+### `locked` (guess i quiz) — la resposta, a Senri
+`"locked": true` (o `{"text": …, "sub": …}`) fa que l'escena no reveli la resposta: després del compte surt «La respuesta, en **Senri**» (al guess, també «y 5 más como esta · enlace en el perfil») i no sona la veu. Un vídeo de cada dos el porta a l'última pregunta.
+
+### `cta` per defecte (des del 21 des)
+«Haz el **test de 2 minutos**» · «Gratis · enlace en el perfil». Mai «sin cuenta» ni el nivell màxim de l'app.
+
+## Històries d'Instagram: `render_story.py`
+`python3 render_story.py guio.json carpeta/` → PNG 1080×1920 amb la identitat de Senri i un espai buit sota «Toca el enlace ↓» per a l'adhesiu (diu quants px queden; ≥ 250 per a l'adhesiu d'enllaç). Camps: `name`, `chip`, `title` (**èmfasi**), `jp`, `text`, `kanji` (de fons), `cta`.
