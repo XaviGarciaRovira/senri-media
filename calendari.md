@@ -45,6 +45,13 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - Sèries: dl i dj «Kanji del día #N» · dt «¿Shi o Tsu? / parelles» · dc alterna «¿Qué significa?» i «¿Puedes leer este cartel?» (escena `sign`) · dv «3 palabras de…» · ds «Repaso de la semana» (3 quiz amb el contingut de dl–dv) · dg alterna «Si sabes katakana, ya sabes estas palabras» (`guess` amb paraules en katakana), «Dilo en japonés» (`guess` amb `icon`: imatge → paraula) i «Kanji = dibujo + dibujo» (`combo`) (un format nou per setmana pot anar com a Trial Reel).
 - Formats nous (12 nov), triats a partir del que fan els comptes de japonès que funcionen: japonès de situacions reals, imatge en lloc d'explicació, el principiant que ja pot fer alguna cosa. Ja fet: videos/2026-11-18-cartel.mp4 (rètol d'estació 出口/入口 + pissarra コーヒー/パン, llavor 10) → per al dc 18 nov; la tasca de diumenge el fa servir en lloc de fer-ne un de nou.
 
+## Repte «Hiragana en 21 días» (11–31 gen 2027) · PROPOSTA, pendent del vistiplau de Xavi
+- Idea acceptada per Xavi el 24 des; pla complet amb textos: https://claude.ai/artifact/BesZrGbhkVgNwVE7rGSV8k. Res es publica fins que l'aprovi.
+- 4 dels 7 reels de la setmana (dl, dc, dv, dg) són del repte; dt, dj i ds, 1 pregunta JLPT, 1 de l'app i 1 dels formats que funcionen. Anunci: reels dj 7 i dg 10 gen, i el carrusel del dg 10 (en lloc del de gramàtica).
+- Història diària amb els 3 hiragana del dia; `utm_campaign=<AAAA-MM-DD>-reto`.
+- 3 hiragana al dia en l'ordre de l'app amb «5 min» (`paceFor(5)` = 3 nous al dia). Fitxes PDF: `tools/fitxes/build-fitxes.mjs`.
+- Paraules reservades: いい, あき, すし, なつ, くに, さいふ, やさい, くすり, かわいい, ね/れ/わ, さくら.
+
 ## Publicats i programats
 | Data | Hora | Sèrie | Contingut | Xarxes | Estat |
 |---|---|---|---|---|---|
