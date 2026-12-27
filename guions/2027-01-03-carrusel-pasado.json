@@ -1,0 +1,125 @@
+{
+ "theme": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Gramática N5 · desde cero",
+   "title": "Cómo hablar del **pasado** en japonés",
+   "big": "〜ました",
+   "sub": "La regla, 4 formas y 6 frases"
+  },
+  {
+   "type": "text",
+   "title": "La regla",
+   "big": "〜ます → 〜ました",
+   "text": "Cambia solo el final del verbo:\n**-ます** lo hago · **-ません** no lo hago\n**-ました** lo hice · **-ませんでした** no lo hice"
+  },
+  {
+   "type": "list",
+   "title": "Las 4 formas de 見ます (ver)",
+   "items": [
+    {
+     "jp": "見ます",
+     "kana": "みます",
+     "romaji": "mimasu",
+     "meaning": "veo"
+    },
+    {
+     "jp": "見ません",
+     "kana": "みません",
+     "romaji": "mimasen",
+     "meaning": "no veo"
+    },
+    {
+     "jp": "見ました",
+     "kana": "みました",
+     "romaji": "mimashita",
+     "meaning": "vi"
+    },
+    {
+     "jp": "見ませんでした",
+     "kana": "みませんでした",
+     "romaji": "mimasen deshita",
+     "meaning": "no vi"
+    }
+   ],
+   "note": "Igual con todos: 行きます → 行きました"
+  },
+  {
+   "type": "sentences",
+   "title": "Lo hice: **-ました**",
+   "items": [
+    {
+     "jp": "昨日{きのう} 映画{えいが} [を] 見{み}ました 。",
+     "es": "Ayer vi una película."
+    },
+    {
+     "jp": "去年{きょねん} 京都{きょうと} [へ|に] 行{い}きました 。",
+     "es": "El año pasado fui a Kioto."
+    }
+   ],
+   "note": "昨日 (ayer) o 去年 (el año pasado) ya dicen cuándo; el verbo lo confirma."
+  },
+  {
+   "type": "sentences",
+   "title": "No lo hago: **-ません**",
+   "items": [
+    {
+     "jp": "肉{にく} [を|は] 食{た}べません 。",
+     "es": "No como carne."
+    },
+    {
+     "jp": "お酒{おさけ} [は|を] 飲{の}みません 。",
+     "es": "No bebo alcohol."
+    }
+   ],
+   "note": "Con は en lugar de を suena a «eso, no» (お酒は飲みません)."
+  },
+  {
+   "type": "sentences",
+   "title": "No lo hice · y **です** en pasado",
+   "items": [
+    {
+     "jp": "今朝{けさ} 何{なに} [も] 食{た}べませんでした 。",
+     "es": "Esta mañana no he comido nada.",
+     "size": 56
+    },
+    {
+     "jp": "昨日{きのう} [は] 雨{あめ} でした 。",
+     "es": "Ayer llovió."
+    }
+   ],
+   "note": "です → **でした**: 雨です (llueve) → 雨でした (llovió)."
+  },
+  {
+   "type": "quiz",
+   "question": "«Ayer vi una película». ¿Qué va?",
+   "prompt": "昨日映画を（　）",
+   "options": [
+    "見ません",
+    "見ました",
+    "見ませんでした"
+   ],
+   "answer": 1,
+   "foot": "Respuesta en la siguiente →"
+  },
+  {
+   "type": "quiz",
+   "question": "«Ayer vi una película». ¿Qué va?",
+   "prompt": "昨日映画を（　）",
+   "options": [
+    "見ません",
+    "見ました",
+    "見ませんでした"
+   ],
+   "answer": 1,
+   "show_answer": true,
+   "foot": "見ません = no veo · 見ませんでした = no vi"
+  },
+  {
+   "type": "cta",
+   "text": "Guárdalo y practica gratis con **Senri**",
+   "sub": "Haz el test de 2 minutos · enlace en el perfil"
+  }
+ ]
+}
