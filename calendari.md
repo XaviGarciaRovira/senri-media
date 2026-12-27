@@ -130,7 +130,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-25 | 13:30 | Carrusel #30 (gramàtica) | Invitar: 〜ませんか / 〜ましょう / 〜ましょうか (g13, 6 frases) + quiz お茶を（　） | IG | programat (vidIQ) |
 | 2026-12-25 | 20:30 | 3 palabras de… #13 | el año: 今年, 来年, 去年 · clar · llavor 50 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-26 | 20:30 | Sobrevive en Japón #10 (cartel) | has perdido la cartera: 交番 → / 銀行 ← · fosc · llavor 51 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
-| 2026-12-27 | 11:30 | Si sabes katakana… #8 | テスト, ページ, ニュース · clar · llavor 52 | IG, YT, TT (vidIQ) | programat (vidIQ); **TT automàtic (prova), no penjar-lo a mà** |
+| 2026-12-27 | 11:30 | Si sabes katakana… #8 | テスト, ページ, ニュース · clar · llavor 52 | IG, YT, TT (vidIQ) | programat (vidIQ); **TT automàtic (prova), publicat 11:30: https://www.tiktok.com/@senriapp/video/7723929147013205287; no penjar-lo a mà** |
 | 2026-12-27 | 19:30 | Carrusel #31 (repàs) | Quiz: いつ · 押す · 来年 · 交番 | IG | programat (vidIQ) |
 
 ## Setmana del 21 des (preparada el 20 des)
