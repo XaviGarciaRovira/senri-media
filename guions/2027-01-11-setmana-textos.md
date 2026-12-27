@@ -1,6 +1,6 @@
 # Repte «Hiragana en 21 días»: anunci i setmana de l’11 al 17 de gener
 
-Tot és un esborrany: res programat ni publicat fins que el Xavi digui «endavant».
+Aprovat pel Xavi el 27 des i programat (estat a calendari.md).
 
 ## Vídeos (Instagram, YouTube i TikTok)
 

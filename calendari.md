@@ -45,12 +45,12 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - Sèries: dl i dj «Kanji del día #N» · dt «¿Shi o Tsu? / parelles» · dc alterna «¿Qué significa?» i «¿Puedes leer este cartel?» (escena `sign`) · dv «3 palabras de…» · ds «Repaso de la semana» (3 quiz amb el contingut de dl–dv) · dg alterna «Si sabes katakana, ya sabes estas palabras» (`guess` amb paraules en katakana), «Dilo en japonés» (`guess` amb `icon`: imatge → paraula) i «Kanji = dibujo + dibujo» (`combo`) (un format nou per setmana pot anar com a Trial Reel).
 - Formats nous (12 nov), triats a partir del que fan els comptes de japonès que funcionen: japonès de situacions reals, imatge en lloc d'explicació, el principiant que ja pot fer alguna cosa. Ja fet: videos/2026-11-18-cartel.mp4 (rètol d'estació 出口/入口 + pissarra コーヒー/パン, llavor 10) → per al dc 18 nov; la tasca de diumenge el fa servir en lloc de fer-ne un de nou.
 
-## Repte «Hiragana en 21 días» (11–31 gen 2027) · PROPOSTA, pendent del vistiplau de Xavi
+## Repte «Hiragana en 21 días» (11–31 gen 2027) · setmana 1 APROVADA i programada (27 des)
 - Idea acceptada per Xavi el 24 des; pla complet amb textos: https://claude.ai/artifact/BesZrGbhkVgNwVE7rGSV8k. Res es publica fins que l'aprovi.
 - 4 dels 7 reels de la setmana (dl, dc, dv, dg) són del repte; dt, dj i ds, 1 pregunta JLPT, 1 de l'app i 1 dels formats que funcionen. Anunci: reels dj 7 i dg 10 gen, i el carrusel del dg 10 (en lloc del de gramàtica).
 - Història diària amb els 3 hiragana del dia; `utm_campaign=<AAAA-MM-DD>-reto`.
 - 3 hiragana al dia en l'ordre de l'app amb «5 min» (`paceFor(5)` = 3 nous al dia). Fitxes PDF: `tools/fitxes/build-fitxes.mjs`.
-- **Setmana 1 JA PREPARADA (27 des, «Em sembla be, comença» del Xavi per fer-la; publicar-la necessita el seu «endavant»).** La porta el fil «Preparar fitxes i repte d'hiragana»: vídeos, textos (`guions/2027-01-11-setmana-textos.md`), carrusel de l'anunci i històries (`historias/2027-01-11-setmana/LLEGEIX.md`). Les rutines del diumenge NO els han de tornar a fer:
+- **Setmana 1 JA PREPARADA (27 des; «Em sembla tot be» del Xavi a les 21:22, programada a continuació).** La porta el fil «Preparar fitxes i repte d'hiragana»: vídeos, textos (`guions/2027-01-11-setmana-textos.md`), carrusel de l'anunci i històries (`historias/2027-01-11-setmana/LLEGEIX.md`). Les rutines del diumenge NO els han de tornar a fer:
   - **Preparació del dg 3 gen (setmana del 4 al 10):** ja hi ha fets el reel del dj 7 (13:30), el del dg 10 (11:30) i el carrusel del dg 10 (19:30). Falten els altres 5 reels, el reel extra i les històries d'aquella setmana. Que l'hora del dj 7 sigui 13:30 i la del dg 10, 11:30.
   - **Preparació del dg 10 gen (setmana de l'11 al 17):** ja hi ha fets els 7 reels i les 9 històries. Falten només el reel extra del dc 13 (20:30, IG) i el carrusel de gramàtica del dg 17 (19:30).
   - Llavors de música 81–89 fetes servir. No repetir: 四月, 九月, うれしい, たのしい, いたい, あつい ni la Pluja de kana.
@@ -67,6 +67,21 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2027-01-15 | 13:30 | Repte dia 5: すし + す せ そ | clar | 87 | 14,7 s |
 | 2027-01-16 | 20:30 | ¿Sabías…?: Lluvia de kana (app) | fosc | 88 | 13,8 s |
 | 2027-01-17 | 11:30 | Repte dia 7: なつ + て と な + あつい (locked) | clar | 89 | 21,6 s |
+
+**Programació de la setmana 1 (27 des, vidIQ).** IG: els 9 reels i el carrusel, programats a la seva hora (canviar-ne un: vidiq_social_post_draft_update amb replaceScheduled). YT: es puja de 3 en 3 a les 9:10 des del fil del repte: 30 des → 7, 10 i 11 gen (trig_0175AZyM8qfjEa6rJgFrr94h); 31 des → 12, 13 i 14 (trig_019SEHNybvPHhjwtTyNUDgjb); 1 gen → 15, 16 i 17 (trig_01DaR9h162z8k3PYnyAeXqN6). Les descripcions de YT porten l'enllaç net en lloc d'«enlace en el perfil». TT a mà: 9 avisos 20 min abans, amb els vídeos de /mnt/project-files/videos/2027-01-11-repte/. Històries: NO programades (cal el Chrome del Xavi).
+
+| Peça | postId | Estat |
+|---|---|---|
+| 2027-01-07 anuncio | c32e818b-8d89-46e3-96af-f80b17674a48 | IG programat · YT 30 des · avís TT |
+| 2027-01-10 manana | b3c4f0c1-ee65-4557-ab0e-0784f7bf1afb | IG programat · YT 30 des · avís TT |
+| 2027-01-10 carrusel | 0db99d7e-8773-4f31-9bf4-7daecb60211f | IG programat |
+| 2027-01-11 dia 1 | 3653311b-5fa8-4dc3-b743-821685f64a6e | IG programat · YT 30 des · avís TT |
+| 2027-01-12 JLPT | 2f479372-45d6-454e-9abc-6ff41d41f1a4 | IG programat · YT 31 des · avís TT |
+| 2027-01-13 dia 3 | 82493b26-56e7-4568-ad76-ae2f995ee4a7 | IG programat · YT 31 des · avís TT |
+| 2027-01-14 sentir | d578f839-b012-40c4-81af-374f2118b516 | IG programat · YT 31 des · avís TT |
+| 2027-01-15 dia 5 | 6becf05c-433b-4ca8-9799-4dbea9b51d0e | IG programat · YT 1 gen · avís TT |
+| 2027-01-16 lluvia | 4bee1126-869c-4e42-a48d-760fcb4c3ee6 | IG programat · YT 1 gen · avís TT |
+| 2027-01-17 dia 7 | 09bb3b61-c24f-429e-9171-c15fc8ac2f3b | IG programat · YT 1 gen · avís TT |
 
 - Paraules reservades: いい, あき, すし, なつ, くに, さいふ, やさい, くすり, かわいい, ね/れ/わ, さくら.
 
