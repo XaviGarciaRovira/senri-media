@@ -1,6 +1,6 @@
 # Històries d’Instagram, setmana de l’11 al 17 de gener (repte d’hiragana)
 
-Esborrany pendent de l’«endavant» del Xavi. Es programen a Meta Business Suite, com les de la setmana del 28 des (vegeu `historias/2026-12-28-setmana/LLEGEIX.md`). L’adhesiu va just sota «Toca el enlace ↓», sense tapar-lo, amb la lletra de Senri.
+Programades totes 9 el 27 de desembre de 2026 a Meta Business Suite, amb el sí del Xavi, com les de la setmana del 28 des (vegeu `historias/2026-12-28-setmana/LLEGEIX.md`). L’adhesiu va just sota «Toca el enlace ↓», sense tapar-lo, amb la lletra de Senri.
 
 | Dia | Hora | Imatge | Text de l’adhesiu | Enllaç |
 |---|---|---|---|---|

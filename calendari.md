@@ -68,7 +68,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2027-01-16 | 20:30 | ¿Sabías…?: Lluvia de kana (app) | fosc | 88 | 13,8 s |
 | 2027-01-17 | 11:30 | Repte dia 7: なつ + て と な + あつい (locked) | clar | 89 | 21,6 s |
 
-**Programació de la setmana 1 (27 des, vidIQ).** IG: els 9 reels i el carrusel, programats a la seva hora (canviar-ne un: vidiq_social_post_draft_update amb replaceScheduled). YT: es puja de 3 en 3 a les 9:10 des del fil del repte: 30 des → 7, 10 i 11 gen (trig_0175AZyM8qfjEa6rJgFrr94h); 31 des → 12, 13 i 14 (trig_019SEHNybvPHhjwtTyNUDgjb); 1 gen → 15, 16 i 17 (trig_01DaR9h162z8k3PYnyAeXqN6). Les descripcions de YT porten l'enllaç net en lloc d'«enlace en el perfil». TT a mà: 9 avisos 20 min abans, amb els vídeos de /mnt/project-files/videos/2027-01-11-repte/. Històries: NO programades (cal el Chrome del Xavi).
+**Programació de la setmana 1 (27 des, vidIQ).** IG: els 9 reels i el carrusel, programats a la seva hora (canviar-ne un: vidiq_social_post_draft_update amb replaceScheduled). YT: es puja de 3 en 3 a les 9:10 des del fil del repte: 30 des → 7, 10 i 11 gen (trig_0175AZyM8qfjEa6rJgFrr94h); 31 des → 12, 13 i 14 (trig_019SEHNybvPHhjwtTyNUDgjb); 1 gen → 15, 16 i 17 (trig_01DaR9h162z8k3PYnyAeXqN6). Les descripcions de YT porten l'enllaç net en lloc d'«enlace en el perfil». TT a mà: 9 avisos 20 min abans, amb els vídeos de /mnt/project-files/videos/2027-01-11-repte/. Històries: les 9, programades a Meta Business Suite i comprovades al planificador (historias/2027-01-11-setmana/LLEGEIX.md).
 
 | Peça | postId | Estat |
 |---|---|---|
