@@ -50,6 +50,24 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - 4 dels 7 reels de la setmana (dl, dc, dv, dg) són del repte; dt, dj i ds, 1 pregunta JLPT, 1 de l'app i 1 dels formats que funcionen. Anunci: reels dj 7 i dg 10 gen, i el carrusel del dg 10 (en lloc del de gramàtica).
 - Història diària amb els 3 hiragana del dia; `utm_campaign=<AAAA-MM-DD>-reto`.
 - 3 hiragana al dia en l'ordre de l'app amb «5 min» (`paceFor(5)` = 3 nous al dia). Fitxes PDF: `tools/fitxes/build-fitxes.mjs`.
+- **Setmana 1 JA PREPARADA (27 des, «Em sembla be, comença» del Xavi per fer-la; publicar-la necessita el seu «endavant»).** La porta el fil «Preparar fitxes i repte d'hiragana»: vídeos, textos (`guions/2027-01-11-setmana-textos.md`), carrusel de l'anunci i històries (`historias/2027-01-11-setmana/LLEGEIX.md`). Les rutines del diumenge NO els han de tornar a fer:
+  - **Preparació del dg 3 gen (setmana del 4 al 10):** ja hi ha fets el reel del dj 7 (13:30), el del dg 10 (11:30) i el carrusel del dg 10 (19:30). Falten els altres 5 reels, el reel extra i les històries d'aquella setmana. Que l'hora del dj 7 sigui 13:30 i la del dg 10, 11:30.
+  - **Preparació del dg 10 gen (setmana de l'11 al 17):** ja hi ha fets els 7 reels i les 9 històries. Falten només el reel extra del dc 13 (20:30, IG) i el carrusel de gramàtica del dg 17 (19:30).
+  - Llavors de música 81–89 fetes servir. No repetir: 四月, 九月, うれしい, たのしい, いたい, あつい ni la Pluja de kana.
+
+| Data | Hora | Contingut | Tema | Llavor | Durada |
+|---|---|---|---|---|---|
+| 2027-01-07 | 13:30 | Anunci: かわいい → «3 hiragana al día» | fosc | 81 | 12,7 s |
+| 2027-01-10 | 11:30 | «Mañana aprendes estos tres» あ い う | fosc | 82 | 12,0 s |
+| 2027-01-10 | 19:30 | Carrusel del repte (8 diapositives) | clar | | |
+| 2027-01-11 | 13:30 | Repte dia 1: いい + あ い う | clar | 83 | 15,1 s |
+| 2027-01-12 | 20:30 | Pregunta tipo JLPT N5: 四月 + 九月 (locked) | fosc | 84 | 17,1 s |
+| 2027-01-13 | 13:30 | Repte dia 3: あき + き く け | clar | 85 | 15,5 s |
+| 2027-01-14 | 20:30 | 3 palabras, cómo te sientes: うれしい, たのしい, いたい (locked) | fosc | 86 | 22,0 s |
+| 2027-01-15 | 13:30 | Repte dia 5: すし + す せ そ | clar | 87 | 14,7 s |
+| 2027-01-16 | 20:30 | ¿Sabías…?: Lluvia de kana (app) | fosc | 88 | 13,8 s |
+| 2027-01-17 | 11:30 | Repte dia 7: なつ + て と な + あつい (locked) | clar | 89 | 21,6 s |
+
 - Paraules reservades: いい, あき, すし, なつ, くに, さいふ, やさい, くすり, かわいい, ね/れ/わ, さくら.
 
 ## Publicats i programats

@@ -46,6 +46,81 @@ STROKE_PTS = """([paths, n]) => paths.map((d) => {
 })"""
 
 
+RAIN_SEED = """async ([ids, theme, lang]) => {
+  const store = await import('/js/store.js');
+  const now = Date.now(), cards = {};
+  for (const id of ids) for (const f of ['pick', 'read', 'listen'])
+    cards[id + '|' + f] = { s: 300, d: 3, reps: 8, lapses: 0, last: now - 30 * 864e5, due: now + 400 * 864e5 };
+  localStorage.setItem('senri-v1', JSON.stringify({ placed: true, seen: 999, introduced: ids, cards,
+    days: { [store.dayKey(now)]: { reviews: 20, correct: 19, newCount: 3, xp: 0, done: true } },
+    settings: { lang, newPerDay: 3, speak: false, theme }, streak: { current: 6, best: 6, lastDone: store.dayKey(now), freezes: 1 } }));
+}"""
+
+
+async def rain(a):
+    """Grava la Pluja de kana (joc de debò, amb els kana de --kana) i en fa un mp4 de 1080×1920 a 30 fps.
+
+    El rellotge de la pàgina es mou a mà, un fotograma cada cop, perquè la gravació vagi fluida encara que
+    cada captura trigui. Escriu cada resposta quan la gota arriba a --hit-at (part de l'alçada del cel)."""
+    import subprocess
+    from playwright.async_api import async_playwright
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", "30", "-c:v", "mjpeg",
+                            "-i", "-", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
+    hits = []
+    async with async_playwright() as p:
+        b = await p.chromium.launch()
+        ctx = await b.new_context(viewport={"width": 432, "height": 768}, device_scale_factor=2.5, locale="es-ES", has_touch=True)
+        await ctx.route("**/_vercel/**", lambda r: r.fulfill(body="", content_type="text/javascript"))
+        # Atzar fix: la mateixa gravació surt igual cada vegada.
+        await ctx.add_init_script(f"let s={a.seed};Math.random=()=>(s=(s*16807)%2147483647)/2147483647;")
+        pg = await ctx.new_page()
+        await pg.goto(f"http://localhost:{a.port}/")
+        await pg.evaluate(RAIN_SEED, [["h:" + k for k in a.kana], a.theme, a.lang])
+        await pg.reload()
+        await pg.click('[data-go="rain"]')
+        await pg.wait_for_selector("#play")
+        await pg.wait_for_timeout(500)
+        await pg.clock.install()
+        await pg.click("#play")
+        await pg.wait_for_selector("#ri")
+        # Aturat del tot: si no, el temps real de cada captura s'hi suma i el joc surt més ràpid que a l'app.
+        await pg.clock.pause_at(await pg.evaluate("Date.now() + 1000"))
+        await pg.evaluate("""() => { window.__a = (ms) => document.getAnimations().forEach((x) => {
+            x.pause(); x.currentTime = (x.__t = (x.__t ?? 0) + ms); }); }""")
+        typed, busy = "", 0
+        total = round((a.skip + a.seconds) * 30)
+        for f in range(total):
+            await pg.clock.run_for(33 if f % 3 else 34)
+            await pg.evaluate("window.__a(33.33)")
+            if busy:
+                busy -= 1
+            else:
+                r = await pg.evaluate("""(at) => { const H = document.querySelector('#field').getBoundingClientRect();
+                  const d = [...document.querySelectorAll('.drop:not(.hit):not(.miss)')].map((e) => [e.textContent, (e.getBoundingClientRect().top - H.top) / H.height])
+                    .sort((x, y) => y[1] - x[1])[0];
+                  return d && d[1] >= at ? d[0] : ''; }""", a.hit_at)
+                if r:
+                    rom = a.roma[r]
+                    typed += rom[len(typed)] if rom.startswith(typed) and len(typed) < len(rom) else rom[0]
+                    await pg.evaluate("""(v) => { const i = document.querySelector('#ri'); i.value = v;
+                        i.dispatchEvent(new Event('input', { bubbles: true })); }""", typed)
+                    if typed == rom:
+                        typed = ""
+                        hits.append(round(f / 30 - a.skip, 2))
+                        busy = 14
+                    else:
+                        busy = 4
+            if f >= a.skip * 30:
+                enc.stdin.write(await pg.screenshot(type="jpeg", quality=92))
+        await b.close()
+    enc.stdin.close()
+    if enc.wait() != 0:
+        raise SystemExit("ffmpeg ha fallat")
+    print(f"{out} · encerts (s): {[h for h in hits if h >= 0]}")
+
+
 async def capture(a):
     from playwright.async_api import async_playwright
     out = Path(a.out)
@@ -141,11 +216,22 @@ def main():
     ap.add_argument("--clip", default="100,400", help="retall vertical: y,alçada (px CSS)")
     ap.add_argument("--full", action="store_true", help="pantalla sencera a 1080×1920 (per a l'escena app amb fullscreen)")
     ap.add_argument("--port", type=int, default=8766)
-    ap.add_argument("--mode", default="type", choices=["type", "draw", "listen"],
+    ap.add_argument("--mode", default="type", choices=["type", "draw", "listen", "rain"],
                     help="type: s'escriu la resposta · draw: es dibuixa el kanji (--word j:中) · listen: escolta de kana (--word h:ひ --pick h:い)")
     ap.add_argument("--pick", help="listen: l'opció (equivocada) que es toca")
     ap.add_argument("--wrong", type=int, help="draw: índex del traç que es fa primer, fora d'ordre")
+    ap.add_argument("--kana", default="あいうえおかきくけこさしすせそ", help="rain: els hiragana que cauen")
+    ap.add_argument("--seconds", type=float, default=9, help="rain: durada de la gravació")
+    ap.add_argument("--skip", type=float, default=8, help="rain: segons de joc abans de començar a gravar")
+    ap.add_argument("--hit-at", type=float, default=0.42, help="rain: alçada (0-1) a què es respon cada gota")
+    ap.add_argument("--seed", type=int, default=11, help="rain: llavor de l'atzar")
     a = ap.parse_args()
+    if a.mode == "rain":
+        import json, subprocess
+        a.roma = json.loads(subprocess.check_output(["node", "--input-type=module", "-e",
+            "import { pathToFileURL } from 'node:url'; const d = await import(pathToFileURL(process.argv[1] + '/js/data.js'));"
+            "console.log(JSON.stringify(Object.fromEntries(d.KANA.map((k) => [k.char, k.romaji]))))",
+            str(Path(a.repo).resolve())]))
     if a.mode == "draw":
         import json, subprocess
         k = json.loads(subprocess.check_output(["node", str(Path(__file__).with_name("lookup.mjs")), "--repo", a.repo,
@@ -158,7 +244,7 @@ def main():
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", a.port), handler)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     try:
-        asyncio.run(capture(a))
+        asyncio.run(rain(a) if a.mode == "rain" else capture(a))
     finally:
         srv.shutdown()
 
