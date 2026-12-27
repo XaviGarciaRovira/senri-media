@@ -131,15 +131,15 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-26 | 20:30 | Sobrevive en Japón #10 (cartel) | has perdido la cartera: 交番 → / 銀行 ← · fosc · llavor 51 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-27 | 11:30 | Si sabes katakana… #8 | テスト, ページ, ニュース · clar · llavor 52 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-27 | 19:30 | Carrusel #31 (repàs) | Quiz: いつ · 押す · 来年 · 交番 | IG | programat (vidIQ) |
-| 2026-12-28 | 13:30 | ¿Sabías que Senri hace esto? #2 (app) | traçat de 中 amb el dit: primer el traç vertical (fora d'ordre) → Senri avisa → els 4 traços bons · fosc · llavor 53 | IG, YT (vidIQ) · TT a mà (sense so) | esborrany |
-| 2026-12-29 | 20:30 | Pregunta tipo JLPT N5 #1 | 漢字読み: 毎日 (x:1, まいにち) + 六日 (むいか, locked) · clar · llavor 54 | IG, YT (vidIQ) · TT a mà (amb so) | esborrany |
-| 2026-12-30 | 13:30 | Format directe #1 (katakana) | デパート (pregunta 2 s → paraula → compte → resposta → frase s:16-3) · fosc · llavor 55 · 13,7 s | IG, YT (vidIQ) · TT a mà (sense so) | esborrany |
-| 2026-12-30 | 20:30 | 3 palabras de… #14 | el tiempo: 晴れ, 曇り, 風 (locked) · clar · llavor 56 | IG (vidIQ) | esborrany |
-| 2026-12-31 | 20:30 | Pregunta tipo JLPT N5 #2 | partícula: 七時（に）起きます (s:5-2) + まどを（しめて）ください (x:3, locked) · clar · llavor 57 | IG, YT (vidIQ) · TT: «3 palabras #13 el año» (del 25 des, no penjat; amb so) | esborrany |
-| 2027-01-01 | 13:30 | Format directe #2 (frase útil) | はじめまして + はじめまして。田中です。 · fosc · llavor 58 · 13,3 s | IG, YT (vidIQ) · TT a mà (sense so) | esborrany |
-| 2027-01-02 | 20:30 | ¿Sabías que Senri hace esto? #3 (app) | escolta: suena ひ, toques い → «escucha las dos» · clar · llavor 59 | IG, YT (vidIQ) · TT a mà (amb so) | esborrany |
-| 2027-01-03 | 11:30 | Pregunta tipo JLPT N5 #3 | partícula: 電車（に）乗ります (s:5-5) + 箸（で）食べます (s:6-3, locked) · fosc · llavor 60 | IG, YT (vidIQ) · TT a mà | esborrany |
-| 2027-01-03 | 19:30 | Carrusel #32 (gramàtica) | El pasado: 〜ます/ません/ました/ませんでした (g10, 6 frases) + quiz 昨日映画を（　） | IG | esborrany |
+| 2026-12-28 | 13:30 | ¿Sabías que Senri hace esto? #2 (app) | traçat de 中 amb el dit: primer el traç vertical (fora d'ordre) → Senri avisa → els 4 traços bons · fosc · llavor 53 | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT 5wWoA84BZl4 · avís TT creat |
+| 2026-12-29 | 20:30 | Pregunta tipo JLPT N5 #1 | 漢字読み: 毎日 (x:1, まいにち) + 六日 (むいか, locked) · clar · llavor 54 | IG, YT (vidIQ) · TT a mà (amb so) | programat IG · YT HZp7La3iOjA · avís TT creat |
+| 2026-12-30 | 13:30 | Format directe #1 (katakana) | デパート (pregunta 2 s → paraula → compte → resposta → frase s:16-3) · fosc · llavor 55 · 13,7 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT Dyr6ofsW8IA · avís TT creat |
+| 2026-12-30 | 20:30 | 3 palabras de… #14 | el tiempo: 晴れ, 曇り, 風 (locked) · clar · llavor 56 | IG (vidIQ) | programat IG |
+| 2026-12-31 | 20:30 | Pregunta tipo JLPT N5 #2 | partícula: 七時（に）起きます (s:5-2) + まどを（しめて）ください (x:3, locked) · clar · llavor 57 | IG, YT (vidIQ) · TT: «3 palabras #13 el año» (del 25 des, no penjat; amb so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-01 | 13:30 | Format directe #2 (frase útil) | はじめまして + はじめまして。田中です。 · fosc · llavor 58 · 13,3 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-02 | 20:30 | ¿Sabías que Senri hace esto? #3 (app) | escolta: suena ひ, toques い → «escucha las dos» · clar · llavor 59 | IG, YT (vidIQ) · TT a mà (amb so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-03 | 11:30 | Pregunta tipo JLPT N5 #3 | partícula: 電車（に）乗ります (s:5-5) + 箸（で）食べます (s:6-3, locked) · fosc · llavor 60 | IG, YT (vidIQ) · TT a mà | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-03 | 19:30 | Carrusel #32 (gramàtica) | El pasado: 〜ます/ません/ました/ませんでした (g10, 6 frases) + quiz 昨日映画を（　） | IG | programat IG |
 
 ## Setmana del 28 des (preparada el 27 des)
 - Primera setmana del NOU OBJECTIU: 3 «Pregunta tipo JLPT N5» (dt, dj, dg), 2 «¿Sabías…?» amb l'app de debò (dl traçat de kanji, ds escolta), 2 del format directe de la prova de Xavi (dc katakana, dv frase útil) i el reel extra del dc a IG. Sense Sobrevive (l'últim, el 26 des). Locked: JLPT #1, #2 i #3 i 3 palabras #14.
@@ -166,6 +166,11 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - Campanya «Tu opinión»: els textos de dl 14 i dv 18 acaben amb la pregunta sobre l'app en lloc de la crida a comentar.
 - Sobrevive #8: 東口/西口 no té àudio a Senri; el cartell fa servir 東/西 sols (com el #3 amb 北/南). 東 només havia sortit en una nota del carrusel de kanji que s'assemblen (21 nov).
 - TikTok: tots a mà (tasques d'avís 20 min abans, després de l'«endavant»). YouTube: màxim 3 pujades al dia a vidIQ → els shorts es programen repartits en 3 dies.
+
+## Programat el 27 des (19:17, «endavant» del Xavi)
+- IG: 8 reels + carrusel programats a vidIQ. YT 28-30 pujats i posats privats amb publishAt (5wWoA84BZl4, HZp7La3iOjA, Dyr6ofsW8IA). YT 31/1/2 → tasca trig_01ShzVXYMetSWaupC6Njz6hd (28 des 9:10); YT 3 gen → trig_01KhbxyqvigcK7esLokEA4t2 (29 des 9:10).
+- Avisos TikTok (PushNotification + targeta): dl28 trig_019yybzssG5tGtWvmznu24oD · dt29 trig_01PZhxNNCUd9JiysfQgnAEeb · dc30 trig_01LrcMRUZSv5vWYyJjJksJjg · dj31 trig_01VRvGE4rmV3aaoRjtezuzCt · dv1 trig_01Wz3w8gk3bnBBgEZVsR7BsD · ds2 trig_012t6JJLvvPUBkorKftfjbkh · dg3 trig_01JRWGD67V1afLENT34qEos1.
+- Històries: les programa el Xavi a Meta Business Suite (historias/2026-12-28-setmana/LLEGEIX.md).
 
 ## Esborranys a vidIQ (setmana del 28 des, creats el 27 des) · postId / revision
 - Pendents de l'«endavant» de Xavi. Vídeos (IG + YT; el del dc 20:30 només IG; cap TikTok): 28 13:30 Sabías #2 7ab16108-1510-4990-ab00-a93177967b2e / 0bc46fd4-f99a115b · 29 20:30 JLPT #1 388dce88-a93c-4d49-a8df-68de87fb2695 / 1ad43640-da143b5a · 30 13:30 directe katakana 3d38ee51-8156-4267-9dfd-7cc22aeb9c9c / a016badd-ec15d1f5 · 30 20:30 3 palabras #14 (IG) e938fdcf-f759-4765-b1af-5854886ca6c1 / 3e544049 · 31 20:30 JLPT #2 75c0afa2-a71a-449b-8319-501497fd77b3 / 158c06a2-99170ad7 · 1 13:30 はじめまして 7d0bc8ec-6384-4239-b5b2-2d8e40746ced / 285ad6bb-aa83dd67 · 2 20:30 Sabías #3 ca629d71-f438-4331-977f-3ba1e2208bdf / 7a8952ea-f4d17bf7 · 3 11:30 JLPT #3 a76ae2be-d39d-4a6a-b6b2-31e11e72ea3a / 22b89d7d-3e04aa7b
