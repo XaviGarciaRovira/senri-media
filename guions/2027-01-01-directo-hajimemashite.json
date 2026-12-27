@@ -1,0 +1,28 @@
+{
+ "title": "Frase útil: はじめまして",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "¿Qué significa?\nLa dirás **mucho** en Japón",
+   "jp": "はじめまして",
+   "romaji": "hajimemashite",
+   "meaning": "encantado de conocerte",
+   "delay": 2.0,
+   "countdown": 3,
+   "example": {
+    "jp": "はじめまして。田中{たなか}です。",
+    "es": "Encantado. Soy Tanaka.",
+    "say": "はじめまして。田中です。",
+    "at": 1.3,
+    "hold": 3.6
+   }
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

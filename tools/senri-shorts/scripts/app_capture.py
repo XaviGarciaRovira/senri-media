@@ -20,21 +20,30 @@ import http.server
 import threading
 from pathlib import Path
 
-SEED = """async ([W, facet, theme, lang]) => {
+SEED = """async ([W, facets, facet, theme, lang]) => {
   const d = await import('/js/data.js');
   const store = await import('/js/store.js');
   const now = Date.now(), far = now + 400 * 864e5, past = now - 30 * 864e5;
   const good = { s: 300, d: 3, reps: 8, lapses: 0, last: past, due: far };
   const cards = {}, intro = [];
   for (const k of d.KANA) { intro.push(k.id); for (const f of ['pick', 'read', 'listen']) cards[k.id + '|' + f] = { ...good }; }
-  intro.push(W);
-  for (const f of ['mean', 'listen', 'yomi', 'prod']) cards[W + '|' + f] = { ...good };
+  if (!W.startsWith('h:') && !W.startsWith('k:')) intro.push(W);
+  for (const f of facets) cards[W + '|' + f] = { ...good };
   cards[W + '|' + facet] = { s: 4, d: 6, reps: 3, lapses: 0, last: now - 5 * 864e5, due: now - 3600e3 };
   // Avui ja s'han après els nous del dia: la sessió és només el repàs pendent.
   const days = { [store.dayKey(now)]: { reviews: 0, correct: 0, newCount: 3, xp: 0, done: false } };
   localStorage.setItem('senri-v1', JSON.stringify({ placed: true, seen: 999, introduced: intro, cards, days,
     settings: { lang, newPerDay: 3, speak: false, theme }, streak: { current: 12, best: 12, lastDone: null, freezes: 1 } }));
 }"""
+
+# Punts de cada traç de KanjiVG (unitats 0-109), amb la direcció bona.
+STROKE_PTS = """([paths, n]) => paths.map((d) => {
+  const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  p.setAttribute('d', d);
+  const L = p.getTotalLength(), out = [];
+  for (let i = 0; i <= n; i++) { const q = p.getPointAtLength((L * i) / n); out.push([q.x, q.y]); }
+  return out;
+})"""
 
 
 async def capture(a):
@@ -61,20 +70,60 @@ async def capture(a):
         await ctx.route("**/_vercel/**", lambda r: r.fulfill(body="", content_type="text/javascript"))
         pg = await ctx.new_page()
         await pg.goto(f"http://localhost:{a.port}/")
-        await pg.evaluate(SEED, [a.word, a.facet, a.theme, a.lang])
-        await pg.reload()
-        await pg.wait_for_selector("#start")
-        await pg.click("#start")
-        await pg.wait_for_selector("#ans")
-        await pg.wait_for_timeout(900)
-        await shot(pg)
-        for i in range(1, len(a.type) + 1):
-            await pg.fill("#ans", a.type[:i])
-            await pg.wait_for_timeout(120)
+        facets = {"type": ["mean", "listen", "yomi", "prod"], "draw": ["kmean"], "listen": []}[a.mode]
+        for attempt in range(40):
+            await pg.evaluate(SEED, [a.word, facets, a.facet, a.theme, a.lang])
+            await pg.reload()
+            await pg.wait_for_selector("#start")
+            await pg.click("#start")
+            if a.mode != "listen":
+                break
+            await pg.wait_for_selector(".choice")
+            # Les opcions surten a l'atzar: es torna a començar fins que hi ha la que es vol triar.
+            if await pg.query_selector(f'.choice[data-id="{a.pick}"]'):
+                break
+            await pg.goto(f"http://localhost:{a.port}/")
+        if a.mode == "type":
+            await pg.wait_for_selector("#ans")
+            await pg.wait_for_timeout(900)
             await shot(pg)
-        await pg.press("#ans", "Enter")
-        await pg.wait_for_selector("#cont")
-        await pg.wait_for_timeout(1500)
+            for i in range(1, len(a.type) + 1):
+                await pg.fill("#ans", a.type[:i])
+                await pg.wait_for_timeout(120)
+                await shot(pg)
+            await pg.press("#ans", "Enter")
+        elif a.mode == "listen":
+            await pg.wait_for_timeout(900)
+            await shot(pg)
+            await pg.click(f'.choice[data-id="{a.pick}"]')
+        else:  # draw: un traç equivocat (si --wrong) i després tots els bons, amb captures pel camí
+            await pg.wait_for_selector("#drawRoot canvas")
+            await pg.wait_for_timeout(900)
+            await shot(pg)
+            paths = a.paths
+            pts = await pg.evaluate(STROKE_PTS, [paths, 12])
+            box = await (await pg.query_selector("#drawRoot canvas")).bounding_box()
+            to = lambda q: (box["x"] + q[0] / 109 * box["width"], box["y"] + q[1] / 109 * box["height"])
+            order = ([a.wrong] if a.wrong is not None else []) + list(range(len(pts)))
+            for j, si in enumerate(order):
+                st = pts[si]
+                await pg.mouse.move(*to(st[0]))
+                await pg.mouse.down()
+                for q_i, q in enumerate(st[1:], 1):
+                    await pg.mouse.move(*to(q), steps=2)
+                    if q_i % 4 == 0:
+                        await shot(pg)
+                await pg.mouse.up()
+                await pg.wait_for_timeout(350)
+                await shot(pg)
+                if j == 0 and a.wrong is not None:
+                    await pg.wait_for_timeout(500)
+                    await shot(pg)
+        if a.mode == "draw":  # encertat: el full de correcció surt i l'app pot passar sola a la següent
+            await pg.wait_for_timeout(1300)
+        else:
+            await pg.wait_for_selector("#cont")
+            await pg.wait_for_timeout(1500)
         await shot(pg)
         await b.close()
     print(f"{n} captures a {out}")
@@ -92,7 +141,16 @@ def main():
     ap.add_argument("--clip", default="100,400", help="retall vertical: y,alçada (px CSS)")
     ap.add_argument("--full", action="store_true", help="pantalla sencera a 1080×1920 (per a l'escena app amb fullscreen)")
     ap.add_argument("--port", type=int, default=8766)
+    ap.add_argument("--mode", default="type", choices=["type", "draw", "listen"],
+                    help="type: s'escriu la resposta · draw: es dibuixa el kanji (--word j:中) · listen: escolta de kana (--word h:ひ --pick h:い)")
+    ap.add_argument("--pick", help="listen: l'opció (equivocada) que es toca")
+    ap.add_argument("--wrong", type=int, help="draw: índex del traç que es fa primer, fora d'ordre")
     a = ap.parse_args()
+    if a.mode == "draw":
+        import json, subprocess
+        k = json.loads(subprocess.check_output(["node", str(Path(__file__).with_name("lookup.mjs")), "--repo", a.repo,
+                                                "--lang", a.lang, a.word.split(":", 1)[1]]))[0]
+        a.paths = k["paths"]
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *x):
             pass

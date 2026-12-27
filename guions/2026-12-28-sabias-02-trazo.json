@@ -1,0 +1,126 @@
+{
+ "title": "¿Sabías que Senri hace esto? #2 · El orden de los trazos",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "app",
+   "series": "¿Sabías que Senri hace esto? #2",
+   "title": "¿Con qué trazo empieza **中**?",
+   "fullscreen": true,
+   "title_y": 1330,
+   "hold": 4.0,
+   "shots": [
+    {
+     "src": "2026-12-28-app-trazo/01.png",
+     "at": 0
+    },
+    {
+     "src": "2026-12-28-app-trazo/02.png",
+     "at": 0.6
+    },
+    {
+     "src": "2026-12-28-app-trazo/03.png",
+     "at": 0.8
+    },
+    {
+     "src": "2026-12-28-app-trazo/04.png",
+     "at": 1.0
+    },
+    {
+     "src": "2026-12-28-app-trazo/05.png",
+     "at": 1.2
+    },
+    {
+     "src": "2026-12-28-app-trazo/06.png",
+     "at": 1.9,
+     "title": "Senri te avisa si el **orden** está mal",
+     "title_y": 1340
+    },
+    {
+     "src": "2026-12-28-app-trazo/07.png",
+     "at": 3.6
+    },
+    {
+     "src": "2026-12-28-app-trazo/08.png",
+     "at": 3.82
+    },
+    {
+     "src": "2026-12-28-app-trazo/09.png",
+     "at": 4.04
+    },
+    {
+     "src": "2026-12-28-app-trazo/10.png",
+     "at": 4.26
+    },
+    {
+     "src": "2026-12-28-app-trazo/11.png",
+     "at": 4.48
+    },
+    {
+     "src": "2026-12-28-app-trazo/12.png",
+     "at": 4.7
+    },
+    {
+     "src": "2026-12-28-app-trazo/13.png",
+     "at": 4.92
+    },
+    {
+     "src": "2026-12-28-app-trazo/14.png",
+     "at": 5.14
+    },
+    {
+     "src": "2026-12-28-app-trazo/15.png",
+     "at": 5.36
+    },
+    {
+     "src": "2026-12-28-app-trazo/16.png",
+     "at": 5.58
+    },
+    {
+     "src": "2026-12-28-app-trazo/17.png",
+     "at": 5.8
+    },
+    {
+     "src": "2026-12-28-app-trazo/18.png",
+     "at": 6.02
+    },
+    {
+     "src": "2026-12-28-app-trazo/19.png",
+     "at": 6.24
+    },
+    {
+     "src": "2026-12-28-app-trazo/20.png",
+     "at": 6.46
+    },
+    {
+     "src": "2026-12-28-app-trazo/21.png",
+     "at": 6.68
+    },
+    {
+     "src": "2026-12-28-app-trazo/22.png",
+     "at": 7.1,
+     "title": "Y te corrige **cada trazo**, con el dedo",
+     "say": "なか",
+     "say_at": 0.4,
+     "title_y": 1340
+    }
+   ],
+   "marks": [
+    {
+     "type": "box",
+     "x": 150,
+     "y": 545,
+     "w": 780,
+     "h": 770,
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

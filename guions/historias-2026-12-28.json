@@ -1,0 +1,59 @@
+{
+ "stories": [
+  {
+   "name": "2026-12-28",
+   "chip": "Practica",
+   "kanji": "中",
+   "title": "¿Con qué trazo\nempieza **中**?",
+   "text": "En Senri dibujas cada kanji con el dedo y te corrige el orden.\nPruébalo gratis."
+  },
+  {
+   "name": "2026-12-29",
+   "chip": "Pregunta JLPT N5",
+   "kanji": "毎",
+   "title": "¿Cómo se lee **六日**?",
+   "jp": "むいか · ろくにち",
+   "text": "La respuesta y 5 más como esta, en Senri."
+  },
+  {
+   "name": "2026-12-30",
+   "chip": "Practica",
+   "kanji": "語",
+   "title": "Si sabes **katakana**, ya lo lees",
+   "jp": "デパート",
+   "text": "¿Aún no? Empieza hoy en Senri, gratis."
+  },
+  {
+   "name": "2026-12-31",
+   "chip": "Pregunta JLPT N5",
+   "kanji": "日",
+   "title": "Hace frío.\n¿Qué va?",
+   "jp": "まどを（　）",
+   "text": "La respuesta y 5 más como esta, en Senri."
+  },
+  {
+   "name": "2027-01-01",
+   "chip": "Frase útil",
+   "kanji": "会",
+   "title": "Tu primera frase\nen japonés",
+   "jp": "はじめまして",
+   "text": "Empieza el año aprendiendo japonés, 5 minutos al día."
+  },
+  {
+   "name": "2027-01-02",
+   "chip": "Practica",
+   "kanji": "耳",
+   "title": "¿Oyes la diferencia\nentre **ひ** e **い**?",
+   "jp": "ひ · い",
+   "text": "En Senri puedes escuchar las dos, una tras otra."
+  },
+  {
+   "name": "2027-01-03",
+   "chip": "Pregunta JLPT N5",
+   "kanji": "電",
+   "title": "«Como con palillos»\n¿Qué partícula va?",
+   "jp": "箸（　）食べます",
+   "text": "La respuesta y 5 más como esta, en Senri."
+  }
+ ]
+}

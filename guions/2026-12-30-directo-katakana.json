@@ -1,0 +1,29 @@
+{
+ "title": "Si sabes katakana: デパート",
+ "lang": "es",
+ "theme": "dark",
+ "progress": true,
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "Si sabes **katakana**,\n¿qué significa esto?",
+   "jp": "デパート",
+   "romaji": "depaato",
+   "meaning": "grandes almacenes",
+   "delay": 2.0,
+   "countdown": 3,
+   "example": {
+    "jp": "デパートへ行{い}って、\n靴{くつ}を買{か}いました。",
+    "es": "Fui a los grandes almacenes y compré unos zapatos.",
+    "say": "デパートへ行って、靴を買いました。",
+    "at": 1.3,
+    "hold": 4.0
+   }
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

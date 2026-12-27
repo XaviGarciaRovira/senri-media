@@ -241,13 +241,24 @@ def locked(s, t_rev, compact=False):
             f'<div class="t hint" {anim("up", t_rev + .35)}>{fmt(l.get("sub", "y 5 más como esta · enlace en el perfil"))}</div>')
 
 
-def countdown(count):
-    nums = "".join(f'<div class="num" style="animation:tick 1s linear {0.9 + k}s both">{count - k}</div>'
+def countdown(count, start=0.9):
+    nums = "".join(f'<div class="num" style="animation:tick 1s linear {start + k}s both">{count - k}</div>'
                    for k in range(count))
     for k in range(count):
-        ev("tick", 0.9 + k, last=k == count - 1)
-    ev("reveal", 0.9 + count)
-    return f'<div class="count">{nums}</div>', 0.9 + count
+        ev("tick", start + k, last=k == count - 1)
+    ev("reveal", start + count)
+    return f'<div class="count">{nums}</div>', start + count
+
+
+def ruby(text):
+    """Frase amb furigana en el format de tools/grammar-es.txt: 田中{たなか}です → <ruby>."""
+    out, pos = [], 0
+    for m in re.finditer(r"([一-鿿々]+)\{([^}]+)\}", text):
+        out.append(html.escape(text[pos:m.start()]))
+        out.append(f"<ruby>{html.escape(m.group(1))}<rt>{html.escape(m.group(2))}</rt></ruby>")
+        pos = m.end()
+    out.append(html.escape(text[pos:]))
+    return "".join(out).replace("\n", "<br>")
 
 
 # Il·lustracions: Fluent Emoji (Flat) de Microsoft, llicència MIT (assets/emoji/LICENSE-fluentui-emoji.txt).
@@ -263,7 +274,9 @@ def icon_svg(name):
 
 def scene_guess(s):
     """Imatge o paraula → l'espectador diu què és abans que surti la resposta."""
-    cd, t_rev = countdown(int(s.get("countdown", 3)))
+    # `delay`: 0–delay s només la pregunta (format «agressiu»); després la paraula i el compte.
+    delay = float(s.get("delay", 0))
+    cd, t_rev = countdown(int(s.get("countdown", 3)), 0.9 + delay)
     if not s.get("locked"):
         ev("voice", t_rev + 0.3, text=s.get("say") or s.get("kana") or s.get("jp"))
     if s.get("icon"):
@@ -272,16 +285,28 @@ def scene_guess(s):
         extra = [x for x in [s.get("romaji"), s.get("meaning")] if x]
         answer += f'<div class="t reading" {anim("up", t_rev + .35)}>{fmt(" · ".join(extra))}</div>' if extra else ""
     else:
-        shown = f'<div class="t big kana q" style="font-size:{big_size(s["jp"], 300)}px">{html.escape(s["jp"])}</div>'
+        fx = anim("pop", delay, .5, f'font-size:{big_size(s["jp"], 300)}px') if delay else f'style="font-size:{big_size(s["jp"], 300)}px"'
+        shown = f'<div class="t big kana q" {fx}>{html.escape(s["jp"])}</div>'
         answer = f'<div class="t meaning" {anim("pop", t_rev, .5)}>{fmt(s.get("meaning", ""))}</div>'
         if s.get("romaji"):
             answer += f'<div class="t reading" {anim("up", t_rev + .35)}>{html.escape(s["romaji"])}</div>'
     if s.get("note"):
         answer += f'<div class="t hint" {anim("up", t_rev + .8)}>{fmt(s["note"])}</div>'
+    end = t_rev + 2.6
     if s.get("locked"):
         answer = locked(s, t_rev)
-    return f'''<div class="stack center"><div class="t title">{fmt(s.get("question", "¿Cómo se dice en japonés?"))}</div>
-        {shown}<div class="reveal">{cd}<div class="ans">{answer}</div></div></div>''', t_rev + 2.6
+    elif s.get("example"):
+        # Frase curta d'exemple de Senri (furigana, traducció i veu) després de la resposta.
+        x = s["example"]
+        t_ex = t_rev + float(x.get("at", 1.6))
+        answer += (f'<div class="t ex" {anim("up", t_ex)}><div class="exj kana">{ruby(x["jp"])}</div>'
+                   f'<div class="exe">{fmt(x.get("es", ""))}</div></div>')
+        ev("voice", t_ex + 0.25, text=x.get("say") or re.sub(r"\{[^}]*\}", "", x["jp"]))
+        end = t_ex + float(x.get("hold", 3.6))
+    # Amb `delay`, la pregunta és el ganxo del fotograma 0: gran, com un `hook`.
+    qcls = "hook" if delay else "title"
+    return f'''<div class="stack center"><div class="t {qcls}">{fmt(s.get("question", "¿Cómo se dice en japonés?"))}</div>
+        {shown}<div class="reveal">{cd}<div class="ans">{answer}</div></div></div>''', end
 
 
 SIGN_STYLES = {
@@ -472,6 +497,10 @@ em{{font-style:normal;color:{c['shu']}}}
 .icon{{width:380px;height:380px;animation:zoom 4.5s linear both}}
 .reveal{{position:relative;width:100%;display:flex;flex-direction:column;align-items:center}}
 .reveal .count{{position:absolute;top:0;left:50%;margin-left:-60px}}
+.ex{{margin-top:18px;background:{c['surface']};border:3px solid {c['line']};border-radius:32px;padding:26px 34px;max-width:900px;text-align:center}}
+.exj{{font-size:64px;line-height:1.5}}
+.exj rt{{font-size:28px;color:{c['muted']}}}
+.exe{{font-size:40px;color:{c['muted']};margin-top:6px}}
 .ans{{display:flex;flex-direction:column;align-items:center;gap:22px;min-height:120px}}
 .sign{{width:100%;border:8px solid;padding:34px 50px;display:flex;flex-direction:column;gap:8px;box-shadow:0 18px 0 rgba(0,0,0,.12)}}
 .srow{{display:flex;align-items:center;justify-content:space-between;gap:30px}}
