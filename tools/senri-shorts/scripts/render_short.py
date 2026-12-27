@@ -129,6 +129,31 @@ def scene_kanji(s):
     return f'<div class="stack center">{"".join(parts)}</div>', t_end + 2.2
 
 
+def scene_trio(s):
+    """Fins a 3 hiragana que es tracen l'un darrere l'altre (repte «Hiragana en 21 días»).
+
+    Els traços surten d'assets/kana-strokes.json (KanjiVG, CC BY-SA 3.0): cal el crèdit a la descripció."""
+    data = json.loads((ASSETS / "kana-strokes.json").read_text())
+    per, gap = float(s.get("stroke_time", 0.32)), 0.06
+    t, cards = 0.1, []
+    for it in s["items"]:
+        paths = data[it["k"]]
+        ink = "".join(f'<path d="{html.escape(p)}" pathLength="1" style="animation:draw {per}s ease-in-out '
+                      f'{t + i * (per + gap):.2f}s both"/>' for i, p in enumerate(paths))
+        ghost = "".join(f'<path d="{html.escape(p)}"/>' for p in paths)
+        t += len(paths) * (per + gap)
+        ev("voice", t, text=it.get("say") or it["k"])
+        cards.append(f'''<div class="tcol"><svg class="t strokes" viewBox="0 0 109 109">
+          <g class="guide"><line x1="54.5" y1="0" x2="54.5" y2="109"/><line x1="0" y1="54.5" x2="109" y2="54.5"/></g>
+          <g class="ghost">{ghost}</g><g class="ink">{ink}</g></svg>
+          <div class="t tro" {anim("up", t)}>{html.escape(it["romaji"])}</div></div>''')
+        t += float(s.get("pause", 0.55))
+    chip = f'<div class="t chip">{fmt(s["label"])}</div>' if s.get("label") else ""
+    note = f'<div class="t hint" {anim("up", t)}>{fmt(s["note"])}</div>' if s.get("note") else ""
+    return f'''<div class="stack center">{chip}<div class="t title">{fmt(s["title"])}</div>
+        <div class="trio">{"".join(cards)}</div>{note}</div>''', t + float(s.get("hold", 1.6))
+
+
 def scene_word(s):
     reveal = s.get("reveal_at", 1.2)
     ev("voice", 0.35, text=s.get("say") or s.get("kana") or s.get("jp"))
@@ -374,6 +399,8 @@ def scene_app(s):
 
     Sèrie «¿Sabías que Senri hace esto?»: el títol (el problema) i la primera captura són visibles al
     fotograma 0; cada captura següent apareix al seu `at`. Una captura amb `title` canvia el títol."""
+    if s.get("clip"):
+        return scene_app_clip(s)
     shots = s["shots"]
     paths = [(SPEC_DIR / x["src"]).resolve() for x in shots]
     for f in paths:
@@ -431,7 +458,36 @@ def scene_app_full(s, imgs, title_at):
     return f'<div class="appfull">{"".join(imgs)}{"".join(marks)}</div>{"".join(caps)}'
 
 
-SCENES = dict(hook=scene_hook, kanji=scene_kanji, word=scene_word, compare=scene_compare,
+def scene_app_clip(s):
+    """`clip`: una gravació de l'app (mp4 de 1080×1920 a 30 fps, app_capture.py --mode rain) a pantalla sencera,
+    amb subtítols (`caps`: text, at i y) que es van substituint."""
+    src = (SPEC_DIR / s["clip"]).resolve()
+    if not src.exists():
+        sys.exit(f"Escena app: no trobo la gravació {src}")
+    frames = Path(tempfile.mkdtemp(prefix="clip-"))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-r", str(FPS), "-q:v", "2", str(frames / "%04d.jpg")])
+    n = len(list(frames.glob("*.jpg")))
+    dur = min(float(s.get("duration") or n / FPS), n / FPS)
+    caps = s["caps"]
+    out = []
+    for i, x in enumerate(caps):
+        at = float(x.get("at", 0))
+        anims = [] if i == 0 else [f"up .4s cubic-bezier(.2,.8,.2,1) {at + .15}s both"]
+        if i + 1 < len(caps):
+            anims.append(f"hide .12s ease-in {caps[i + 1]['at']}s forwards")
+        chip = f'<span class="capchip">{fmt(s["series"])}</span>' if i == 0 and s.get("series") else ""
+        out.append(f'<div class="t cap" style="top:{x.get("y", 1180)}px;animation:{", ".join(anims) or "none"}">{chip}'
+                   f'<span class="captext">{fmt(x["text"])}</span></div>')
+        if x.get("say"):
+            ev("voice", at + float(x.get("say_at", 0.3)), text=x["say"])
+    for t in s.get("chimes", []):
+        ev("reveal", float(t))
+    # L'animació invisible fa que els fotogrames es vagin demanant fins al final de la gravació.
+    return (f'<div class="appfull"><img id="clip" src="{(frames / "0001.jpg").as_uri()}" data-dir="{frames.as_uri()}" data-n="{n}">'
+            f'<i style="animation:show {dur - 0.05}s linear both"></i></div>{"".join(out)}', dur)
+
+
+SCENES = dict(hook=scene_hook, kanji=scene_kanji, trio=scene_trio, word=scene_word, compare=scene_compare,
               quiz=scene_quiz, list=scene_list, text=scene_text, cta=scene_cta,
               guess=scene_guess, sign=scene_sign, combo=scene_combo, app=scene_app)
 
@@ -475,6 +531,11 @@ em{{font-style:normal;color:{c['shu']}}}
 .strokes .guide line{{stroke:{c['grid']};stroke-width:.6;stroke-dasharray:2 2}}
 .strokes .ghost path{{fill:none;stroke:{c['grid']};stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}}
 .strokes .ink path{{fill:none;stroke:{c['ink']};stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:1}}
+.trio{{display:flex;gap:22px;justify-content:center;width:100%}}
+.tcol{{display:flex;flex-direction:column;align-items:center;gap:18px}}
+.trio .strokes{{width:270px;height:270px;border-radius:28px}}
+.trio .strokes path{{stroke-width:5.4}}
+.tro{{font-size:64px;font-weight:700;color:{c['accent']}}}
 .row{{display:flex;gap:40px;justify-content:center}}
 .card{{background:{c['surface']};border:3px solid {c['line']};border-radius:40px;padding:40px 30px 34px;width:390px;display:flex;flex-direction:column;align-items:center;gap:14px}}
 .cmp{{font-size:270px;line-height:1;color:{c['accent']}}}
@@ -567,7 +628,14 @@ FREEZE_JS = """async () => {
   await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
   const anims = document.getAnimations();
   anims.forEach(a => a.pause());
-  window.__seek = ms => anims.forEach(a => { a.currentTime = ms; });
+  const clip = document.getElementById('clip');
+  window.__seek = async ms => {
+    anims.forEach(a => { a.currentTime = ms; });
+    if (!clip) return;
+    const i = Math.min(Number(clip.dataset.n), Math.floor(ms * 30 / 1000 + 0.01) + 1);
+    clip.src = `${clip.dataset.dir}/${String(i).padStart(4, '0')}.jpg`;
+    await clip.decode();
+  };
   let end = 0;
   anims.forEach(a => { const t = a.effect.getComputedTiming(); end = Math.max(end, t.endTime); });
   return end;

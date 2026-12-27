@@ -1,0 +1,44 @@
+{
+ "title": "Pregunta tipo JLPT N5: los meses",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "quiz",
+   "question": "¿Cómo se lee?\n**Pregunta tipo JLPT N5** (1/2)",
+   "prompt": "四月",
+   "options": [
+    "よんがつ",
+    "しがつ",
+    "よがつ",
+    "しげつ"
+   ],
+   "answer": 1,
+   "say": "しがつ"
+  },
+  {
+   "type": "text",
+   "text": "四月 = **abril**",
+   "sub": "4 suele ser «yon», pero el mes es «shigatsu»",
+   "duration": 2.8
+  },
+  {
+   "type": "quiz",
+   "question": "(2/2) ¿Y esta?",
+   "prompt": "九月",
+   "options": [
+    "きゅうがつ",
+    "ここのがつ",
+    "くがつ",
+    "くげつ"
+   ],
+   "answer": 2,
+   "locked": true
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

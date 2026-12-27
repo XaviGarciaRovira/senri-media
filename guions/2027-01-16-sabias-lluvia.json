@@ -1,0 +1,48 @@
+{
+ "title": "¿Sabías que Senri hace esto? · Lluvia de kana",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "app",
+   "series": "¿Sabías que Senri hace esto?",
+   "fullscreen": true,
+   "clip": "2027-01-16-app-lluvia/lluvia.mp4",
+   "chimes": [
+    1.3,
+    2.17,
+    3.0,
+    4.2,
+    5.2,
+    6.37,
+    7.13,
+    8.17,
+    8.73,
+    9.8
+   ],
+   "caps": [
+    {
+     "text": "¿Los lees **antes de que caigan**?",
+     "y": 1290
+    },
+    {
+     "text": "Solo caen los hiragana que **ya has aprendido**",
+     "at": 3.6,
+     "y": 1290
+    },
+    {
+     "text": "Escribe cómo suenan y **estallan**",
+     "at": 7.2,
+     "y": 1290
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "text": "Juega con **los tuyos**",
+   "sub": "Gratis · enlace en el perfil",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}
