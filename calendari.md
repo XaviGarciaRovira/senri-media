@@ -171,7 +171,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-26 | 20:30 | Sobrevive en Japón #10 (cartel) | has perdido la cartera: 交番 → / 銀行 ← · fosc · llavor 51 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-27 | 11:30 | Si sabes katakana… #8 | テスト, ページ, ニュース · clar · llavor 52 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-27 | 19:30 | Carrusel #31 (repàs) | Quiz: いつ · 押す · 来年 · 交番 | IG | programat (vidIQ) |
-| 2026-12-28 | 13:30 | ¿Sabías que Senri hace esto? #2 (app) | traçat de 中 amb el dit: primer el traç vertical (fora d'ordre) → Senri avisa → els 4 traços bons · fosc · llavor 53 | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT 5wWoA84BZl4 · TT penjat per Xavi (28 des, pendent de comprovar al perfil) |
+| 2026-12-28 | 13:30 | ¿Sabías que Senri hace esto? #2 (app) | traçat de 中 amb el dit: primer el traç vertical (fora d'ordre) → Senri avisa → els 4 traços bons · fosc · llavor 53 | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT 5wWoA84BZl4 · TT penjat per Xavi |
 | 2026-12-29 | 20:30 | Pregunta tipo JLPT N5 #1 | 漢字読み: 毎日 (x:1, まいにち) + 六日 (むいか, locked) · clar · llavor 54 | IG, YT (vidIQ) · TT a mà (amb so) | programat IG · YT HZp7La3iOjA · avís TT creat |
 | 2026-12-30 | 13:30 | Format directe #1 (katakana) | デパート (pregunta 2 s → paraula → compte → resposta → frase s:16-3) · fosc · llavor 55 · 13,7 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT Dyr6ofsW8IA · avís TT creat |
 | 2026-12-30 | 20:30 | 3 palabras de… #14 | el tiempo: 晴れ, 曇り, 風 (locked) · clar · llavor 56 | IG (vidIQ) | programat IG |
