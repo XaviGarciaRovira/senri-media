@@ -1,0 +1,59 @@
+{
+ "title": "¿Sabías que Senri hace esto? #3 · Escuchar las dos",
+ "lang": "es",
+ "theme": "light",
+ "scenes": [
+  {
+   "type": "app",
+   "series": "¿Sabías que Senri hace esto? #3",
+   "title": "¿Oyes la diferencia entre **ひ** e **い**?",
+   "fullscreen": true,
+   "title_y": 1250,
+   "hold": 3.0,
+   "shots": [
+    {
+     "src": "2027-01-02-app-escucha/01.png",
+     "at": 0,
+     "say": "ひ",
+     "say_at": 0.5
+    },
+    {
+     "src": "2027-01-02-app-escucha/02.png",
+     "at": 2.6,
+     "anim": "slide",
+     "title": "Si fallas, Senri te deja **escuchar las dos**",
+     "title_y": 420,
+     "say": "ひ",
+     "say_at": 1.4
+    },
+    {
+     "src": "2027-01-02-app-escucha/02.png",
+     "at": 4.6,
+     "say": "い",
+     "say_at": 0.3
+    }
+   ],
+   "marks": [
+    {
+     "type": "tap",
+     "x": 786,
+     "y": 1065,
+     "at": 2.0
+    },
+    {
+     "type": "box",
+     "x": 60,
+     "y": 1120,
+     "w": 960,
+     "h": 300,
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}
