@@ -1,0 +1,40 @@
+{
+ "title": "Reto hiragana: mañana",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "trio",
+   "label": "Reto · empieza mañana",
+   "title": "Mañana aprendes\n**estos tres**",
+   "items": [
+    {
+     "k": "あ",
+     "romaji": "a"
+    },
+    {
+     "k": "い",
+     "romaji": "i"
+    },
+    {
+     "k": "う",
+     "romaji": "u"
+    }
+   ],
+   "note": "Se leen casi como en español"
+  },
+  {
+   "type": "text",
+   "text": "Hoy solo prepara **Senri**",
+   "sub": "Elige «5 min» al día y «Empiezo de cero»",
+   "duration": 3.4
+  },
+  {
+   "type": "cta",
+   "text": "Reto: hiragana\nen **21 días**",
+   "sub": "Día 1: mañana · enlace en el perfil",
+   "url": "senrijapanese.com",
+   "duration": 2.6
+  }
+ ]
+}
