@@ -13,7 +13,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
   6. **Informe dels dilluns** amb la skill `embuts-apps-aprenentatge`: visionats, desats, seguidors per xarxa, **visites a la web per utmSource/utmMedium/utmCampaign** (Vercel MCP `aggregate_pageviews`, projecte `prj_vC69YUqmBUqWHFaEsFg4CmamlENy`, equip `team_keq2YIT2fyMVE2RzvDMQJUPY`, by ["utmSource","utmMedium"] i ["utmCampaign"]; també referrerHostname) i els 3 vídeos/històries que han portat més visites (utm_campaign = data).
   7. **Límits:** sense la veu de Xavi, sense veu sintètica en castellà (preguntes sense veu; VOICEVOX en japonès sí), només eines i música gratuïtes.
   8. **Programació:** IG i YT continuen a vidIQ (Metricool gratuït = 20 publicacions/mes per xarxa, no arriba a 7 reels + 2 carrusels per setmana; només estadístiques i reserva). TikTok i històries, a mà amb avisos.
-  9. **Pendents de Xavi** (recordar-los a cada informe fins que estiguin fets): passar TikTok a compte d'empresa perquè l'enllaç de la bio sigui clicable; posar l'enllaç (net) https://senrijapanese.com/es/ al bàner del canal de YouTube.
+  9. **Pendents de Xavi** (recordar-los a cada informe fins que estiguin fets): posar l'enllaç (net) https://senrijapanese.com/es/ al bàner del canal de YouTube. ~~Passar TikTok a compte d'empresa~~: **descartat per Xavi el 23 des** (Senri no és empresa i ell no és autònom); no tornar-ho a proposar.
 - **Decisió (14 des, aprovada per Xavi):** sèrie **«¿Sabías que Senri hace esto?»** (funcionalitats de l'app), 1 vídeo per setmana des del 21 des, en lloc d'un dels 5 guess. Cada vídeo obre amb el problema i no amb l'app (p. ex. «¿Confundes シ y ツ?» → Senri t'explica per què has fallat), 10–15 s, gravació real de l'app feta amb Playwright (cal una escena nova a render_short.py), i acaba amb «Gratis y sin anuncios: enlace en el perfil». **Mai «sin cuenta»** (des que hi ha compte opcional amb correu o Google, Xavi no ho vol): el text per defecte de les eines ja és «Sin anuncios · enlace en el perfil»; la bio de TikTok també s'ha de canviar. Ordre proposat: 1) «Per què?» dels errors, 2) traçar kanji amb el dit, 3) simulacre del JLPT, 4) avís diari, 5) pronunciació amb gravació, 6) Pluja de kana. Mesura: abast i visites al perfil contra la mitjana dels guess; si en 3 setmanes queda per sota de la meitat, passa a històries.
 - **Decidit el 21 des (Xavi): prova viral/tranquil acabada** (vegeu la línia de sota i «Prova de Xavi»). Proposta original del 14 des: si la setmana del 14 torna a donar el mateix a TikTok amb so viral i tranquil (la del 7: 748 vs 714 de mitjana), s'acaba la prova i es fa servir **qualsevol so** per sota del 10 %; la prova següent, 2 guess de ~15 s a TikTok.
   - **Reiterada el 21 des:** la setmana del 14 dona el mateix (viral 650 vs tranquil 625; 2 setmanes: 748/650 vs 714/625). **Xavi (21 des): s'acaba la prova viral/tranquil i es prova sense so** (creu que no cal).
@@ -199,6 +199,44 @@ Carrusels (IG): 2 20:30 restaurante 77e4f821-08df-4574-9d1a-aa95f464c8df / 42196
 - YouTube (privats fins a l'hora): 右/左 KblJxxBJsvg · ぬ/め 0WkrW2dfOm0 · 金 NoRbSbogyfw · tiempo fosPxIaWwAE · dilo CzPjQw0_eGE
 Vídeos (IG + YT + TT, hores comprovades): 23 20:30 右/左 60455d6a-45ac-48fb-99b6-3cea9efd07ce / 3ac24224-5a963d17-9cb7521e · 24 13:30 ぬ/め 658a0ce2-6447-4893-87d8-fe292c21ac0d / db7b6aa0-dc0073a2-e186e682 · 26 13:30 金 2a94618e-4bbc-4e4f-9035-f1ffd97944da / 08b73305-095ffe9b-10083149 · 27 20:30 tiempo 9a09f1fc-42a1-46b2-b1ef-551340eea6ab / 004b2388-a1eb9dec-e20db017 · 29 11:30 dilo 190a054b-9819-4c55-81fe-0646d8d26c6a / 4cdf7224-932a07dd-93ed612a
 Carrusels (IG): 23 13:30 yōon 1e8b0e1b-3ba8-41ba-9770-a26a28f67b8c / 294676a8 · 24 20:30 parejas ab705409-e161-47f9-af16-50bff5b9efea / 0e43b082 · 25 13:30 estación 41361889-9dac-4d77-a8b4-37d52ac1eea7 / 1bf60a8b · 26 20:30 食 ca0845aa-1828-4ed6-aa6f-9c20ef190401 / 228ebbb6 · 27 13:30 たい a3224510-f6b4-4b63-a5e4-1119f5e72d39 / 9298866d · 28 13:30 partículas 590c8019-0693-4a4f-9b89-de0d31c784e1 / 5b822437 · 29 19:30 repaso 57fae446-8fdf-451a-85df-85eefa2adae0 / 48db7563
+
+## Resum setmana del 21 des 2026 (dades del 28 des, 8:50)
+Fonts: Metricool (reels IG fins al 26, TikTok, evolució IG/YT/TT), vidIQ 1 consulta (IG tot, 5 crèdits; en queden ~80), Vercel Analytics (referrer, país, dia), Supabase `client_metrics`. **Vercel ja no deixa consultar els UTM** (402: cal el pla Enterprise o Web Analytics Plus): les històries s'atribueixen amb `src/med/cmp` de `client_metrics`, que l'app desa sola. Metricool no té dades d'històries ni dels shorts de YouTube per vídeo. TikTok: Metricool no té el dv 25 (el año) ni el dg 27 (katakana #8, el de vidIQ automàtic).
+
+**Reels (IG) i TikTok**
+| Vídeo | Format | IG abast | IG >3 s | IG desats / comp. | TikTok |
+|---|---|---|---|---|---|
+| Sabías #1 «kite» (dl 21) | app | 163 | 14,9 % | 2 / 0 | 794? (10 s, penjat el 22 a les 20:39) |
+| 3 palabras #12 preguntas (dt 22) | guess | 1.066 | 40,0 % | 21 / 0 | 771 |
+| Sobrevive #9 puerta (dc 23) | Sobrevive | 230 | 32,0 % | 4 / 0 | 774 |
+| Si sabes katakana #7 (dj 24) | katakana | 1.083 | 45,6 % | 15 / 3 | 762 |
+| 3 palabras #13 el año (dv 25) | guess | 1.078 | 39,5 % | **34** / 2 | sense dades |
+| Sobrevive #10 cartera (ds 26) | Sobrevive | 169 | 35,2 % | 4 / 0 | 39 |
+| Si sabes katakana #8 (dg 27) | katakana | 470 (1 dia) | — | 6 / 2 | sense dades (vidIQ auto) |
+- Carrusels IG: direcciones 75 d'abast / 10 desats · invitar 49 / 7 · repàs 31 / 1. 0 compartits (5a setmana seguida).
+- Visionats: IG reels ~4.920 · TikTok ≥3.140 (5 vídeos) · YouTube canal 2.356 (21–25; falten 26–27). Total ≥10.400.
+- Seguidors: IG 155 → **187 (+32)** · YouTube 47 → 52 (+5) · TikTok 28 → 31 (+3).
+
+**Web (Vercel, 21–27 des, visitants únics)**: 69 (dies: 11 · 6 · 12 · 13 · 10 · 6 · 6). Referrer: cap 58 · l.instagram.com 8 (5 el 23, 1 el 24, 2 el 25) · instagram.com 1 · facebook.com 1 · google.com 1 · **TikTok 0 · YouTube 0**. Països: EUA 20 i Països Baixos 5 (probablement robots en bona part), Espanya 19, Mèxic 9, Xile 5.
+
+**Activació (`client_metrics`, 21–27 des)**: obert dins d'Instagram (`inapp`) 6 · `try` 2 · `welcome` 6 · `session1` 4 · `day2` 2 (cohort W52). Per origen:
+| Origen | inapp | try | welcome | session1 | day2 |
+|---|---|---|---|---|---|
+| Història 23 des (Sobrevive #9 押す/引く) | 1 | 1 | **2** | 1 | **1** |
+| Història 21 des (Sabías «kite») | 1 | 0 | 0 | 0 | 0 |
+| Instagram sense UTM (bio) | 4 | 0 | 2 | 1 | 0 |
+| YouTube («com ens has conegut») | 0 | 0 | 1 | 0 | 0 |
+| Directe | 0 | 1 | 1 | 2 | 1 |
+Les altres 5 històries (22, 24–27) no han portat cap visita registrada (o no es van publicar: no ho podem comprovar, Metricool no en té dades). El `try` + `session1` directes del 21 poden ser proves de Xavi.
+
+**Els 3 que han portat més visites:** 1) història del 23 (押す/引く, Sobrevive #9): 5 visites a Vercel, 2 benvingudes, 1 primera sessió, 1 dia 2 · 2) bio d'Instagram: 2 benvingudes, 1 primera sessió · 3) història del 21 (Sabías «kite»): 1 visita, cap benvinguda.
+
+**Embut**: ≥10.400 visionats → ~11 visites des de xarxes (~0,1 %) → 6 benvingudes → 4 primeres sessions (67 %) → 2 dies 2. **On es perd més: visionats → visita** (TikTok i YouTube no porten res; Instagram, només per històries i bio). Un cop a la web, l'activació va bé per a tan poca gent (4 de 6). Per tipus de vídeo: els guess i katakana donen abast i desats (1.066–1.083, fins a 34 desats) però **cap visita atribuïble**; l'única història que porta gent és la d'un Sobrevive (1 publicació: no és cap conclusió). Sabías #1 (app): 163 d'abast i 14,9 % >3 s, el pitjor de la setmana (1 publicació).
+
+**Decisions per a la setmana del 28 des**
+1. **Històries amb `&try=`**: l'app ja accepta `?try=` (v139, 23 des); a cada història, `&try=<kana|kanji|vocab|frase>&q=<element del vídeo>` a més dels UTM, perquè qui toqui l'adhesiu faci 5 preguntes sense passar per la benvinguda.
+2. **Proposta:** l'informe dels dilluns atribueix les històries amb `client_metrics` (src/med/cmp), no amb els UTM de Vercel (de pagament); Vercel només per a visitants, referrer i país. No cal pagar Web Analytics Plus amb ~10 visites per setmana.
+3. **Apuntar quines històries es publiquen** (Xavi, un 〇 a la taula o una captura de les estadístiques de la història): sense això no sabem si les 5 històries sense visites no van funcionar o no es van penjar.
 
 ## Resum setmana del 14 des 2026 (dades del 21 des, 8:50)
 Fonts: vidIQ, 6 consultes (30 crèdits; en queden 85 fins al 13 gen): IG tot (limit 20) i reels (retenció), IG compte, TikTok (limit 15), YouTube Analytics per vídeo (14–20 des, **no té el 19 ni el 20**: falten Sobrevive #8 i katakana #6) i visualitzacions actuals dels shorts. Subscriptors YT: Metricool (gratis). «>3 s» = 100 − skipRate. TT so: V = viral, T = tranquil.
