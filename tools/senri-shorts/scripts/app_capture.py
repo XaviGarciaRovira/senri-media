@@ -57,6 +57,7 @@ async def capture(a):
         y, h = (int(x) for x in a.clip.split(","))
         vw, vh, dsf, clip = 430, 760, 2, {"x": 0, "y": y, "width": 430, "height": h}
     n = 0
+    timeline = []  # draw: (captura, segon, anim) per a shots.json
 
     async def shot(pg):
         nonlocal n
@@ -96,12 +97,18 @@ async def capture(a):
             await pg.wait_for_timeout(900)
             await shot(pg)
             await pg.click(f'.choice[data-id="{a.pick}"]')
-        else:  # draw: un traç equivocat (si --wrong) i després tots els bons, amb captures pel camí
+        else:  # draw: un traç equivocat (si --wrong) i després tots els bons, una captura per punt
+            # Abans: una captura cada 4 punts (~5 imatges/s) i el traç anava a salts (28/12/2026, el Xavi).
+            # Ara: una captura per punt i shots.json amb els temps a `--fps` (20 per defecte), per enganxar-lo
+            # tal qual a l'escena `app` de render_short.py (anim «cut», sense fos entre imatges).
             await pg.wait_for_selector("#drawRoot canvas")
             await pg.wait_for_timeout(900)
             await shot(pg)
+            timeline.append((n, 0.0, None))
+            t = 0.6
+            step = 1 / a.fps
             paths = a.paths
-            pts = await pg.evaluate(STROKE_PTS, [paths, 12])
+            pts = await pg.evaluate(STROKE_PTS, [paths, a.pts])
             box = await (await pg.query_selector("#drawRoot canvas")).bounding_box()
             to = lambda q: (box["x"] + q[0] / 109 * box["width"], box["y"] + q[1] / 109 * box["height"])
             order = ([a.wrong] if a.wrong is not None else []) + list(range(len(pts)))
@@ -109,16 +116,21 @@ async def capture(a):
                 st = pts[si]
                 await pg.mouse.move(*to(st[0]))
                 await pg.mouse.down()
-                for q_i, q in enumerate(st[1:], 1):
+                for q in st[1:]:
                     await pg.mouse.move(*to(q), steps=2)
-                    if q_i % 4 == 0:
-                        await shot(pg)
+                    await shot(pg)
+                    timeline.append((n, round(t, 3), "cut"))
+                    t += step
                 await pg.mouse.up()
                 await pg.wait_for_timeout(350)
                 await shot(pg)
+                timeline.append((n, round(t, 3), "cut"))
+                t += 0.25
                 if j == 0 and a.wrong is not None:
                     await pg.wait_for_timeout(500)
                     await shot(pg)
+                    timeline.append((n, round(t, 3), "show"))
+                    t += 1.5  # temps per llegir l'avís del traç fora d'ordre
         if a.mode == "draw":  # encertat: el full de correcció surt i l'app pot passar sola a la següent
             await pg.wait_for_timeout(1300)
         else:
@@ -126,6 +138,13 @@ async def capture(a):
             await pg.wait_for_timeout(1500)
         await shot(pg)
         await b.close()
+    if timeline:
+        import json
+        timeline.append((n, round(timeline[-1][1] + 0.4, 3), "show"))
+        rel = out.name
+        shots = [{"src": f"{rel}/{k:02d}.png", "at": at, **({"anim": an} if an else {})} for k, at, an in timeline]
+        (out / "shots.json").write_text(json.dumps(shots, ensure_ascii=False, indent=1))
+        print(f"shots.json: {len(shots)} imatges, {timeline[-1][1]} s (afegeix els `title` als que toqui)")
     print(f"{n} captures a {out}")
 
 
@@ -145,6 +164,8 @@ def main():
                     help="type: s'escriu la resposta · draw: es dibuixa el kanji (--word j:中) · listen: escolta de kana (--word h:ひ --pick h:い)")
     ap.add_argument("--pick", help="listen: l'opció (equivocada) que es toca")
     ap.add_argument("--wrong", type=int, help="draw: índex del traç que es fa primer, fora d'ordre")
+    ap.add_argument("--pts", type=int, default=12, help="draw: punts (i captures) per traç")
+    ap.add_argument("--fps", type=float, default=20, help="draw: captures per segon als temps de shots.json")
     a = ap.parse_args()
     if a.mode == "draw":
         import json, subprocess

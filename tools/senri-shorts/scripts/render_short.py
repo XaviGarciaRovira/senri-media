@@ -386,7 +386,10 @@ def scene_app(s):
     title_at = [(0.0, s.get("title", ""))] + [(float(x["at"]), x["title"]) for x in shots if x.get("title")]
     for i, (x, f) in enumerate(zip(shots, paths)):
         at = float(x.get("at", 0))
-        st = "" if i == 0 else f'style="animation:{x.get("anim", "show")} .2s ease-out {at}s both"'
+        anim = x.get("anim", "show")
+        # «cut»: la imatge surt de cop, sense fos (seqüències de traçat amb shots.json d'app_capture.py)
+        st = ("" if i == 0 else f'style="animation:show 0s linear {at}s both"' if anim == "cut"
+              else f'style="animation:{anim} .2s ease-out {at}s both"')
         imgs.append(f'<img src="{f.as_uri()}" {st}>')
         if x.get("say"):
             ev("voice", at + float(x.get("say_at", 0.6)), text=x["say"])
