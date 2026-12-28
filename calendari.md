@@ -295,7 +295,7 @@ Fonts: Metricool (reels IG fins al 26, TikTok, evolució IG/YT/TT), vidIQ 1 cons
 | Instagram sense UTM (bio) | 4 | 0 | 2 | 1 | 0 |
 | YouTube («com ens has conegut») | 0 | 0 | 1 | 0 | 0 |
 | Directe | 0 | 1 | 1 | 2 | 1 |
-Les altres 5 històries (22, 24–27) no han portat cap visita registrada (o no es van publicar: no ho podem comprovar, Metricool no en té dades). El `try` + `session1` directes del 21 poden ser proves de Xavi.
+Les del 25 i el 27 no es van penjar (rutina-xarxes, memòria del projecte). Les del 22, 24 i 26 no han portat cap visita registrada (Metricool no té dades d'històries per confirmar-ne l'abast). El `try` + `session1` directes del 21 poden ser proves de Xavi.
 
 **Els 3 que han portat més visites:** 1) història del 23 (押す/引く, Sobrevive #9): 5 visites a Vercel, 2 benvingudes, 1 primera sessió, 1 dia 2 · 2) bio d'Instagram: 2 benvingudes, 1 primera sessió · 3) història del 21 (Sabías «kite»): 1 visita, cap benvinguda.
 
@@ -304,7 +304,7 @@ Les altres 5 històries (22, 24–27) no han portat cap visita registrada (o no 
 **Decisions per a la setmana del 28 des**
 1. **Mesurar les històries amb `try`**: les de la setmana del 28 ja porten `?try=…&q=…` (ja preparat el 27 des). El dilluns 4 gen, per cada `utm_campaign`: inapp → try → session1 → welcome. Si una història porta ≥ 2 primeres sessions, repetir-ne el tipus (només amb 2+ publicacions del mateix tipus). Ull: la del dt 29 diu «六日» però porta `q=毎日`.
 2. **Proposta:** l'informe dels dilluns atribueix les històries amb `client_metrics` (src/med/cmp), no amb els UTM de Vercel (de pagament); Vercel només per a visitants, referrer i país. No cal pagar Web Analytics Plus amb ~10 visites per setmana.
-3. **Apuntar quines històries es publiquen** (Xavi, un 〇 a la taula o una captura de les estadístiques de la història): sense això no sabem si les 5 històries sense visites no van funcionar o no es van penjar.
+3. **Apuntar quines històries es publiquen** (o una captura de les estadístiques de la història): sense això no podem separar les que no funcionen de les que no es van penjar.
 
 ## Resum setmana del 14 des 2026 (dades del 21 des, 8:50)
 Fonts: vidIQ, 6 consultes (30 crèdits; en queden 85 fins al 13 gen): IG tot (limit 20) i reels (retenció), IG compte, TikTok (limit 15), YouTube Analytics per vídeo (14–20 des, **no té el 19 ni el 20**: falten Sobrevive #8 i katakana #6) i visualitzacions actuals dels shorts. Subscriptors YT: Metricool (gratis). «>3 s» = 100 − skipRate. TT so: V = viral, T = tranquil.
