@@ -5,7 +5,7 @@ Les programes tu a Meta Business Suite (ordinador). Una per dia, 15 min després
 | Dia | Hora | Imatge | Text de l'adhesiu | Enllaç de l'adhesiu |
 |---|---|---|---|---|
 | dl 28 | 13:45 | 2026-12-28.png («¿Con qué trazo empieza 中?») | Pruébalo gratis | https://senrijapanese.com/?try=kanji&q=%E4%B8%AD&utm_source=instagram&utm_medium=story&utm_campaign=2026-12-28&lang=es |
-| dt 29 | 20:45 | 2026-12-29.png («¿Cómo se lee 六日?») | Haz el test gratis | https://senrijapanese.com/?try=vocab&q=%E6%AF%8E%E6%97%A5&utm_source=instagram&utm_medium=story&utm_campaign=2026-12-29&lang=es |
+| dt 29 | 20:45 | 2026-12-29.png («¿Cómo se lee 六日?») | Haz el test gratis | https://senrijapanese.com/?try=vocab&q=%E5%85%AD%E6%97%A5&utm_source=instagram&utm_medium=story&utm_campaign=2026-12-29&lang=es |
 | dc 30 | 13:45 | 2026-12-30.png («Si sabes katakana, ya lo lees: デパート») | Pruébalo gratis | https://senrijapanese.com/?try=vocab&q=%E3%83%87%E3%83%91%E3%83%BC%E3%83%88&utm_source=instagram&utm_medium=story&utm_campaign=2026-12-30&lang=es |
 | dj 31 | 20:45 | 2026-12-31.png («Hace frío. ¿Qué va? まどを（　）») | Haz el test gratis | https://senrijapanese.com/?try=frase&utm_source=instagram&utm_medium=story&utm_campaign=2026-12-31&lang=es |
 | dv 1 | 13:45 | 2027-01-01.png («Tu primera frase en japonés: はじめまして») | Pruébalo gratis | https://senrijapanese.com/?try=vocab&q=%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6&utm_source=instagram&utm_medium=story&utm_campaign=2027-01-01&lang=es |
