@@ -1,0 +1,11 @@
+{
+ "stories": [
+  {"name": "2027-01-04", "chip": "Kanji del día", "kanji": "休", "title": "¿Qué significa **休**?", "text": "Pista: una persona apoyada en un árbol.\nLa respuesta y 4 más, en Senri."},
+  {"name": "2027-01-05", "chip": "Palabra N5", "kanji": "年", "title": "En enero la oirás\nmucho. **¿Qué es?**", "jp": "今年", "text": "La respuesta y 4 más como esta, en Senri."},
+  {"name": "2027-01-06", "chip": "Practica", "kanji": "朝", "title": "Lo tomas cada\nmañana. **¿Qué pone?**", "jp": "コーヒー", "text": "¿No lees katakana? Empieza hoy, gratis."},
+  {"name": "2027-01-07", "chip": "Reto · 11 de enero", "kanji": "あ", "title": "**Hiragana**\nen 21 días", "jp": "あ い う", "text": "3 al día, unos 5 minutos.\nEmpezamos juntos el lunes. ¿Te apuntas?"},
+  {"name": "2027-01-08", "chip": "Pregunta JLPT N5", "kanji": "猫", "title": "«Hay un gato»\n¿**あります** o **います**?", "jp": "猫が（　）", "text": "La respuesta y 4 más como esta, en Senri."},
+  {"name": "2027-01-09", "chip": "Practica", "kanji": "さ", "title": "¿Cuál es **«sa»**?", "jp": "さ · ち", "text": "Se parecen mucho. Compruébalo en Senri y practica 4 más."},
+  {"name": "2027-01-10", "chip": "Reto · mañana", "kanji": "う", "title": "**Mañana** empieza\nel reto", "jp": "あ い う", "text": "Aprende los 46 hiragana básicos, 3 al día. Descarga la ficha gratis y prepárate."}
+ ]
+}

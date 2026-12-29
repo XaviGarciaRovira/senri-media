@@ -31,17 +31,18 @@ def page(d, F, ICON):
 @font-face{{font-family:Z;font-weight:500;src:url('{font(F, "zen-kaku-500")}')}}
 @font-face{{font-family:Z;font-weight:700;src:url('{font(F, "zen-kaku-700")}')}}
 @font-face{{font-family:K;font-weight:600;src:url('{font(F, "klee-one-600")}')}}
+@font-face{{font-family:K2;font-weight:600;src:url('{font(F, "klee-one-600-kana")}')}}
 @font-face{{font-family:K4;font-weight:600;src:url('{font(F, "klee-one-600-n4")}')}}
 *{{margin:0;box-sizing:border-box}}
 body{{width:1080px;height:1920px;background:#EDF0EA;font-family:Z;color:#1D2A22;position:relative;overflow:hidden}}
-.k{{position:absolute;right:-60px;top:1000px;font-family:K,K4;font-weight:600;font-size:820px;line-height:1;color:#36563C;opacity:.07}}
+.k{{position:absolute;right:-60px;top:1000px;font-family:K,K2,K4;font-weight:600;font-size:820px;line-height:1;color:#36563C;opacity:.07}}
 .wave{{position:absolute;left:0;right:0;bottom:0;height:420px;background:radial-gradient(circle at 50% 100%,transparent 38px,#CFD9CE 39px,#CFD9CE 44px,transparent 45px) 0 0/120px 60px;opacity:.55}}
 .col{{position:absolute;top:270px;left:90px;right:90px;display:flex;flex-direction:column;align-items:flex-start;gap:40px}}
 .brand{{display:flex;align-items:center;gap:22px;font-weight:700;font-size:44px;color:#36563C}}
 .brand img{{width:84px;height:84px;border-radius:20px}}
 .chip{{background:#36563C;color:#fff;font-weight:700;font-size:34px;padding:12px 28px;border-radius:999px}}
 .q{{font-weight:700;font-size:88px;line-height:1.12}} .q b{{color:#C8432B}}
-.jp{{font-family:K,K4;font-weight:600;font-size:96px;color:#36563C;background:#F8F9F5;border:3px solid #CFD9CE;border-radius:28px;padding:18px 40px;align-self:stretch;text-align:center}}
+.jp{{font-family:K,K2,K4;font-weight:600;font-size:96px;color:#36563C;background:#F8F9F5;border:3px solid #CFD9CE;border-radius:28px;padding:18px 40px;align-self:stretch;text-align:center}}
 .s{{font-weight:500;font-size:44px;line-height:1.35;color:#4A564D}} .s b{{color:#C8432B}}
 .cta{{align-self:center;font-weight:700;font-size:44px;color:#9A6400;text-align:center;margin-top:6px}}
 .url{{position:absolute;bottom:330px;left:0;right:0;text-align:center;font-weight:500;font-size:34px;color:#5B675E}}
