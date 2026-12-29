@@ -1,0 +1,44 @@
+{
+ "title": "Pregunta tipo JLPT N5 #3: ¿qué partícula va?",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "quiz",
+   "question": "¿に, を o で?\n**Pregunta tipo JLPT N5** (1/2)",
+   "prompt": "電車（　）乗ります",
+   "options": [
+    "を",
+    "で",
+    "に",
+    "が"
+   ],
+   "answer": 2,
+   "say": "電車に乗ります。"
+  },
+  {
+   "type": "text",
+   "text": "乗ります va con **に**",
+   "sub": "Subes **al** tren: 電車に乗ります",
+   "duration": 2.4
+  },
+  {
+   "type": "quiz",
+   "question": "(2/2) «Como con palillos»\n¿Qué partícula va?",
+   "prompt": "箸（　）食べます",
+   "options": [
+    "に",
+    "を",
+    "で",
+    "が"
+   ],
+   "answer": 2,
+   "locked": true
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

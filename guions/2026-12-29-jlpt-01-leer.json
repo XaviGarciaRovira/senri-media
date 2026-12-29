@@ -1,0 +1,44 @@
+{
+ "title": "Pregunta tipo JLPT N5 #1: ¿cómo se lee?",
+ "lang": "es",
+ "theme": "light",
+ "scenes": [
+  {
+   "type": "quiz",
+   "question": "¿Cómo se lee?\n**Pregunta tipo JLPT N5** (1/2)",
+   "prompt": "毎日",
+   "options": [
+    "まいあさ",
+    "めいにち",
+    "まいにち",
+    "まいとし"
+   ],
+   "answer": 2,
+   "say": "まいにち"
+  },
+  {
+   "type": "text",
+   "text": "毎日 = **cada día**",
+   "sub": "まいとし es 毎年 (cada año) · まいあさ es 毎朝 (cada mañana)",
+   "duration": 2.4
+  },
+  {
+   "type": "quiz",
+   "question": "(2/2) ¿Y esta?",
+   "prompt": "六日",
+   "options": [
+    "ろくにち",
+    "むいか",
+    "むっか",
+    "ろっか"
+   ],
+   "answer": 1,
+   "locked": true
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

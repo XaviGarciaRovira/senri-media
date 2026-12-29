@@ -1,0 +1,29 @@
+{
+ "title": "Reto hiragana: anuncio",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "¿Te parecen\n**garabatos**?",
+   "jp": "かわいい",
+   "romaji": "kawaii",
+   "meaning": "mono, lindo",
+   "countdown": 3,
+   "note": "Seguro que la has oído. Ahora toca leerla."
+  },
+  {
+   "type": "text",
+   "text": "**3 hiragana** al día\ndurante 21 días",
+   "sub": "Unos 5 minutos en Senri. Empezamos el lunes 11 de enero.",
+   "duration": 3.6
+  },
+  {
+   "type": "cta",
+   "text": "Reto: hiragana\nen **21 días**",
+   "sub": "Empieza el lunes 11 · gratis",
+   "url": "senrijapanese.com",
+   "duration": 2.6
+  }
+ ]
+}

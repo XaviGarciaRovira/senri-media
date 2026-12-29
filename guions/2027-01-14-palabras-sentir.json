@@ -1,0 +1,39 @@
+{
+ "title": "3 palabras para decir cómo te sientes",
+ "lang": "es",
+ "theme": "dark",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "3 palabras para decir **cómo te sientes** (1/3)",
+   "jp": "うれしい",
+   "romaji": "ureshii",
+   "meaning": "contento",
+   "countdown": 3,
+   "note": "Por algo que te acaba de pasar"
+  },
+  {
+   "type": "guess",
+   "question": "(2/3) ¿Qué significa?",
+   "jp": "たのしい",
+   "romaji": "tanoshii",
+   "meaning": "divertido",
+   "countdown": 3,
+   "note": "Lo que haces te lo hace pasar bien"
+  },
+  {
+   "type": "guess",
+   "question": "(3/3) Esta la dirás\nseñalando el sitio",
+   "jp": "いたい",
+   "romaji": "itai",
+   "meaning": "duele",
+   "countdown": 3,
+   "locked": true
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

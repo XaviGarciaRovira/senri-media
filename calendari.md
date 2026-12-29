@@ -13,7 +13,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
   6. **Informe dels dilluns** amb la skill `embuts-apps-aprenentatge`: visionats, desats, seguidors per xarxa, **visites a la web per utmSource/utmMedium/utmCampaign** (Vercel MCP `aggregate_pageviews`, projecte `prj_vC69YUqmBUqWHFaEsFg4CmamlENy`, equip `team_keq2YIT2fyMVE2RzvDMQJUPY`, by ["utmSource","utmMedium"] i ["utmCampaign"]; també referrerHostname) i els 3 vídeos/històries que han portat més visites (utm_campaign = data).
   7. **Límits:** sense la veu de Xavi, sense veu sintètica en castellà (preguntes sense veu; VOICEVOX en japonès sí), només eines i música gratuïtes.
   8. **Programació:** IG i YT continuen a vidIQ (Metricool gratuït = 20 publicacions/mes per xarxa, no arriba a 8 reels + 1 carrusel per setmana; només estadístiques i reserva). TikTok i històries, a mà amb avisos.
-  9. **Pendents de Xavi** (recordar-los a cada informe fins que estiguin fets): passar TikTok a compte d'empresa perquè l'enllaç de la bio sigui clicable; posar l'enllaç (net) https://senrijapanese.com/es/ al bàner del canal de YouTube.
+  9. **Pendents de Xavi** (recordar-los a cada informe fins que estiguin fets): posar l'enllaç (net) https://senrijapanese.com/es/ al bàner del canal de YouTube. ~~Passar TikTok a compte d'empresa~~: **descartat per Xavi el 23 des** (Senri no és empresa i ell no és autònom); no tornar-ho a proposar.
 - **Decisió (14 des, aprovada per Xavi):** sèrie **«¿Sabías que Senri hace esto?»** (funcionalitats de l'app), 1 vídeo per setmana des del 21 des, en lloc d'un dels 5 guess. Cada vídeo obre amb el problema i no amb l'app (p. ex. «¿Confundes シ y ツ?» → Senri t'explica per què has fallat), 10–15 s, gravació real de l'app feta amb Playwright (cal una escena nova a render_short.py), i acaba amb «Gratis y sin anuncios: enlace en el perfil». **Mai «sin cuenta»** (des que hi ha compte opcional amb correu o Google, Xavi no ho vol): el text per defecte de les eines ja és «Sin anuncios · enlace en el perfil»; la bio de TikTok també s'ha de canviar. Ordre proposat: 1) «Per què?» dels errors, 2) traçar kanji amb el dit, 3) simulacre del JLPT, 4) avís diari, 5) pronunciació amb gravació, 6) Pluja de kana. Mesura: abast i visites al perfil contra la mitjana dels guess; si en 3 setmanes queda per sota de la meitat, passa a històries.
 - **Decidit el 21 des (Xavi): prova viral/tranquil acabada** (vegeu la línia de sota i «Prova de Xavi»). Proposta original del 14 des: si la setmana del 14 torna a donar el mateix a TikTok amb so viral i tranquil (la del 7: 748 vs 714 de mitjana), s'acaba la prova i es fa servir **qualsevol so** per sota del 10 %; la prova següent, 2 guess de ~15 s a TikTok.
   - **Reiterada el 21 des:** la setmana del 14 dona el mateix (viral 650 vs tranquil 625; 2 setmanes: 748/650 vs 714/625). **Xavi (21 des): s'acaba la prova viral/tranquil i es prova sense so** (creu que no cal).
@@ -45,6 +45,46 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - Hores en prova: entre setmana alternar 13:30 i 20:30; dissabte 20:30; diumenge 11:30 (prova de matí). Al cap de 2–3 setmanes comparar entre setmana vs cap de setmana i matí vs vespre.
 - Sèries: dl i dj «Kanji del día #N» · dt «¿Shi o Tsu? / parelles» · dc alterna «¿Qué significa?» i «¿Puedes leer este cartel?» (escena `sign`) · dv «3 palabras de…» · ds «Repaso de la semana» (3 quiz amb el contingut de dl–dv) · dg alterna «Si sabes katakana, ya sabes estas palabras» (`guess` amb paraules en katakana), «Dilo en japonés» (`guess` amb `icon`: imatge → paraula) i «Kanji = dibujo + dibujo» (`combo`) (un format nou per setmana pot anar com a Trial Reel).
 - Formats nous (12 nov), triats a partir del que fan els comptes de japonès que funcionen: japonès de situacions reals, imatge en lloc d'explicació, el principiant que ja pot fer alguna cosa. Ja fet: videos/2026-11-18-cartel.mp4 (rètol d'estació 出口/入口 + pissarra コーヒー/パン, llavor 10) → per al dc 18 nov; la tasca de diumenge el fa servir en lloc de fer-ne un de nou.
+
+## Repte «Hiragana en 21 días» (11–31 gen 2027) · setmana 1 APROVADA i programada (27 des)
+- Idea acceptada per Xavi el 24 des; pla complet amb textos: https://claude.ai/artifact/BesZrGbhkVgNwVE7rGSV8k. Res es publica fins que l'aprovi.
+- 4 dels 7 reels de la setmana (dl, dc, dv, dg) són del repte; dt, dj i ds, 1 pregunta JLPT, 1 de l'app i 1 dels formats que funcionen. Anunci: reels dj 7 i dg 10 gen, i el carrusel del dg 10 (en lloc del de gramàtica).
+- Història diària amb els 3 hiragana del dia; `utm_campaign=<AAAA-MM-DD>-reto`.
+- 3 hiragana al dia en l'ordre de l'app amb «5 min» (`paceFor(5)` = 3 nous al dia). Fitxes PDF: `tools/fitxes/build-fitxes.mjs`.
+- **Setmana 1 JA PREPARADA (27 des; «Em sembla tot be» del Xavi a les 21:22, programada a continuació).** La porta el fil «Preparar fitxes i repte d'hiragana»: vídeos, textos (`guions/2027-01-11-setmana-textos.md`), carrusel de l'anunci i històries (`historias/2027-01-11-setmana/LLEGEIX.md`). Les rutines del diumenge NO els han de tornar a fer:
+  - **Preparació del dg 3 gen (setmana del 4 al 10):** ja hi ha fets el reel del dj 7 (13:30), el del dg 10 (11:30) i el carrusel del dg 10 (19:30). Falten els altres 5 reels, el reel extra i les històries d'aquella setmana. Que l'hora del dj 7 sigui 13:30 i la del dg 10, 11:30.
+  - **Preparació del dg 10 gen (setmana de l'11 al 17):** ja hi ha fets els 7 reels i les 9 històries. Falten només el reel extra del dc 13 (20:30, IG) i el carrusel de gramàtica del dg 17 (19:30).
+  - Llavors de música 81–89 fetes servir. No repetir: 四月, 九月, うれしい, たのしい, いたい, あつい ni la Pluja de kana.
+
+| Data | Hora | Contingut | Tema | Llavor | Durada |
+|---|---|---|---|---|---|
+| 2027-01-07 | 13:30 | Anunci: かわいい → «3 hiragana al día» | fosc | 81 | 12,7 s |
+| 2027-01-10 | 11:30 | «Mañana aprendes estos tres» あ い う | fosc | 82 | 12,0 s |
+| 2027-01-10 | 19:30 | Carrusel del repte (8 diapositives) | clar | | |
+| 2027-01-11 | 13:30 | Repte dia 1: いい + あ い う | clar | 83 | 15,1 s |
+| 2027-01-12 | 20:30 | Pregunta tipo JLPT N5: 四月 + 九月 (locked) | fosc | 84 | 17,1 s |
+| 2027-01-13 | 13:30 | Repte dia 3: あき + き く け | clar | 85 | 15,5 s |
+| 2027-01-14 | 20:30 | 3 palabras, cómo te sientes: うれしい, たのしい, いたい (locked) | fosc | 86 | 22,0 s |
+| 2027-01-15 | 13:30 | Repte dia 5: すし + す せ そ | clar | 87 | 14,7 s |
+| 2027-01-16 | 20:30 | ¿Sabías…?: Lluvia de kana (app) | fosc | 88 | 13,8 s |
+| 2027-01-17 | 11:30 | Repte dia 7: なつ + て と な + あつい (locked) | clar | 89 | 21,6 s |
+
+**Programació de la setmana 1 (27 des, vidIQ).** IG: els 9 reels i el carrusel, programats a la seva hora (canviar-ne un: vidiq_social_post_draft_update amb replaceScheduled). YT: es puja de 3 en 3 a les 9:10 des del fil del repte: 30 des → 7, 10 i 11 gen (trig_0175AZyM8qfjEa6rJgFrr94h); 31 des → 12, 13 i 14 (trig_019SEHNybvPHhjwtTyNUDgjb); 1 gen → 15, 16 i 17 (trig_01DaR9h162z8k3PYnyAeXqN6). Les descripcions de YT porten l'enllaç net en lloc d'«enlace en el perfil». TT a mà: 9 avisos 20 min abans, amb els vídeos de /mnt/project-files/videos/2027-01-11-repte/. Històries: les 9, programades a Meta Business Suite i comprovades al planificador (historias/2027-01-11-setmana/LLEGEIX.md).
+
+| Peça | postId | Estat |
+|---|---|---|
+| 2027-01-07 anuncio | c32e818b-8d89-46e3-96af-f80b17674a48 | IG programat · YT 30 des · avís TT |
+| 2027-01-10 manana | b3c4f0c1-ee65-4557-ab0e-0784f7bf1afb | IG programat · YT 30 des · avís TT |
+| 2027-01-10 carrusel | 0db99d7e-8773-4f31-9bf4-7daecb60211f | IG programat |
+| 2027-01-11 dia 1 | 3653311b-5fa8-4dc3-b743-821685f64a6e | IG programat · YT 30 des · avís TT |
+| 2027-01-12 JLPT | 2f479372-45d6-454e-9abc-6ff41d41f1a4 | IG programat · YT 31 des · avís TT |
+| 2027-01-13 dia 3 | 82493b26-56e7-4568-ad76-ae2f995ee4a7 | IG programat · YT 31 des · avís TT |
+| 2027-01-14 sentir | d578f839-b012-40c4-81af-374f2118b516 | IG programat · YT 31 des · avís TT |
+| 2027-01-15 dia 5 | 6becf05c-433b-4ca8-9799-4dbea9b51d0e | IG programat · YT 1 gen · avís TT |
+| 2027-01-16 lluvia | 4bee1126-869c-4e42-a48d-760fcb4c3ee6 | IG programat · YT 1 gen · avís TT |
+| 2027-01-17 dia 7 | 09bb3b61-c24f-429e-9171-c15fc8ac2f3b | IG programat · YT 1 gen · avís TT |
+
+- Paraules reservades: いい, あき, すし, なつ, くに, さいふ, やさい, くすり, かわいい, ね/れ/わ, さくら.
 
 ## Publicats i programats
 | Data | Hora | Sèrie | Contingut | Xarxes | Estat |
@@ -132,6 +172,23 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-26 | 20:30 | Sobrevive en Japón #10 (cartel) | has perdido la cartera: 交番 → / 銀行 ← · fosc · llavor 51 | IG, YT (vidIQ) · TT a mà | programat (vidIQ); TT el penja Xavi |
 | 2026-12-27 | 11:30 | Si sabes katakana… #8 | テスト, ページ, ニュース · clar · llavor 52 | IG, YT, TT (vidIQ) | programat (vidIQ); **TT automàtic (prova), publicat 11:30: https://www.tiktok.com/@senriapp/video/7723929147013205287; no penjar-lo a mà** |
 | 2026-12-27 | 19:30 | Carrusel #31 (repàs) | Quiz: いつ · 押す · 来年 · 交番 | IG | programat (vidIQ) |
+| 2026-12-28 | 13:30 | ¿Sabías que Senri hace esto? #2 (app) | traçat de 中 amb el dit: primer el traç vertical (fora d'ordre) → Senri avisa → els 4 traços bons · fosc · llavor 53 | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT 5wWoA84BZl4 · TT penjat per Xavi |
+| 2026-12-29 | 20:30 | Pregunta tipo JLPT N5 #1 | 漢字読み: 毎日 (x:1, まいにち) + 六日 (むいか, locked) · clar · llavor 54 | IG, YT (vidIQ) · TT a mà (amb so) | programat IG · YT HZp7La3iOjA · avís TT creat |
+| 2026-12-30 | 13:30 | Format directe #1 (katakana) | デパート (pregunta 2 s → paraula → compte → resposta → frase s:16-3) · fosc · llavor 55 · 13,7 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT Dyr6ofsW8IA · avís TT creat |
+| 2026-12-30 | 20:30 | 3 palabras de… #14 | el tiempo: 晴れ, 曇り, 風 (locked) · clar · llavor 56 | IG (vidIQ) | programat IG |
+| 2026-12-31 | 20:30 | Pregunta tipo JLPT N5 #2 | partícula: 七時（に）起きます (s:5-2) + まどを（しめて）ください (x:3, locked) · clar · llavor 57 | IG, YT (vidIQ) · TT: «3 palabras #13 el año» (del 25 des, no penjat; amb so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-01 | 13:30 | Format directe #2 (frase útil) | はじめまして + はじめまして。田中です。 · fosc · llavor 58 · 13,3 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-02 | 20:30 | ¿Sabías que Senri hace esto? #3 (app) | escolta: suena ひ, toques い → «escucha las dos» · clar · llavor 59 | IG, YT (vidIQ) · TT a mà (amb so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-03 | 11:30 | Pregunta tipo JLPT N5 #3 | partícula: 電車（に）乗ります (s:5-5) + 箸（で）食べます (s:6-3, locked) · fosc · llavor 60 | IG, YT (vidIQ) · TT a mà | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-03 | 19:30 | Carrusel #32 (gramàtica) | El pasado: 〜ます/ません/ました/ませんでした (g10, 6 frases) + quiz 昨日映画を（　） | IG | programat IG |
+
+## Setmana del 28 des (preparada el 27 des)
+- Primera setmana del NOU OBJECTIU: 3 «Pregunta tipo JLPT N5» (dt, dj, dg), 2 «¿Sabías…?» amb l'app de debò (dl traçat de kanji, ds escolta), 2 del format directe de la prova de Xavi (dc katakana, dv frase útil) i el reel extra del dc a IG. Sense Sobrevive (l'últim, el 26 des). Locked: JLPT #1, #2 i #3 i 3 palabras #14.
+- Format directe (prova de Xavi): `delay` i `example` nous a `scene_guess` (render_short.py): 0–2 s només la pregunta, gran; la paraula surt als 2 s, compte de 3, resposta i frase d'exemple de Senri amb furigana, traducció i veu. 1 paraula, 13–14 s.
+- `app_capture.py --mode draw` (dibuixa un kanji amb el ratolí sobre el canvas, amb `--wrong` per a un traç fora d'ordre) i `--mode listen` (escolta de kana, `--pick` l'opció equivocada).
+- TikTok, prova sense so: sense so dl 28, dc 30 i dv 1; amb so dt 29, dj 31 i ds 2; dg 3 fora. El dj 31, a TikTok va «3 palabras #13 el año» (no es va poder penjar el 25 des) en lloc de la Pregunta JLPT #2, i no a més a més. Sons (pàgina pública de vidIQ, 27 des, sense els nadalencs): dt The End Of The World (Sienna Spiro) x-7715155665435199494 / Chopin Nocturne No. 2 (moshimo sound design) x-6817665487665629186 · dj Music All Over Her Body (Finn Askew) x-7682898643435554832 / Paper Moon Static (Marnie Cusk) x-7684150368565250075 · ds Babydoll (Jamie Miller) x-7665907954083810078 / Piano famous song Chopin (RYOpianoforte) x-6817195494956075009 · dg (fora de la prova) qualsevol o cap.
+- Històries (decisió de Xavi, 27 des): les programa ell els diumenges a Meta Business Suite des de l'ordinador; ja no hi ha avisos diaris d'històries. Imatges a historias/2026-12-28-setmana/ (guió guions/historias-2026-12-28.json), una per dia, 15 min després del reel. Compartir el reel a la història: opcional, sense avís.
+- Carrusel: 1 (dg, el pasado g10).
 
 ## Setmana del 21 des (preparada el 20 des)
 - Primer vídeo de la sèrie **«¿Sabías que Senri hace esto?»** (decisió del 14 des): dl 21, «Per què?» de les errades. Obre amb el problema («¿Escribes «kite» y era kitte?»), captures reals de l'app amb l'escena nova `app` de render_short.py i les captures de `scripts/app_capture.py` (progrés de prova, s'escriu la resposta lletra a lletra i surt el full de correcció). No és シ/ツ (ja es va fer com a parella el 10 nov): l'errada de la っ pequeña és nova. 11 s.
@@ -150,6 +207,18 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - Campanya «Tu opinión»: els textos de dl 14 i dv 18 acaben amb la pregunta sobre l'app en lloc de la crida a comentar.
 - Sobrevive #8: 東口/西口 no té àudio a Senri; el cartell fa servir 東/西 sols (com el #3 amb 北/南). 東 només havia sortit en una nota del carrusel de kanji que s'assemblen (21 nov).
 - TikTok: tots a mà (tasques d'avís 20 min abans, després de l'«endavant»). YouTube: màxim 3 pujades al dia a vidIQ → els shorts es programen repartits en 3 dies.
+
+## Programat el 27 des (19:17, «endavant» del Xavi)
+- IG: 8 reels + carrusel programats a vidIQ. YT 28-30 pujats i posats privats amb publishAt (5wWoA84BZl4, HZp7La3iOjA, Dyr6ofsW8IA). YT 31/1/2 → tasca trig_01ShzVXYMetSWaupC6Njz6hd (28 des 9:10); YT 3 gen → trig_01KhbxyqvigcK7esLokEA4t2 (29 des 9:10).
+- Avisos TikTok (PushNotification + targeta): dl28 trig_019yybzssG5tGtWvmznu24oD · dt29 trig_01PZhxNNCUd9JiysfQgnAEeb · dc30 trig_01LrcMRUZSv5vWYyJjJksJjg · dj31 trig_01VRvGE4rmV3aaoRjtezuzCt · dv1 trig_01Wz3w8gk3bnBBgEZVsR7BsD · ds2 trig_012t6JJLvvPUBkorKftfjbkh · dg3 trig_01JRWGD67V1afLENT34qEos1.
+- Històries: les programa el Xavi a Meta Business Suite (historias/2026-12-28-setmana/LLEGEIX.md).
+
+## Esborranys a vidIQ (setmana del 28 des, creats el 27 des) · postId / revision
+- Pendents de l'«endavant» de Xavi. Vídeos (IG + YT; el del dc 20:30 només IG; cap TikTok): 28 13:30 Sabías #2 7ab16108-1510-4990-ab00-a93177967b2e / 0bc46fd4-f99a115b · 29 20:30 JLPT #1 388dce88-a93c-4d49-a8df-68de87fb2695 / 1ad43640-da143b5a · 30 13:30 directe katakana 3d38ee51-8156-4267-9dfd-7cc22aeb9c9c / a016badd-ec15d1f5 · 30 20:30 3 palabras #14 (IG) e938fdcf-f759-4765-b1af-5854886ca6c1 / 3e544049 · 31 20:30 JLPT #2 75c0afa2-a71a-449b-8319-501497fd77b3 / 158c06a2-99170ad7 · 1 13:30 はじめまして 7d0bc8ec-6384-4239-b5b2-2d8e40746ced / 285ad6bb-aa83dd67 · 2 20:30 Sabías #3 ca629d71-f438-4331-977f-3ba1e2208bdf / 7a8952ea-f4d17bf7 · 3 11:30 JLPT #3 a76ae2be-d39d-4a6a-b6b2-31e11e72ea3a / 22b89d7d-3e04aa7b
+- Carrusel (IG): 3 gen 19:30 el pasado 240f325b-afd0-4dbd-be96-75728b190576 / b43fc380
+- YouTube: màxim 3 pujades al dia → en publicar, 28, 29 i 30 el mateix dia; 31, 1 i 2 l'endemà a les 9:10 i el 3 l'altre (tornant a posar l'hora abans).
+- YouTube de 31 des, 1 i 2 gen programat el 28 des a les 9:10 (IDs: 31 20:30 JLPT #2 0LORrdU20Po · 1 13:30 はじめまして DahRTw8W5VA · 2 20:30 Sabías #3 vKvW0oMzmyo; privats fins a l'hora, hora tornada a posar abans; el del 31 va tornar rateLimitExceeded i vidIQ el va completar al 8è intent, a les 10:13).
+- YouTube de 3 gen programat el 29 des a les 9:10 (ID: JLPT #3 iDaOV-DsDnM; privat fins a l'hora, hora tornada a posar abans i després; rateLimitExceeded, vidIQ el va completar al 6è intent). Setmana completa a IG i YT.
 
 ## Esborranys a vidIQ (setmana del 21 des, creats el 20 des) · postId / revision
 - **«Endavant» de Xavi el 20 des (~20:00)**, després de refer Sabías #1 a pantalla sencera: IG dels 7 vídeos i els 3 carrusels programats. YouTube (privats fins a l'hora) de 21, 22 i 23 pujats el 20 des; els de 24, 25 i 26 els puja la tasca trig_01KywKVkyKGyZFGCzJ5ZuNbM (21 des 9:10) i el de 27 la trig_01SMo5N8Vgr2eVGwwEftLGvw (22 des 9:10). Cap destinació TikTok (TT a mà). Des d'ara, els episodis de «¿Sabías que Senri hace esto?» es fan amb l'app a pantalla sencera (Xavi: «ara ja em sembla bé»). YouTube: màxim 3 pujades al dia → en publicar, el YT de 21, 22 i 23 surt el mateix dia; el de 24, 25 i 26 cal programar-lo l'endemà a les 9:10 i el de 27, l'altre (tornant a posar l'hora de YouTube abans, perquè vidIQ la perd).
@@ -201,6 +270,44 @@ Carrusels (IG): 2 20:30 restaurante 77e4f821-08df-4574-9d1a-aa95f464c8df / 42196
 - YouTube (privats fins a l'hora): 右/左 KblJxxBJsvg · ぬ/め 0WkrW2dfOm0 · 金 NoRbSbogyfw · tiempo fosPxIaWwAE · dilo CzPjQw0_eGE
 Vídeos (IG + YT + TT, hores comprovades): 23 20:30 右/左 60455d6a-45ac-48fb-99b6-3cea9efd07ce / 3ac24224-5a963d17-9cb7521e · 24 13:30 ぬ/め 658a0ce2-6447-4893-87d8-fe292c21ac0d / db7b6aa0-dc0073a2-e186e682 · 26 13:30 金 2a94618e-4bbc-4e4f-9035-f1ffd97944da / 08b73305-095ffe9b-10083149 · 27 20:30 tiempo 9a09f1fc-42a1-46b2-b1ef-551340eea6ab / 004b2388-a1eb9dec-e20db017 · 29 11:30 dilo 190a054b-9819-4c55-81fe-0646d8d26c6a / 4cdf7224-932a07dd-93ed612a
 Carrusels (IG): 23 13:30 yōon 1e8b0e1b-3ba8-41ba-9770-a26a28f67b8c / 294676a8 · 24 20:30 parejas ab705409-e161-47f9-af16-50bff5b9efea / 0e43b082 · 25 13:30 estación 41361889-9dac-4d77-a8b4-37d52ac1eea7 / 1bf60a8b · 26 20:30 食 ca0845aa-1828-4ed6-aa6f-9c20ef190401 / 228ebbb6 · 27 13:30 たい a3224510-f6b4-4b63-a5e4-1119f5e72d39 / 9298866d · 28 13:30 partículas 590c8019-0693-4a4f-9b89-de0d31c784e1 / 5b822437 · 29 19:30 repaso 57fae446-8fdf-451a-85df-85eefa2adae0 / 48db7563
+
+## Resum setmana del 21 des 2026 (dades del 28 des, 8:50)
+Fonts: Metricool (reels IG fins al 26, TikTok, evolució IG/YT/TT), vidIQ 1 consulta (IG tot, 5 crèdits; en queden ~80), Vercel Analytics (referrer, país, dia), Supabase `client_metrics`. **Vercel ja no deixa consultar els UTM** (402: cal el pla Enterprise o Web Analytics Plus): les històries s'atribueixen amb `src/med/cmp` de `client_metrics`, que l'app desa sola. Metricool no té dades d'històries ni dels shorts de YouTube per vídeo. TikTok: el dv 25 (el año) no es va penjar (va el 31 des); Metricool no té el dg 27 (katakana #8, el de vidIQ automàtic).
+
+**Reels (IG) i TikTok**
+| Vídeo | Format | IG abast | IG >3 s | IG desats / comp. | TikTok |
+|---|---|---|---|---|---|
+| Sabías #1 «kite» (dl 21) | app | 163 | 14,9 % | 2 / 0 | 794 (penjat el dt 22 a les 20:39) |
+| 3 palabras #12 preguntas (dt 22) | guess | 1.066 | 40,0 % | 21 / 0 | 771 |
+| Sobrevive #9 puerta (dc 23) | Sobrevive | 230 | 32,0 % | 4 / 0 | 774 |
+| Si sabes katakana #7 (dj 24) | katakana | 1.083 | 45,6 % | 15 / 3 | 762 |
+| 3 palabras #13 el año (dv 25) | guess | 1.078 | 39,5 % | **34** / 2 | no penjat |
+| Sobrevive #10 cartera (ds 26) | Sobrevive | 169 | 35,2 % | 4 / 0 | 39 |
+| Si sabes katakana #8 (dg 27) | katakana | 470 (1 dia) | — | 6 / 2 | sense dades (vidIQ auto) |
+- Carrusels IG: direcciones 75 d'abast / 10 desats · invitar 49 / 7 · repàs 31 / 1. 0 compartits (5a setmana seguida).
+- Visionats: IG reels ~4.920 · TikTok ≥3.140 (5 vídeos) · YouTube canal 2.356 (21–25; falten 26–27). Total ≥10.400.
+- Seguidors: IG 155 → **187 (+32)** · YouTube 47 → 52 (+5) · TikTok 28 → 31 (+3).
+
+**Web (Vercel, 21–27 des, visitants únics)**: 69 (dies: 11 · 6 · 12 · 13 · 10 · 6 · 6). Referrer: cap 58 · l.instagram.com 8 (5 el 23, 1 el 24, 2 el 25) · instagram.com 1 · facebook.com 1 · google.com 1 · **TikTok 0 · YouTube 0**. Països: EUA 20 i Països Baixos 5 (probablement robots en bona part), Espanya 19, Mèxic 9, Xile 5.
+
+**Activació (`client_metrics`, 21–27 des)**: obert dins d'Instagram (`inapp`) 6 · `try` 2 · `welcome` 6 · `session1` 4 · `day2` 2 (cohort W52). Per origen:
+| Origen | inapp | try | welcome | session1 | day2 |
+|---|---|---|---|---|---|
+| Història 23 des (Sobrevive #9 押す/引く) | 1 | 1 | **2** | 1 | **1** |
+| Història 21 des (Sabías «kite») | 1 | 0 | 0 | 0 | 0 |
+| Instagram sense UTM (bio) | 4 | 0 | 2 | 1 | 0 |
+| YouTube («com ens has conegut») | 0 | 0 | 1 | 0 | 0 |
+| Directe | 0 | 1 | 1 | 2 | 1 |
+Les del 25 i el 27 no es van penjar (rutina-xarxes, memòria del projecte). Les del 22, 24 i 26 no han portat cap visita registrada (Metricool no té dades d'històries per confirmar-ne l'abast). El `try` + `session1` directes del 21 poden ser proves de Xavi.
+
+**Els 3 que han portat més visites:** 1) història del 23 (押す/引く, Sobrevive #9): 5 visites a Vercel, 2 benvingudes, 1 primera sessió, 1 dia 2 · 2) bio d'Instagram: 2 benvingudes, 1 primera sessió · 3) història del 21 (Sabías «kite»): 1 visita, cap benvinguda.
+
+**Embut**: ≥10.400 visionats → ~11 visites des de xarxes (~0,1 %) → 6 benvingudes → 4 primeres sessions (67 %) → 2 dies 2. **On es perd més: visionats → visita** (TikTok i YouTube no porten res; Instagram, només per històries i bio). Un cop a la web, l'activació va bé per a tan poca gent (4 de 6). Per tipus de vídeo: els guess i katakana donen abast i desats (1.066–1.083, fins a 34 desats) però **cap visita atribuïble**; l'única història que porta gent és la d'un Sobrevive (1 publicació: no és cap conclusió). Sabías #1 (app): 163 d'abast i 14,9 % >3 s, el pitjor de la setmana (1 publicació).
+
+**Decisions per a la setmana del 28 des**
+1. **Mesurar les històries amb `try`**: les de la setmana del 28 ja porten `?try=…&q=…` (ja preparat el 27 des). El dilluns 4 gen, per cada `utm_campaign`: inapp → try → session1 → welcome. Si una història porta ≥ 2 primeres sessions, repetir-ne el tipus (només amb 2+ publicacions del mateix tipus). Ull: la del dt 29 diu «六日» però porta `q=毎日`.
+2. **Proposta:** l'informe dels dilluns atribueix les històries amb `client_metrics` (src/med/cmp), no amb els UTM de Vercel (de pagament); Vercel només per a visitants, referrer i país. No cal pagar Web Analytics Plus amb ~10 visites per setmana.
+3. **Apuntar quines històries es publiquen** (o una captura de les estadístiques de la història): sense això no podem separar les que no funcionen de les que no es van penjar.
 
 ## Resum setmana del 14 des 2026 (dades del 21 des, 8:50)
 Fonts: vidIQ, 6 consultes (30 crèdits; en queden 85 fins al 13 gen): IG tot (limit 20) i reels (retenció), IG compte, TikTok (limit 15), YouTube Analytics per vídeo (14–20 des, **no té el 19 ni el 20**: falten Sobrevive #8 i katakana #6) i visualitzacions actuals dels shorts. Subscriptors YT: Metricool (gratis). «>3 s» = 100 − skipRate. TT so: V = viral, T = tranquil.
@@ -515,7 +622,7 @@ Període 9–15 nov: 7 reels i 5 carrusels. Els del dg 15 (魚 11:30 i carrusel 
 16 13:30 雨 A 1281771298705653937 · 16 18:30 雨 B (trial) 7118371957775483786 · 16 20:30 carr. katakana v2 -4779296519501035086 · 17 13:30 carr. parejas -5854539274802936529 · 17 20:30 ソ/ン 6105152511694620473 · 18 13:30 cartel -2235423624247097806 · 18 20:30 carr. familia 1593905415992004114 · 19 13:30 carr. 学 5057611344700195959 · 19 20:30 手 3284237774253410069 · 20 13:30 compras -6669598357699343941 · 20 20:30 carr. を 7501078870691695107 · 21 13:30 carr. quiz kanji -7701801460244657786 · 21 20:30 repaso 472348895330583282 · 22 11:30 katakana 405735511462661185 · 22 19:30 carr. repaso -240370088255534466
 
 ## Llavors de música fetes servir
-1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov), 32–38 (setmana del 7 des), 39–45 (setmana del 14 des), 46–52 (setmana del 21 des). La pròxima: 53.
+1 (11-07), 2–6 (11-09 a 11-13), 7 (11-08), 8 (11-14), 9 (11-15), 10 (11-18 cartel), 11–17 (setmana del 16 nov; 12 = variant B del 16), 18–22 (setmana del 23 nov), 23, 25, 27–29 (setmana del 30 nov; 24 i 26 eren de vídeos descartats), 30–31 (canvis del 29 nov), 32–38 (setmana del 7 des), 39–45 (setmana del 14 des), 46–52 (setmana del 21 des). 53–60 (setmana del 28 des). La pròxima: 61.
 
 ## Revisió de l'estat (1 des, 10:00, vidIQ)
 - Programació: setmana del 30 nov completa a IG, YT i TT, cap error a vidIQ. La tasca de diumenge 6 des prepara la del 7 des; el resum de dilluns 7 des ara agafa Instagram i TikTok de vidIQ (Windsor era de prova).

@@ -1,0 +1,44 @@
+{
+ "title": "Pregunta tipo JLPT N5 #2: ¿qué partícula va?",
+ "lang": "es",
+ "theme": "light",
+ "scenes": [
+  {
+   "type": "quiz",
+   "question": "¿Qué partícula va?\n**Pregunta tipo JLPT N5** (1/2)",
+   "prompt": "七時（　）起きます",
+   "options": [
+    "を",
+    "に",
+    "で",
+    "が"
+   ],
+   "answer": 1,
+   "say": "七時に起きます。"
+  },
+  {
+   "type": "text",
+   "text": "La **hora exacta** va con に",
+   "sub": "七時に起きます · Me levanto a las siete",
+   "duration": 2.4
+  },
+  {
+   "type": "quiz",
+   "question": "(2/2) «Hace frío». ¿Qué va?",
+   "prompt": "まどを（　）ください",
+   "options": [
+    "あけて",
+    "しめて",
+    "つけて",
+    "けして"
+   ],
+   "answer": 1,
+   "locked": true
+  },
+  {
+   "type": "cta",
+   "url": "senrijapanese.com",
+   "duration": 2.5
+  }
+ ]
+}

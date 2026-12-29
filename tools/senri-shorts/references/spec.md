@@ -39,6 +39,9 @@ Fes-la servir sempre com a primera escena. Durada típica 2–3 s.
 | `teaser` | frase que surt just amb la resposta i anuncia el que ve (p. ex. «Quédate: al final, un **reto** 👀»). Al primer vídeo, la gent marxava just quan sortia el significat |
 | `question` | pregunta a dalt, visible des del fotograma 0; el traç comença tot seguit i l'escena fa de ganxo. Amb `question`, el `label` surt al final com a xip |
 
+### `trio` — hiragana que es tracen l'un darrere l'altre
+`title`, `items` (fins a 3: `k`, `romaji`), `label` (xip, p. ex. «Reto · día 1 de 21»), `note` (surt al final). Els traços dels 46 hiragana són a `assets/kana-strokes.json` (KanjiVG): posa «Trazos: KanjiVG (CC BY-SA 3.0)» a la descripció. La veu diu cada kana quan s'acaba de traçar.
+
 ### `word` — paraula amb furigana
 `jp`, `kana` (furigana si `jp` porta kanji), `romaji`, `meaning`, `note`, `label`, `reveal_at` (segon en què apareix el significat; 1,2 per defecte; dona temps a l'espectador per endevinar).
 
@@ -79,6 +82,7 @@ Per ensenyar una funció de l'app amb captures de veritat, fetes amb `scripts/ap
 | `hold` | segons que es queda l'última captura (5 per defecte) |
 | `fullscreen` | **recomanat**: l'app ocupa tot el vídeo (captures amb `app_capture.py --full`, 1080×1920), sense marc, ones ni logo; els títols surten com a subtítols en una franja fosca a `title_y` (px; també per captura) i el xip `series` va a sobre del primer |
 | `marks` | amb `fullscreen`: `{"type": "tap", "x", "y", "at"}` (un toc on es prem un botó) i `{"type": "box", "x", "y", "w", "h", "at"}` (requadre vermell que ressalta una part) |
+Amb `clip` (un mp4 de 1080×1920 a 30 fps, en lloc de `shots`), l'app surt en moviment: `caps` (`text`, `at`, `y`) són els subtítols i `chimes`, els segons on sona la campaneta. La Pluja de kana es grava amb `app_capture.py --mode rain --kana あいう…`, a la velocitat real del joc.
 Durada: 10–15 s amb la `cta` («Gratis y sin anuncios: enlace en el perfil»).
 
 ## Sortida

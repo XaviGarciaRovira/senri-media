@@ -38,6 +38,8 @@ Un vídeo, una idea. Escull el format segons l'objectiu:
 | **¿Sabías que Senri hace esto?** | `app` amb captures de `scripts/app_capture.py` → `cta` | El problema primer i l'app com a solució, amb captures reals |
 | **Sèrie** («Kanji del día #3») | igual que el format base, amb el número al `label` | Fa tornar la gent i ordena el perfil |
 
+**Traçat a l'app (`app_capture.py --mode draw`):** fa una captura per punt (12 per traç) i escriu `shots.json` amb els temps a 20 imatges/s i `anim: "cut"`. Enganxa'l sencer a `shots` de l'escena `app` i afegeix-hi només els `title`. No esporguis captures ni facis servir el fos per defecte: amb una captura cada 4 punts (~5/s), el traç del 28/12/2026 anava a salts.
+
 Les dades dels kanji de cada unitat (`k-1` … ) donen sèries fetes: una unitat = una setmana de vídeos.
 
 ## 2. Escriu el guió
