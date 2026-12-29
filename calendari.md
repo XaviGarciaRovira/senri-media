@@ -54,7 +54,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 - Història diària amb els 3 hiragana del dia; `utm_campaign=<AAAA-MM-DD>-reto`.
 - 3 hiragana al dia en l'ordre de l'app amb «5 min» (`paceFor(5)` = 3 nous al dia). Fitxes PDF: `tools/fitxes/build-fitxes.mjs`.
 - **Setmana 1 JA PREPARADA (27 des; «Em sembla tot be» del Xavi a les 21:22, programada a continuació).** La porta el fil «Preparar fitxes i repte d'hiragana»: vídeos, textos (`guions/2027-01-11-setmana-textos.md`), carrusel de l'anunci i històries (`historias/2027-01-11-setmana/LLEGEIX.md`). Les rutines del diumenge NO els han de tornar a fer:
-  - **Preparació del dg 3 gen (setmana del 4 al 10):** ja hi ha fets el reel del dj 7 (13:30), el del dg 10 (11:30) i el carrusel del dg 10 (19:30). Falten els altres 5 reels, el reel extra i les històries d'aquella setmana. Que l'hora del dj 7 sigui 13:30 i la del dg 10, 11:30.
+  - **Preparació del dg 3 gen (setmana del 4 al 10):** ja hi ha fets el reel del dj 7 (13:30), el del dg 10 (11:30) i el carrusel del dg 10 (19:30). Falten els altres 5 reels i el reel extra. Les 7 històries d’aquella setmana ja estan programades a Meta (29 des): no les tornis a fer. Que l'hora del dj 7 sigui 13:30 i la del dg 10, 11:30.
   - **Preparació del dg 10 gen (setmana de l'11 al 17):** ja hi ha fets els 7 reels i les 9 històries. Falten només el reel extra del dc 13 (20:30, IG) i el carrusel de gramàtica del dg 17 (19:30).
   - Llavors de música 81–89 fetes servir. No repetir: 四月, 九月, うれしい, たのしい, いたい, あつい ni la Pluja de kana.
 
