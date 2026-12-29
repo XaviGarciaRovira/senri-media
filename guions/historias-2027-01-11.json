@@ -1,0 +1,74 @@
+{
+ "stories": [
+  {
+   "name": "2027-01-11-reto",
+   "chip": "Reto · día 1 de 21",
+   "kanji": "あ",
+   "title": "Hoy: **3 hiragana**",
+   "jp": "あ い う",
+   "text": "Con estos tres ya lees **あう**.\n¿Qué significa? Respuesta, mañana."
+  },
+  {
+   "name": "2027-01-11-navegador",
+   "chip": "Reto · consejo",
+   "kanji": "千",
+   "title": "Ábrelo en\n**Safari o Chrome**",
+   "text": "Dentro de Instagram podrías perder tu progreso. Toca los tres puntos y elige abrirlo en el navegador."
+  },
+  {
+   "name": "2027-01-12-reto",
+   "chip": "Reto · día 2 de 21",
+   "kanji": "え",
+   "title": "Hoy: **3 hiragana**",
+   "jp": "え お か",
+   "text": "Ayer: あう = quedar con alguien.\nHoy ya lees **いえ**. ¿Qué significa? Respuesta, mañana."
+  },
+  {
+   "name": "2027-01-13-reto",
+   "chip": "Reto · día 3 de 21",
+   "kanji": "き",
+   "title": "Hoy: **3 hiragana**",
+   "jp": "き く け",
+   "text": "Ayer: いえ = casa.\nHoy ya lees **えき**. ¿Qué significa? Respuesta, mañana."
+  },
+  {
+   "name": "2027-01-14-reto",
+   "chip": "Reto · día 4 de 21",
+   "kanji": "さ",
+   "title": "Hoy: **3 hiragana**",
+   "jp": "こ さ し",
+   "text": "Ayer: えき = estación.\nHoy ya lees **かさ**. ¿Qué significa? Respuesta, mañana."
+  },
+  {
+   "name": "2027-01-15-reto",
+   "chip": "Reto · día 5 de 21",
+   "kanji": "す",
+   "title": "Hoy: **3 hiragana**",
+   "jp": "す せ そ",
+   "text": "Ayer: かさ = paraguas.\nHoy ya lees **いす**. ¿Qué significa? Respuesta, mañana."
+  },
+  {
+   "name": "2027-01-16-reto",
+   "chip": "Reto · día 6 de 21",
+   "kanji": "つ",
+   "title": "Hoy: **3 hiragana**",
+   "jp": "た ち つ",
+   "text": "Ayer: いす = silla.\nHoy ya lees **くつ**. ¿Qué significa? Respuesta, mañana."
+  },
+  {
+   "name": "2027-01-17-reto",
+   "chip": "Reto · día 7 de 21",
+   "kanji": "な",
+   "title": "Hoy: **3 hiragana**",
+   "jp": "て と な",
+   "text": "Ayer: くつ = zapatos.\nHoy ya lees **とけい**. ¿Qué significa? Respuesta, mañana."
+  },
+  {
+   "name": "2027-01-17-como-vas",
+   "chip": "Reto · una semana",
+   "kanji": "七",
+   "title": "21 hiragana.\n**¿Cómo vas?**",
+   "text": "¿Al día, un poco atrás o empiezas hoy? Las tres valen: sigue por donde ibas."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Reto día 1",
+ "lang": "es",
+ "theme": "light",
+ "scenes": [
+  {
+   "type": "guess",
+   "question": "Tu **primera palabra**\nen japonés",
+   "jp": "いい",
+   "romaji": "ii",
+   "meaning": "bueno",
+   "countdown": 3,
+   "note": "Una sola letra, dos veces: い + い"
+  },
+  {
+   "type": "trio",
+   "label": "Reto · día 1 de 21",
+   "title": "Los 3 hiragana de hoy",
+   "items": [
+    {
+     "k": "あ",
+     "romaji": "a"
+    },
+    {
+     "k": "い",
+     "romaji": "i"
+    },
+    {
+     "k": "う",
+     "romaji": "u"
+    }
+   ],
+   "note": "Ya tienes 3 de 46"
+  },
+  {
+   "type": "cta",
+   "text": "Reto: hiragana\nen **21 días**",
+   "sub": "Día 1 de 21 · enlace en el perfil",
+   "url": "senrijapanese.com",
+   "duration": 2.6
+  }
+ ]
+}

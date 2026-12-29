@@ -1,0 +1,152 @@
+{
+ "theme": "light",
+ "numbers": true,
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Reto · empieza mañana",
+   "title": "Hiragana en **21 días**",
+   "big": "あいう",
+   "sub": "3 al día, unos 5 minutos"
+  },
+  {
+   "type": "text",
+   "title": "Cómo va",
+   "big": "3 al día",
+   "text": "Los **46 básicos** en 16 días.\nLos 5 últimos son para leer y escribir de memoria."
+  },
+  {
+   "type": "table",
+   "title": "Semana 1: estos 21",
+   "rows": [
+    [
+     [
+      "あ",
+      "a"
+     ],
+     [
+      "い",
+      "i"
+     ],
+     [
+      "う",
+      "u"
+     ],
+     [
+      "え",
+      "e"
+     ],
+     [
+      "お",
+      "o"
+     ]
+    ],
+    [
+     [
+      "か",
+      "ka"
+     ],
+     [
+      "き",
+      "ki"
+     ],
+     [
+      "く",
+      "ku"
+     ],
+     [
+      "け",
+      "ke"
+     ],
+     [
+      "こ",
+      "ko"
+     ]
+    ],
+    [
+     [
+      "さ",
+      "sa"
+     ],
+     [
+      "し",
+      "shi"
+     ],
+     [
+      "す",
+      "su"
+     ],
+     [
+      "せ",
+      "se"
+     ],
+     [
+      "そ",
+      "so"
+     ]
+    ],
+    [
+     [
+      "た",
+      "ta"
+     ],
+     [
+      "ち",
+      "chi"
+     ],
+     [
+      "つ",
+      "tsu"
+     ],
+     [
+      "て",
+      "te"
+     ],
+     [
+      "と",
+      "to"
+     ]
+    ],
+    [
+     [
+      "な",
+      "na"
+     ],
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Paso 1",
+   "big": "5 min",
+   "text": "Abre Senri, elige **«5 min»** al día y **«Empiezo de cero»**.\nTe enseña los 3 de cada día."
+  },
+  {
+   "type": "text",
+   "title": "Paso 2",
+   "big": "かく",
+   "text": "Haz la sesión y escribe los 3 a mano.\n(かく, «kaku», es escribir)"
+  },
+  {
+   "type": "text",
+   "title": "Paso 3",
+   "big": "〇",
+   "text": "Comenta **〇** en el vídeo del día cuando acabes.\nEn Japón, el círculo es «correcto»."
+  },
+  {
+   "type": "text",
+   "title": "¿Te saltas un día?",
+   "big": "大丈夫",
+   "text": "No pasa nada: **sigue por donde ibas**.\n(だいじょうぶ, «daijoubu», es «no pasa nada»)"
+  },
+  {
+   "type": "cta",
+   "text": "Empieza mañana con **Senri**",
+   "sub": "Gratis · enlace en el perfil"
+  }
+ ]
+}
