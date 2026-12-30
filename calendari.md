@@ -176,7 +176,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-27 | 19:30 | Carrusel #31 (repàs) | Quiz: いつ · 押す · 来年 · 交番 | IG | programat (vidIQ) |
 | 2026-12-28 | 13:30 | ¿Sabías que Senri hace esto? #2 (app) | traçat de 中 amb el dit: primer el traç vertical (fora d'ordre) → Senri avisa → els 4 traços bons · fosc · llavor 53 | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT 5wWoA84BZl4 · TT penjat per Xavi |
 | 2026-12-29 | 20:30 | Pregunta tipo JLPT N5 #1 | 漢字読み: 毎日 (x:1, まいにち) + 六日 (むいか, locked) · clar · llavor 54 | IG, YT (vidIQ) · TT a mà (amb so) | programat IG · YT HZp7La3iOjA · TT no penjat |
-| 2026-12-30 | 13:30 | Format directe #1 (katakana) | デパート (pregunta 2 s → paraula → compte → resposta → frase s:16-3) · fosc · llavor 55 · 13,7 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT Dyr6ofsW8IA · avís TT creat |
+| 2026-12-30 | 13:30 | Format directe #1 (katakana) | デパート (pregunta 2 s → paraula → compte → resposta → frase s:16-3) · fosc · llavor 55 · 13,7 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT Dyr6ofsW8IA · TT penjat per Xavi |
 | 2026-12-30 | 20:30 | 3 palabras de… #14 | el tiempo: 晴れ, 曇り, 風 (locked) · clar · llavor 56 | IG (vidIQ) | programat IG |
 | 2026-12-31 | 20:30 | Pregunta tipo JLPT N5 #2 | partícula: 七時（に）起きます (s:5-2) + まどを（しめて）ください (x:3, locked) · clar · llavor 57 | IG, YT (vidIQ) · TT: «3 palabras #13 el año» (del 25 des, no penjat; amb so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
 | 2027-01-01 | 13:30 | Format directe #2 (frase útil) | はじめまして + はじめまして。田中です。 · fosc · llavor 58 · 13,3 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
