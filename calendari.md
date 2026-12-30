@@ -75,10 +75,10 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 
 | Peça | postId | Estat |
 |---|---|---|
-| 2027-01-07 anuncio | c32e818b-8d89-46e3-96af-f80b17674a48 | IG programat · YT 30 des · avís TT |
-| 2027-01-10 manana | b3c4f0c1-ee65-4557-ab0e-0784f7bf1afb | IG programat · YT 30 des · avís TT |
+| 2027-01-07 anuncio | c32e818b-8d89-46e3-96af-f80b17674a48 | IG programat · YT programat (jfxIah_zEtI) · avís TT |
+| 2027-01-10 manana | b3c4f0c1-ee65-4557-ab0e-0784f7bf1afb | IG programat · YT programat (HOtygd5-O5o) · avís TT |
 | 2027-01-10 carrusel | 0db99d7e-8773-4f31-9bf4-7daecb60211f | IG programat |
-| 2027-01-11 dia 1 | 3653311b-5fa8-4dc3-b743-821685f64a6e | IG programat · YT 30 des · avís TT |
+| 2027-01-11 dia 1 | 3653311b-5fa8-4dc3-b743-821685f64a6e | IG programat · YT programat (87winB5aCyY) · avís TT |
 | 2027-01-12 JLPT | 2f479372-45d6-454e-9abc-6ff41d41f1a4 | IG programat · YT 31 des · avís TT |
 | 2027-01-13 dia 3 | 82493b26-56e7-4568-ad76-ae2f995ee4a7 | IG programat · YT 31 des · avís TT |
 | 2027-01-14 sentir | d578f839-b012-40c4-81af-374f2118b516 | IG programat · YT 31 des · avís TT |
