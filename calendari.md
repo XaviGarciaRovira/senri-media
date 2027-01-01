@@ -82,9 +82,9 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2027-01-12 JLPT | 2f479372-45d6-454e-9abc-6ff41d41f1a4 | IG programat · YT programat (4dMiyeneav0) · avís TT |
 | 2027-01-13 dia 3 | 82493b26-56e7-4568-ad76-ae2f995ee4a7 | IG programat · YT programat (YOnGBhMATX0) · avís TT |
 | 2027-01-14 sentir | d578f839-b012-40c4-81af-374f2118b516 | IG programat · YT programat (pmCupwoHJd0) · avís TT |
-| 2027-01-15 dia 5 | 6becf05c-433b-4ca8-9799-4dbea9b51d0e | IG programat · YT 1 gen · avís TT |
-| 2027-01-16 lluvia | 4bee1126-869c-4e42-a48d-760fcb4c3ee6 | IG programat · YT 1 gen · avís TT |
-| 2027-01-17 dia 7 | 09bb3b61-c24f-429e-9171-c15fc8ac2f3b | IG programat · YT 1 gen · avís TT |
+| 2027-01-15 dia 5 | 6becf05c-433b-4ca8-9799-4dbea9b51d0e | IG programat · YT programat (qhCgSkdpTRs) · avís TT |
+| 2027-01-16 lluvia | 4bee1126-869c-4e42-a48d-760fcb4c3ee6 | IG programat · YT programat (lUo5aXvYxdg) · avís TT |
+| 2027-01-17 dia 7 | 09bb3b61-c24f-429e-9171-c15fc8ac2f3b | IG programat · YT programat (PMqYcOTQRZQ) · avís TT |
 
 - Paraules reservades: いい, あき, すし, なつ, くに, さいふ, やさい, くすり, かわいい, ね/れ/わ, さくら.
 
