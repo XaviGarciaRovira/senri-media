@@ -179,7 +179,7 @@ Comptes: @senriapp (Instagram, TikTok, YouTube). Metricool blogId 7939447, fus E
 | 2026-12-30 | 13:30 | Format directe #1 (katakana) | デパート (pregunta 2 s → paraula → compte → resposta → frase s:16-3) · fosc · llavor 55 · 13,7 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT Dyr6ofsW8IA · TT penjat per Xavi |
 | 2026-12-30 | 20:30 | 3 palabras de… #14 | el tiempo: 晴れ, 曇り, 風 (locked) · clar · llavor 56 | IG (vidIQ) | programat IG |
 | 2026-12-31 | 20:30 | Pregunta tipo JLPT N5 #2 | partícula: 七時（に）起きます (s:5-2) + まどを（しめて）ください (x:3, locked) · clar · llavor 57 | IG, YT (vidIQ) · TT: «3 palabras #13 el año» (del 25 des, no penjat; amb so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
-| 2027-01-01 | 13:30 | Format directe #2 (frase útil) | はじめまして + はじめまして。田中です。 · fosc · llavor 58 · 13,3 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
+| 2027-01-01 | 13:30 | Format directe #2 (frase útil) | はじめまして + はじめまして。田中です。 · fosc · llavor 58 · 13,3 s | IG, YT (vidIQ) · TT a mà (sense so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · TT penjat per Xavi |
 | 2027-01-02 | 20:30 | ¿Sabías que Senri hace esto? #3 (app) | escolta: suena ひ, toques い → «escucha las dos» · clar · llavor 59 | IG, YT (vidIQ) · TT a mà (amb so) | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
 | 2027-01-03 | 11:30 | Pregunta tipo JLPT N5 #3 | partícula: 電車（に）乗ります (s:5-5) + 箸（で）食べます (s:6-3, locked) · fosc · llavor 60 | IG, YT (vidIQ) · TT a mà | programat IG · YT per tasca (28-29 des, límit 3/dia) · avís TT creat |
 | 2027-01-03 | 19:30 | Carrusel #32 (gramàtica) | El pasado: 〜ます/ません/ました/ませんでした (g10, 6 frases) + quiz 昨日映画を（　） | IG | programat IG |
